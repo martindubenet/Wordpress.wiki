@@ -2,7 +2,7 @@
 
 ## Indentation
 
-Personnaly I prefer using tab characters instead of the _2 spaces_, I find it easyer to read in the front-end source code of the browser but ... the rule is **tabbing = 2 spaces**..
+Personnaly I prefer using tab characters instead of the _2 spaces_, I find it easyer to read in the front-end source code of the browser but ... the rule is **indent = 2 spaces**..
 
 - <https://pages.18f.gov/frontend/#css-formatting>
 
