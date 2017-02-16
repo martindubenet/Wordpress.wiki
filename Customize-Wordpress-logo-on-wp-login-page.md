@@ -1,4 +1,4 @@
-## In your theme's function.php
+## `function.php`
 
 This function dates from 2010, so it may not work on present Wordpress.
 
