@@ -2,6 +2,7 @@ Add menu support and fallback menu if no menu have been created in the admin
 
 <http://www.scratch99.com/2010/06/practical-theme-support-for-wordpress-3-0-menus>
 
+# `functions.php`
     add_action('init', 'my_nav_menu');
     function my_nav_menu() {
         if (function_exists('register_nav_menu')) {
