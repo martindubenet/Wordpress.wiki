@@ -1,4 +1,4 @@
-# Syntax
+# Coding convention
 
 ## Indentation
 
