@@ -5,7 +5,7 @@
 Ready to integrate example of a traditional header of a news article that may OR may NOT have a primary image.
 Note the use of the, required by Bootstrap, class `img-responsive` on the `<img>` tag.
 
-    <!-- THUMBNAIL -->
+    <!-- post_thumbnail -->
     <?php if(has_post_thumbnail()) { ?>
         <figure class="content-page-thumbnail">
             <?php the_post_thumbnail('full', array('class' => 'img-responsive')); ?>
