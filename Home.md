@@ -1,4 +1,4 @@
-## Wordpress references
+# Wordpress references
 
 1. **[_wpHierarchy.com_](https://wphierarchy.com/) :** 
 Interactive visualization of the Wordpress template hierarchy.
@@ -6,9 +6,17 @@ Interactive visualization of the Wordpress template hierarchy.
 A free, open sourced [on Github](/automattic/_s), starter theme maintain by _Automatic_, the company behind the Wordpress solution. This theme, **NOT to be used as _Parent Theme_**, is given away to Wordpress.org developers as a clean vanilla theme to start from when integrating mockups as a one time custom theme.
 3. **[_The Wordpress loop explained for beginners_](https://www.elegantthemes.com/blog/tips-tricks/the-wordpress-loop-explained-for-beginners)** is simply the best blog post I find so far to make my head around this WP feature. 
 
-## Coding convention
+# Recommanded plugins
 
-### Indentation
+1. [Reveal IDs](https://fr.wordpress.org/plugins/reveal-ids-for-wp-admin-25/)
+2. [WP Component](https://wordpress.org/plugins/wpcomponent/)
+3. [WP Slick Slider and Image Carousel](https://fr.wordpress.org/plugins/wp-slick-slider-and-image-carousel/)
+4. [WPML (WordPress Multilingual Plugin)](https://wpml.org/)
+5. [WP Super Cache](https://en-ca.wordpress.org/plugins/wp-super-cache/)
+
+# Generic coding convention
+
+## Indentation
 
 The _rule_ is to use **2 white spaces** but ... Personnaly I prefer indenting my code with a **tab character of 4 spaces** instead of the _2 spaces_ convention for two reason:
 
@@ -16,7 +24,7 @@ The _rule_ is to use **2 white spaces** but ... Personnaly I prefer indenting my
 3. When using 4 spaces I find it easier to read in the front-end (browser) source code;
 2. When turning "_hidden characters visible_" in my code editor the tab character is easier for the eye (and brain) to read.
 
-### References
+## References
 
 - [18F Agency](https://18f.gsa.gov/)
  - <https://pages.18f.gov/frontend/>
