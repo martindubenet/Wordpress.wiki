@@ -32,3 +32,7 @@ Note the use of the, required by Bootstrap, class `img-responsive` on the `<img>
             <h1><?php the_title(); ?></h1>
         </div>
     <?php } ?>
+
+# Tutorial regarding Featured image
+
+1. [How to Require a Featured Image in WordPress](https://www.youtube.com/watch?v=CfatG6QxcYs)
