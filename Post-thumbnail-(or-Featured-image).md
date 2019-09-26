@@ -1,4 +1,18 @@
-[codex.wordpress.org/Post_Thumbnails](https://codex.wordpress.org/Post_Thumbnails)  
+[codex.wordpress.org/Post_Thumbnails](https://codex.wordpress.org/Post_Thumbnails)
+
+The **POST IMAGE** is the hero image that is used as teaser to user's attention to make them click to read more about this content. This feature is turned off by default.
+
+# Enable Post Thumbnails in your theme
+
+1. Go to wp/theme repository.
+2. Edit the file « functions.php ».
+3. Add the following line of code at the end of the file, just before the closing PHP tag « `?>` » :
+
+```
+add_theme_support( 'post-thumbnails' );
+```
+
+# If post_thumbnail (or Featured image) is define
 
 ## page.php or post.php
 
