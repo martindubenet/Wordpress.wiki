@@ -18,8 +18,8 @@ A free, open sourced [on Github](/automattic/_s), starter theme maintain by _Aut
 
 # Code validation
 
-1. W3C markup validation : <https://validator.w3.org/>
-2. W3C CSS validation : <https://jigsaw.w3.org/css-validator/>
-3. WCAG accessibility guidelines validation : <http://achecker.ca/checker/index.php>
-3. Bootstrap markup validation : <http://www.bootlint.com/>
-4. Wordpress theme validation : <https://developer.wordpress.org/themes/advanced-topics/validating-your-theme/>
+1. Wordpress theme validation : <https://developer.wordpress.org/themes/advanced-topics/validating-your-theme/>
+2. Bootstrap markup validation : <http://www.bootlint.com/>
+3. W3C CSS validation : <https://jigsaw.w3.org/css-validator/>
+4. WCAG accessibility guidelines validation : <http://achecker.ca/checker/index.php>
+5. W3C markup validation : <https://validator.w3.org/>
