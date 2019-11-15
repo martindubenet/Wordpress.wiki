@@ -1,12 +1,22 @@
-# Recommanded plugins
+# Required plugins
 
-* [Google Site kit](https://webmasters.googleblog.com/2019/10/site-kit-is-now-available-for-all.html)
 * [Reveal IDs](https://wordpress.org/plugins/reveal-ids-for-wp-admin-25/)
 * [WP Component](https://wordpress.org/plugins/wpcomponent/)
-* [WP Slick Slider and Image Carousel](https://wordpress.org/plugins/wp-slick-slider-and-image-carousel/)
 * [WPML (WordPress Multilingual Plugin)](https://wpml.org/)
 * WPML recommend a [ list of social sharing plugins](https://wpml.org/documentation/plugins-compatibility/?wpv-plugin-functionality=social-media&wpv_post_search=&wpv_filter_submit=Search) that are compatible.
 * [WP Super Cache](https://wordpress.org/plugins/wp-super-cache/)
+
+## Referencing related plugins that _you should_ install
+
+* [Google Site kit](https://webmasters.googleblog.com/2019/10/site-kit-is-now-available-for-all.html)
+
+I did NOT tried (yet) to integrate « [SCHEMA.ORG](https://schema.org/docs/documents.html) » so I can not recommand one product over an other. But I worked at coding rich snippets within dynamique pages before and I can tell that it's a delicate process that requires to ALWAYS validate your markup (using [Google Search's Structure Data Testing Tool](https://search.google.com/structured-data/testing-tool/u/0/?hl=en)).
+
+So feel free to read this post and decide by yourself whichone suits your needs : [Schema Wordpress Plugins - Improve CTR & Website Ranking](https://www.joomdev.com/blog/entry/best-schema-wordpress-plugins).
+
+## Recommanded favorites
+
+* [WP Slick Slider and Image Carousel](https://wordpress.org/plugins/wp-slick-slider-and-image-carousel/) is a robust responsive slider based on the excellent [jQuery Slick carousel](https://kenwheeler.github.io/slick/). I have a minimalistic tutorial regarding how to [custom style it here](https://jsfiddle.net/MartinDubeNet/fdtx1k8s/).
 
 # Wordpress references
 
