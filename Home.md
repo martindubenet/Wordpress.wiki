@@ -26,13 +26,6 @@ The _rule_ is to use **2 white spaces** but ... Personnaly I prefer indenting my
 3. When using 4 spaces I find it easier to read in the front-end (browser) source code;
 2. When turning "_hidden characters visible_" in my code editor the tab character is easier for the eye (and brain) to read.
 
-## References
-
-- [18F Agency](https://18f.gsa.gov/)
- - <https://pages.18f.gov/frontend/>
- - <https://pages.18f.gov/frontend/#css-formatting>
-- <http://codeguide.co/>
-
 ## Validation
 
 1. W3C markup validation : <https://validator.w3.org/>
