@@ -16,9 +16,7 @@ A free, open sourced [on Github](/automattic/_s), starter theme maintain by _Aut
 * WPML recommend a [ list of social sharing plugins](https://wpml.org/documentation/plugins-compatibility/?wpv-plugin-functionality=social-media&wpv_post_search=&wpv_filter_submit=Search) that are compatible.
 * [WP Super Cache](https://wordpress.org/plugins/wp-super-cache/)
 
-# Generic coding convention
-
-## Validation
+# Code validation
 
 1. W3C markup validation : <https://validator.w3.org/>
 2. W3C CSS validation : <https://jigsaw.w3.org/css-validator/>
