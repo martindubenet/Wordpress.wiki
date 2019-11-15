@@ -10,6 +10,8 @@
 
 * [Google Site kit](https://webmasters.googleblog.com/2019/10/site-kit-is-now-available-for-all.html)
 
+### Schema.org within your theme
+
 I did NOT tried (yet) to integrate « [SCHEMA.ORG](https://schema.org/docs/documents.html) » so I can not recommand one product over an other. But I worked at coding rich snippets within dynamique pages before and I can tell that it's a delicate process that requires to ALWAYS validate your markup (using [Google Search's Structure Data Testing Tool](https://search.google.com/structured-data/testing-tool/u/0/?hl=en)).
 
 So feel free to read this post and decide by yourself whichone suits your needs : [Schema Wordpress Plugins - Improve CTR & Website Ranking](https://www.joomdev.com/blog/entry/best-schema-wordpress-plugins).
