@@ -8,12 +8,13 @@ A free, open sourced [on Github](/automattic/_s), starter theme maintain by _Aut
 
 # Recommanded plugins
 
-1. [Google Site kit](https://webmasters.googleblog.com/2019/10/site-kit-is-now-available-for-all.html)
-2. [Reveal IDs](https://wordpress.org/plugins/reveal-ids-for-wp-admin-25/)
-3. [WP Component](https://wordpress.org/plugins/wpcomponent/)
-4. [WP Slick Slider and Image Carousel](https://wordpress.org/plugins/wp-slick-slider-and-image-carousel/)
-5. [WPML (WordPress Multilingual Plugin)](https://wpml.org/)
-6. [WP Super Cache](https://wordpress.org/plugins/wp-super-cache/)
+* [Google Site kit](https://webmasters.googleblog.com/2019/10/site-kit-is-now-available-for-all.html)
+* [Reveal IDs](https://wordpress.org/plugins/reveal-ids-for-wp-admin-25/)
+* [WP Component](https://wordpress.org/plugins/wpcomponent/)
+* [WP Slick Slider and Image Carousel](https://wordpress.org/plugins/wp-slick-slider-and-image-carousel/)
+* [WPML (WordPress Multilingual Plugin)](https://wpml.org/)
+* WPML recommend a [ list of social sharing plugins](https://wpml.org/documentation/plugins-compatibility/?wpv-plugin-functionality=social-media&wpv_post_search=&wpv_filter_submit=Search) that are compatible.
+* [WP Super Cache](https://wordpress.org/plugins/wp-super-cache/)
 
 # Generic coding convention
 
