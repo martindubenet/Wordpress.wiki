@@ -20,16 +20,20 @@ So feel free to read this post and decide by yourself whichone suits your needs 
 
 * [WP Slick Slider and Image Carousel](https://wordpress.org/plugins/wp-slick-slider-and-image-carousel/) is a robust responsive slider based on the excellent [jQuery Slick carousel](https://kenwheeler.github.io/slick/). I have a minimalistic tutorial regarding how to [custom style it here](https://jsfiddle.net/MartinDubeNet/fdtx1k8s/).
 
-# Wordpress references
+# Wordpress development references
 
 1. **[_wpHierarchy.com_](https://wphierarchy.com/) :** 
 Interactive visualization of the Wordpress template hierarchy.
 2. **[_underscores.me_](http://underscores.me/) :** 
 A free, open sourced [on Github](/automattic/_s), starter theme maintain by _Automatic_, the company behind the Wordpress solution. This theme, **NOT to be used as _Parent Theme_**, is given away to Wordpress.org developers as a clean vanilla theme to start from when integrating mockups as a one time custom theme.
-3. **[_The Wordpress loop explained for beginners_](https://www.elegantthemes.com/blog/tips-tricks/the-wordpress-loop-explained-for-beginners)** is simply the best blog post I find so far to make my head around this WP feature. 
 
-# Code validation
+## Beginners help
 
-1. Wordpress theme validation : <https://developer.wordpress.org/themes/advanced-topics/validating-your-theme/>
-2. Bootstrap markup validation : <http://www.bootlint.com/>
-3. WCAG accessibility guidelines validation : <http://achecker.ca/checker/index.php>
+* **Wordpress Developer > Theme Handbook > Getting Started :** <https://developer.wordpress.org/themes/getting-started/>
+* « **[_The Wordpress loop explained for beginners_](https://www.elegantthemes.com/blog/tips-tricks/the-wordpress-loop-explained-for-beginners)** » is simply the best blog post I've find to get an easy for non experienced (PHP) coders to understand this WP basic feature.
+* **Wordpress theme validation :** <https://developer.wordpress.org/themes/advanced-topics/validating-your-theme/>
+
+## Code validation
+
+1. Bootstrap markup validation : <http://www.bootlint.com/>
+2. WCAG accessibility guidelines validation : <http://achecker.ca/checker/index.php>
