@@ -1,4 +1,4 @@
-# Required plugins
+# Required WP Plugins
 
 * [Reveal IDs](https://wordpress.org/plugins/reveal-ids-for-wp-admin-25/)
 * [WP Component](https://wordpress.org/plugins/wpcomponent/)
