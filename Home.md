@@ -30,7 +30,7 @@ A free, open sourced [on Github](/automattic/_s), starter theme maintain by _Aut
 ## Beginners help
 
 * **Wordpress Developer > Theme Handbook > Getting Started :** <https://developer.wordpress.org/themes/getting-started/>
-* « **[_The Wordpress loop explained for beginners_](https://www.elegantthemes.com/blog/tips-tricks/the-wordpress-loop-explained-for-beginners)** » is simply the best blog post I've find to get an easy (for non experienced PHP) coders to understand this WP basic feature.
+* « **[_The Wordpress loop explained for beginners_](https://www.elegantthemes.com/blog/tips-tricks/the-wordpress-loop-explained-for-beginners)** » is simply the best blog post I've find to get an easy for (non experienced PHP) coders to understand this WP basic feature.
 * **Wordpress theme validation :** <https://developer.wordpress.org/themes/advanced-topics/validating-your-theme/>
 
 ## Code validation
