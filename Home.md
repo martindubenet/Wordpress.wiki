@@ -31,9 +31,7 @@ A free, open sourced [on Github](/automattic/_s), starter theme maintain by _Aut
 
 * **Getting Started with WP.ORG Custom Theming :** <https://developer.wordpress.org/themes/getting-started/>
 * « **[_The Wordpress loop explained for beginners_](https://www.elegantthemes.com/blog/tips-tricks/the-wordpress-loop-explained-for-beginners)** » is simply the best blog post I've find to get an easy for (non experienced PHP) coders to understand this WP basic feature.
-* **Wordpress theme validation :** <https://developer.wordpress.org/themes/advanced-topics/validating-your-theme/>
 
 ## Code validation
 
-1. Bootstrap markup validation : <http://www.bootlint.com/>
-2. WCAG accessibility guidelines validation : <http://achecker.ca/checker/index.php>
+* **Wordpress validation tools :** <https://developer.wordpress.org/themes/advanced-topics/validating-your-theme/>
