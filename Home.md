@@ -6,7 +6,7 @@
 * WPML recommend a [ list of social sharing plugins](https://wpml.org/documentation/plugins-compatibility/?wpv-plugin-functionality=social-media&wpv_post_search=&wpv_filter_submit=Search) that are compatible.
 * [WP Super Cache](https://wordpress.org/plugins/wp-super-cache/)
 
-## Referencing related plugins that _you should_ install
+## Referencing related plugins that _you should_ be install
 
 * [Google Site kit](https://webmasters.googleblog.com/2019/10/site-kit-is-now-available-for-all.html)
 
