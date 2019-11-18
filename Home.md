@@ -18,6 +18,7 @@ So feel free to read this post and decide by yourself whichone suits your needs 
 
 ## Recommanded favorites
 
+* [Link Manager](https://wordpress.org/plugins/link-manager/) : This plugin will enable the old school **USEFUL LINKS** feature within your theme. This feature is **SO** useful to allow the theme editors the liberty of managing partnership visibility with associations, memberships or accreditations of a corporation. These links can be put into categories, imported, exported, added, deleted, and edited. Those helps acheive better ranking in search engine bots (SEO). Here a tutorial on [how to manage links](https://codex.wordpress.org/Links_Add_New_Screen).
 * [WP Slick Slider and Image Carousel](https://wordpress.org/plugins/wp-slick-slider-and-image-carousel/) is a robust responsive slider based on the excellent [jQuery Slick carousel](https://kenwheeler.github.io/slick/). I have a minimalistic tutorial regarding how to [custom style it here](https://jsfiddle.net/MartinDubeNet/fdtx1k8s/).
 
 # Wordpress development references
@@ -31,6 +32,10 @@ A free, open sourced [on Github](/automattic/_s), starter theme maintain by _Aut
 
 * **Getting Started with WP.ORG Custom Theming :** <https://developer.wordpress.org/themes/getting-started/>
 * « **[_The Wordpress loop explained for beginners_](https://www.elegantthemes.com/blog/tips-tricks/the-wordpress-loop-explained-for-beginners)** » is simply the best blog post I've find to get an easy for (non experienced PHP) coders to understand this WP basic feature.
+
+## Important Functions for Cutom Theming
+
+* **the_excerpt :** https://developer.wordpress.org/reference/functions/the_excerpt/
 
 ## Code validation
 
