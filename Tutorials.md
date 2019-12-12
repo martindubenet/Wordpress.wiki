@@ -14,5 +14,5 @@
 ### Theme Review
 
 * [Requirements for Theme Review](https://make.wordpress.org/themes/handbook/review/required/)
-* https://wordpress.org/plugins/theme-sniffer/
 * [Theme Unit Test](https://codex.wordpress.org/Theme_Unit_Test)
+* https://wordpress.org/plugins/theme-sniffer/
