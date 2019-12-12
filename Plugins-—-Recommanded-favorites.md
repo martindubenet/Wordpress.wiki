@@ -1,4 +1,4 @@
-*WPML* authors listed [plugins that are compatible with WPML](https://wpml.org/documentation/plugins-compatibility/). Prioritize from that list when searching for new plugins.
+*WPML* authors listed [plugins that are compatible with WPML](https://wpml.org/documentation/plugins-compatibility/). You should first navigate that list before choosing new plugins for your Wordpress site.
 
 ## Referencing related plugins that _you should_ install
 
