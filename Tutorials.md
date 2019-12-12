@@ -6,3 +6,13 @@
 ## WPMU
 
 * [Everything you wanted to know about creating a network of multiple sites in 3.0](https://wpmututorials.com/basics/everything-you-wanted-to-know-about-creating-a-network-of-multiple-sites-in-3-0/)
+
+## Coding theme's templates
+
+* [&lt;?php get_header( $name ); ?&gt;](https://codex.wordpress.org/Function_Reference/get_header)
+
+### Theme Review
+
+* [Requirements for Theme Review](https://make.wordpress.org/themes/handbook/review/required/)
+* https://wordpress.org/plugins/theme-sniffer/
+* [Theme Unit Test](https://codex.wordpress.org/Theme_Unit_Test)
