@@ -19,6 +19,11 @@
 * How to [code a pagination without depending on a plugin](https://kriesi.at/archives/how-to-build-a-wordpress-post-pagination-without-plugin)
 * How to [use Shortcode](https://daily.jorb.in/2010/02/wordpress-shortcodes-a-how-to-by-example/)
 
+### Child Theme
+
+* [WordPress Child Themes: A Complete Guide to the Core Concepts](https://wpshout.com/wordpress-child-themes-complete-guide-core-concepts/)
+* [How to Make a WordPress Child Theme](https://wpshout.com/quick-guides/how-to-make-a-wordpress-child-theme/)
+
 ### Custom Fields
 
 * Codex definition of [Custom Fields](https://wordpress.org/support/article/custom-fields/)
