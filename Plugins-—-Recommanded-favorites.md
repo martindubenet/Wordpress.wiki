@@ -1,3 +1,5 @@
+*WPML* authors listed [plugins that are compatible with WPML](https://wpml.org/documentation/plugins-compatibility/). Prioritize from that list when searching for new plugins.
+
 ## Referencing related plugins that _you should_ install
 
 * [RankMath](https://wordpress.org/plugins/seo-by-rank-math/) : This plugin support the *Schema.org* snippets mentioned below - Youtube tutorial [here](https://www.youtube.com/watch?v=RJ4VXs7VnVE)
