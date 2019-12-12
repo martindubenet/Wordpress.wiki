@@ -13,8 +13,8 @@
 * List of all the [Template Tags](https://codex.wordpress.org/Template_Tags#Tags) also available in Franch as [_regroupement des marqueurs de modèles_](https://codex.wordpress.org/fr:Marqueurs_de_Modele)
 
 * The PHP includ method [`<php get_header( $name ); ?>`](https://codex.wordpress.org/Function_Reference/get_header)
-* [How to code a pagination without depending on a plugin](https://kriesi.at/archives/how-to-build-a-wordpress-post-pagination-without-plugin)
-* [How to use Shortcode](https://daily.jorb.in/2010/02/wordpress-shortcodes-a-how-to-by-example/)
+* How to [code a pagination without depending on a plugin](https://kriesi.at/archives/how-to-build-a-wordpress-post-pagination-without-plugin)
+* How to [use Shortcode](https://daily.jorb.in/2010/02/wordpress-shortcodes-a-how-to-by-example/)
 
 ### Custom Fields
 
