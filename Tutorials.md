@@ -9,7 +9,14 @@
 
 ## Coding theme's templates
 
-* [&lt;?php get_header( $name ); ?&gt;](https://codex.wordpress.org/Function_Reference/get_header)
+* [`<php get_header( $name ); ?>`](https://codex.wordpress.org/Function_Reference/get_header)
+* [How to code a pagination without depending on a plugin](https://kriesi.at/archives/how-to-build-a-wordpress-post-pagination-without-plugin)
+* [How to use Shortcode](https://daily.jorb.in/2010/02/wordpress-shortcodes-a-how-to-by-example/)
+
+### Custom Post Types
+
+* [How To Create Add A New Custom Post Type](https://www.cloudways.com/blog/how-to-create-custom-post-types-in-wordpress/#createwordpresscpt)
+* [function `register_post_type()`](https://developer.wordpress.org/reference/functions/register_post_type/)
 
 ### Theme Review
 
