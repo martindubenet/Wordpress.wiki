@@ -9,6 +9,9 @@
 
 ## Coding theme's templates
 
+| Visit **[wpHierarchy.com](https://wphierarchy.com/)** to vizualise and interact with the Wordpress Template Hierarchy |
+| --- |
+
 * [Conditional tags](https://codex.wordpress.org/Conditional_Tags)
 * List of all the [Template Tags](https://codex.wordpress.org/Template_Tags#Tags) also available in Franch as [_regroupement des marqueurs de modèles_](https://codex.wordpress.org/fr:Marqueurs_de_Modele)
 
