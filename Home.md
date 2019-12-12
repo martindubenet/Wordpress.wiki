@@ -18,9 +18,16 @@ A free, open sourced [on Github](/automattic/_s), starter theme maintain by _Aut
 * **Getting Started with WP.ORG Custom Theming :** <https://developer.wordpress.org/themes/getting-started/>
 * « **[_The Wordpress loop explained for beginners_](https://www.elegantthemes.com/blog/tips-tricks/the-wordpress-loop-explained-for-beginners)** » is simply the best blog post I've find to get an easy for (non experienced PHP) coders to understand this WP basic feature.
 
-## Important Functions for Cutom Theming
+## Important Functions for Custom Theming
 
-* **the_excerpt :** https://developer.wordpress.org/reference/functions/the_excerpt/
+| [**developer.wordpress.org/reference/functions**](https://developer.wordpress.org/reference/functions/) |
+| --- |
+
+1. `get_header` : https://codex.wordpress.org/Function_Reference/get_header
+2. `the_excerpt` : https://developer.wordpress.org/reference/functions/the_excerpt/
+
+* `add_editor_style` : https://developer.wordpress.org/reference/functions/add_editor_style/
+* `register_post_type` : https://developer.wordpress.org/reference/functions/register_post_type/
 
 ## Code validation
 
