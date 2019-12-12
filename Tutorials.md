@@ -32,7 +32,6 @@
 
 * Codex definition of [Custom Post Types](https://wordpress.org/support/article/post-types/#custom-post-types)
 * [How To Create Add A New Custom Post Type](https://www.cloudways.com/blog/how-to-create-custom-post-types-in-wordpress/#createwordpresscpt)
-* [function `register_post_type()`](https://developer.wordpress.org/reference/functions/register_post_type/)
 
 ### Theme Review
 
