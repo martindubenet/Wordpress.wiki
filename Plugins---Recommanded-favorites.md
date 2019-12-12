@@ -1,0 +1,36 @@
+## Referencing related plugins that _you should_ install
+
+* [RankMath](https://wordpress.org/plugins/seo-by-rank-math/) : This plugin support the *Schema.org* snippets mentioned below - Youtube tutorial [here](https://www.youtube.com/watch?v=RJ4VXs7VnVE)
+* [Google Site kit](https://webmasters.googleblog.com/2019/10/site-kit-is-now-available-for-all.html) : This one I've not tested yet.
+
+### Schema.org within your theme
+
+I did NOT tried (yet) to integrate « [SCHEMA.ORG](https://schema.org/docs/documents.html) » using Wordpress plugins so I can not recommand one product over an other. But I worked at coding rich snippets within dynamique pages before and I can tell that it's a delicate process that requires to ALWAYS validate your markup (using [Google Search's Structure Data Testing Tool](https://search.google.com/structured-data/testing-tool/u/0/?hl=en)).
+
+So feel free to read this post and decide by yourself whichone suits your needs : _[Schema Wordpress Plugins - Improve CTR & Website Ranking](https://www.joomdev.com/blog/entry/best-schema-wordpress-plugins)_.
+
+### Bonified features
+
+* [Add Descendants As Submenu Items](https://wordpress.org/plugins/add-descendants-as-submenu-items/) _by [Viper007Bond](https://alex.blog/wordpress-plugins/)_
+* [Author Image](https://wordpress.org/plugins/sem-author-image/)
+* [Simply show IDs](https://wordpress.org/plugins/simply-show-ids/)
+* [Link Manager](https://wordpress.org/plugins/link-manager/) : This plugin will enable the **External Links, also known as Blogroll)** feature within your theme. This feature is **SO** useful to allow the theme editors the liberty of managing partnership visibility with associations, memberships or accreditations of a corporation. These links can be put into **categories, imported, exported, added, deleted, and edited**. Those helps acheive better ranking in search engine bots (SEO). Here a tutorial on [how to manage links](https://codex.wordpress.org/Links_Add_New_Screen).
+    * OR if you don't like depending on plugins, just add this to **functionc.php** : `add_filter( 'pre_option_link_manager_enabled', '__return_true' );`
+
+## Carousel
+
+* [WP Slick Slider and Image Carousel](https://wordpress.org/plugins/wp-slick-slider-and-image-carousel/) is a robust responsive slider based on the excellent [jQuery Slick carousel](https://kenwheeler.github.io/slick/). I have a minimalistic tutorial regarding how to [custom style it here](https://jsfiddle.net/MartinDubeNet/fdtx1k8s/).
+
+### Code as content
+
+* [CodePen Content Embeds](https://blog.codepen.io/documentation/features/wordpress-plugin/)
+* [SyntaxHighlighter Evolved](https://wordpress.org/plugins/syntaxhighlighter/) _by [Viper007Bond](https://alex.blog/wordpress-plugins/)_
+
+### Theme maintenance tools
+
+* [Bulk Change Attachment Parent](https://wordpress.org/plugins/bulk-change-attachment-parent/) _by [Viper007Bond](https://alex.blog/wordpress-plugins/)_
+* [Regenerate Thumbnails](https://wordpress.org/plugins/regenerate-thumbnails/) _by [Viper007Bond](https://alex.blog/wordpress-plugins/)_
+
+### Pagelayout
+
+* https://wordpress.org/plugins/elementor/ - Youtube tutorial [here](https://www.youtube.com/watch?v=dEgk2YA99zQ)
