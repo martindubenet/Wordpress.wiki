@@ -4,7 +4,7 @@ Prioritise plugins developped by [Viper007Bond](https://alex.blog/wordpress-plug
 
 ### SEO related
 
-* https://wordpress.org/plugins/seo-by-rank-math/ [tutorial here](https://www.youtube.com/watch?v=RJ4VXs7VnVE)
+* https://wordpress.org/plugins/seo-by-rank-math/ - Youtube tutorial [here](https://www.youtube.com/watch?v=RJ4VXs7VnVE)
 
 ### Bonified features
 
@@ -24,4 +24,4 @@ Prioritise plugins developped by [Viper007Bond](https://alex.blog/wordpress-plug
 
 ### Pagelayout
 
-* https://wordpress.org/plugins/elementor/ [tutorial here](https://www.youtube.com/watch?v=dEgk2YA99zQ)
+* https://wordpress.org/plugins/elementor/ - Youtube tutorial [here](https://www.youtube.com/watch?v=dEgk2YA99zQ)
