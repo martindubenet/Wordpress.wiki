@@ -1,5 +1,6 @@
 # Required WP Plugins
 
+* [JetPack](https://wordpress.org/plugins/jetpack/)
 * [Reveal IDs](https://wordpress.org/plugins/reveal-ids-for-wp-admin-25/)
 * [WP Component](https://wordpress.org/plugins/wpcomponent/)
 * [WPML (WordPress Multilingual Plugin)](https://wpml.org/)
