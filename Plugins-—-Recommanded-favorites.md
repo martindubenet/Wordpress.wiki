@@ -4,8 +4,8 @@
 
 * [Classic Editor](https://wordpress.org/plugins/classic-editor/) : By default, this plugin hides all functionality available in the new « _**Gutenberg**_ » Block Editor.
 * [Google Sitemap Generator](https://en-ca.wordpress.org/plugins/google-sitemap-generator/) : Generates the `rss.xml` file.
-* [RankMath](https://wordpress.org/plugins/seo-by-rank-math/) : This plugin support the *Schema.org* snippets mentioned below - Youtube tutorial [here](https://www.youtube.com/watch?v=RJ4VXs7VnVE)
 * [Google Site kit](https://webmasters.googleblog.com/2019/10/site-kit-is-now-available-for-all.html) : This one I've not tested yet.
+* [RankMath](https://wordpress.org/plugins/seo-by-rank-math/) : This plugin support the *Schema.org* snippets mentioned below - Youtube tutorial [here](https://www.youtube.com/watch?v=RJ4VXs7VnVE)
 
 > #### Schema.org within your theme
 > 
