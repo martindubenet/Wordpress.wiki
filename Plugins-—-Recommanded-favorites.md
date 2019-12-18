@@ -3,8 +3,9 @@
 ## Referencing related plugins that _you should_ install
 
 * [Classic Editor](https://wordpress.org/plugins/classic-editor/) : By default, this plugin hides all functionality available in the new « _**Gutenberg**_ » Block Editor.
-* [Google Sitemap Generator](https://en-ca.wordpress.org/plugins/google-sitemap-generator/) : Generates the `rss.xml` file.
+* [Google Sitemap Generator](https://en-ca.wordpress.org/plugins/google-sitemap-generator/) : Use this plugin to greatly improve SEO to create special `XML` sitemaps which will helps SEO robots to better index your site.
 * [Google Site kit](https://webmasters.googleblog.com/2019/10/site-kit-is-now-available-for-all.html) : This one I've not tested yet.
+* [Health Check & Troubleshooting](https://wordpress.org/plugins/health-check/) : This plugin will perform a number of checks on your WordPress installation to detect common configuration errors and known issues, and also allows plugins and themes to add their own checks.
 * [RankMath](https://wordpress.org/plugins/seo-by-rank-math/) : This plugin support the *Schema.org* snippets mentioned below - Youtube tutorial [here](https://www.youtube.com/watch?v=RJ4VXs7VnVE)
 
 > #### Schema.org within your theme
