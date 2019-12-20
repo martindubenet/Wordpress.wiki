@@ -26,11 +26,10 @@ WordPress's theme unit test data is an XML data file, maintained by [Automattic]
 
 1. Download this XML file : https://wpcom-themes.svn.automattic.com/demo/theme-unit-test-data.xml
 2. Then go to your Wordpress site Dashboard. From the side menu, go to `Tools` > `Import`.
-3. From the IMPORT window, choose **Wordpress** (last option at he bottom).
-4. Click **Install Now**.
-5. Click **Activate Plugin & Run Importer**.
-6. Click the **Choose** button and select the XML file you downloaded (from step 1).
-7. Your done. You shouild now have a wide variaty of contents to develop your theme with.
+3. From the IMPORT window, click on **Wordpress > Install now** (last option at he bottom).
+4. Click **Activate Plugin & Run Importer**.
+5. Click the **Choose** button and select the XML file you downloaded (from step 1).
+6. Your done. You shouild now have a wide variaty of contents to develop your theme with.
 
 ### Important Functions for Custom Theming
 
