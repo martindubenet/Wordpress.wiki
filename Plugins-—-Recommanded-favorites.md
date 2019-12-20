@@ -28,6 +28,11 @@
 
 * [WP Slick Slider and Image Carousel](https://wordpress.org/plugins/wp-slick-slider-and-image-carousel/) is a robust responsive slider based on the excellent [jQuery Slick carousel](https://kenwheeler.github.io/slick/). I have a minimalistic tutorial regarding how to [custom style it here](https://jsfiddle.net/MartinDubeNet/fdtx1k8s/).
 
+### Online paiement options
+
+* https://stripe.com/docs/plugins/wordpress
+* [WP Shopify](https://wordpress.org/plugins/wpshopify/)
+
 ### Code as content
 
 * [CodePen Content Embeds](https://blog.codepen.io/documentation/features/wordpress-plugin/)
