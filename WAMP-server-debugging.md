@@ -38,7 +38,7 @@ define( 'DB_HOST', 'localhost' );
 ```
 10. Fill in your database infos.
 
-> Since WAMPserver now install **MariaDB** by default, if you use the traditional MySQL database set-up, you need to add **Port defined for MySQL** that is defined on the `localhost` page. So far mine is `3308` but that can change.
+> Since WAMPserver now install **MariaDB** by default, if you use the traditional MySQL database set-up, you need to add the _**Port defined for MySQL**_ value that is defined on the `localhost` page. So far mine is `3308` but that can change.
 
 ```
 /** MySQL hostname */
