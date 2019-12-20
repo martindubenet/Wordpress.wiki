@@ -1,3 +1,5 @@
+# Take control of the post excerpt
+
 ## Setting the post excerpt length in `function.php`
 
     // Set the post excerpt length
