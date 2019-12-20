@@ -1,4 +1,4 @@
-# Install WAMP
+# Installation
 
 ***
 
