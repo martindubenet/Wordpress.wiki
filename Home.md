@@ -19,7 +19,19 @@ A free, open sourced [on Github](/automattic/_s), starter theme maintain by _Aut
 * **Getting Started with WP.ORG Custom Theming :** <https://developer.wordpress.org/themes/getting-started/>
 * « **[_The Wordpress loop explained for beginners_](https://www.elegantthemes.com/blog/tips-tricks/the-wordpress-loop-explained-for-beginners)** » is simply the best blog post I've find to get an easy for (non experienced PHP) coders to understand this WP basic feature.
 
-## Important Functions for Custom Theming
+## Custom Theme Development
+
+[WordPress Theme Unit Test Data](https://wpcom-themes.svn.automattic.com/demo/theme-unit-test-data.xml) is an XML data file that contains dummy content for WordPress theme development. It is used by WordPress theme developers to test their themes. It is also used by WordPress theme review team to test the themes for inclusion in WordPress theme directory.
+
+1. Download this XML file : https://wpcom-themes.svn.automattic.com/demo/theme-unit-test-data.xml
+2. Then go to your Wordpress site Dashboard. From the side menu, go to `Tools` > `Import`.
+3. From the IMPORT window, choose **Wordpress** (last option at he bottom).
+4. Click **Install Now**.
+5. Click **Activate Plugin & Run Importer**.
+6. Click the **Choose** button and select the XML file you downloaded (from step 1).
+7. Your done. You shouild now have a wide variaty of contents to develop your theme with.
+
+### Important Functions for Custom Theming
 
 | [**developer.wordpress.org/reference/functions**](https://developer.wordpress.org/reference/functions/) |
 | --- |
