@@ -11,5 +11,5 @@
 3. After getting it installed, Start it. You should get a green icon if everything is OK.
 4. GO to http://localhost/phpmyadmin/.
 5. In the login form: _USERNAME_: `root` ; Leave the _PASSWORD_ empty ; _SERVICE CHOICE_: **MySQL** option.
-
+6. Following this video tutorial on [How to create database in phpMyAdmin WAMP SERVER](https://youtu.be/C-50GV2uUu0)
 
