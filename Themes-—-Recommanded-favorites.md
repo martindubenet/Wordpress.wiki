@@ -1,2 +1,0 @@
-* [Underscores](https://underscores.me/) is a starter theme developped by Automattic meant to be used as base to construct a parent theme from.
-* [P2 theme](https://p2theme.com/) is a theme developped by Automattic that turns a Wordpress site into a custom, privatly own, Twitter style wall of communications. Perfect for small business team communication.

@@ -1,0 +1,23 @@
+# Recommanded favorites Themes
+
+* [Underscores](https://underscores.me/) is a starter theme developped by Automattic meant to be used as base to construct a parent theme from.
+* [P2 theme](https://p2theme.com/) is a theme developped by Automattic that turns a Wordpress site into a custom, privatly own, Twitter style wall of communications. Perfect for small business team communication.
+
+---
+
+# Plugins
+
+## NPM packages for Wordpress theme
+
+Installing the following plugins via NPM offers the advantage of setting a common ground for development. Those plugins will be available from within the `node-modules/`
+
+> Using Node NPM
+> 1. Launch your Bash Terminal.
+> 2. Change Directory `$ cd` to position yourself at the root of your theme's directory.
+> 3. In the Bash Terminal type : `$ npm install`.
+> 4. Install each of the following plugins using their `$ npm` command line.
+
+* **Bootstrap** : https://www.npmjs.com/package/bootstrap
+* **Font Awesome 5** : https://www.npmjs.com/package/font-awesome
+* **Gulp Sass** : https://www.npmjs.com/package/gulp-sass
+* **jQuery** : https://www.npmjs.com/package/jquery
