@@ -18,6 +18,6 @@ Installing the following plugins via NPM offers the advantage of setting a commo
 > 4. Install each of the following plugins using their `$ npm` command line.
 
 * [**Bootstrap**](https://www.npmjs.com/package/bootstrap)
-* [**Font Awesome 5**](https://www.npmjs.com/package/font-awesome)
+* [**Font Awesome 5**](https://fontawesome.com/how-to-use/on-the-web/setup/using-package-managers)
 * [**Gulp** and **Gulp Sass**](https://www.npmjs.com/package/gulp-sass) for [automating SASS compilation](https://code.visualstudio.com/docs/languages/css#_automating-sassless-compilation).
 * [**jQuery**](https://www.npmjs.com/package/jquery)
