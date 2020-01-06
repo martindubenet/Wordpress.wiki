@@ -2,6 +2,8 @@ WPML includes its own automatic update and install process. After you install th
 
 # Step by step installation instructions
 
+https://wpml.org/faq/install-wpml/
+
 1. Login to [WPML.org](https://wpml.org/account/).
 2. Buy the licence option that best fits your needs: « _**Blog**_ », « _**CMS**_ » or « _**Agency**_ ». « _CMS_ » is recommanded but take the latest if you're planing on developping more then 3 sites this year.
 3. [Download the plugin's ZIP files](https://wpml.org/account/downloads/) on your workstation.
