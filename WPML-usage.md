@@ -12,13 +12,33 @@ WPML includes its own automatic update and install process. After you install th
 
 ## WPML instructions
 
+### [Developers Information](https://wpml.org/documentation/support/)
+
+
+
 ### [Translating your contents](https://wpml.org/documentation/translating-your-contents/)
 
-### [Translating content created with page builders](https://wpml.org/documentation/translating-your-contents/page-builders/)
+1. [List of supported Themes](https://wpml.org/documentation/theme-compatibility/)
+2. [List of supported Plugins](https://wpml.org/documentation/plugins-compatibility/)
+
+#### [Translating the theme you created](https://wpml.org/documentation/support/translating-the-theme-you-created/)
+
+| Context | Code Before | Code After |
+| --- | --- | --- |
+| **String with echo** | `Name <?php if ($req) echo ('(required)'); ?>` | `<?php _e('Name', 'wpml_theme'); ?> <?php if ($req) _e('(required)', 'wpml_theme'); ?>` |
+| **<input> with echo** | `<input type="text" name="author" id="author" value="<?php echo $comment_author; ?>" />` | `<input type="text" name="author" id="author" value="<?php echo $comment_author; ?>" />` |
+| **Conditional without echo** | `<?php comments_number('No Responses', 'One Response', '% Responses');?>` | `<?php comments_number(__( 'No Responses', 'wpml_theme'), __('One Response', 'wpml_theme'), __('% Responses', 'wpml_theme'));?>` |
+| **With parameters** | `by <?php get_the_author(); ?>` | `<?php printf( __('by %s', 'wpml_theme' ), get_the_author() ); ?>` |
+
+#### [Translate your theme using .mo files](https://wpml.org/documentation/support/translating-the-theme-you-created/#collecting-all-the-theme-strings)
+
+> _Install the free version of [PoEdit](https://poedit.net/)_
+
+#### [Translating content created with page builders](https://wpml.org/documentation/translating-your-contents/page-builders/)
 
 Also available as a [video tutorial: _Using WPML to easily translate pages you build visually_](https://www.youtube.com/watch?v=AzxsHDjMA48).
 
-#### Supported page builders plugins
+##### Supported page builders plugins
 
 * WPBakery Page Builder
 * Divi Builder
