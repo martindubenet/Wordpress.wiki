@@ -10,4 +10,22 @@ WPML includes its own automatic update and install process. After you install th
 
 ***
 
-[Translating your contents](https://wpml.org/documentation/translating-your-contents/). Also available in [video tutorial](https://www.youtube.com/watch?v=AzxsHDjMA48)
+## WPML instructions
+
+### [Translating your contents](https://wpml.org/documentation/translating-your-contents/)
+
+### [Translating content created with page builders](https://wpml.org/documentation/translating-your-contents/page-builders/)
+
+Also available as a [video tutorial: _Using WPML to easily translate pages you build visually_](https://www.youtube.com/watch?v=AzxsHDjMA48).
+
+#### Supported page builders plugins
+
+* WPBakery Page Builder
+* Divi Builder
+* Cornerstone
+* Avia Builder (Enfold theme)
+* Beaver Builder
+* [Fusion Builder](https://theme-fusion.com/documentation/avada/translations/translation-basics/) (Avada theme)
+* [Elementor](https://wpml.org/documentation/plugins-compatibility/elementor/)
+* SiteOrigin Page Builder
+
