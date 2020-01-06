@@ -5,8 +5,13 @@ WPML includes its own automatic update and install process. After you install th
 1. Login to [WPML.org](https://wpml.org/account/).
 2. Buy the licence option that best fits your needs: « _**Blog**_ », « _**CMS**_ » or « _**Agency**_ ». « _CMS_ » is recommanded but take the latest if you're planing on developping more then 3 sites this year.
 3. [Download the plugin's ZIP files](https://wpml.org/account/downloads/) on your workstation.
-4. Unzip the files, then **upload each plugin folders** of them using FTP **-OR-** the « **_Upload Plugin_** » button available on the « _Add New Plugin_ » page from the Dashboard.
+4. Upload the plugin's folders on the server.
 5. Follow the [Installation instructions from WPML](https://wpml.org/faq/install-wpml/).
+
+**Note:** If you don't have an FTP account to access the server you can **_Upload Plugin_** using the button available on the « _Add New Plugin_ » page from the Dashboard.
+
+![Upload New Plugins](https://wpml.org/wp-content/uploads/2012/08/upload-plugin.jpg)
+
 
 ***
 
