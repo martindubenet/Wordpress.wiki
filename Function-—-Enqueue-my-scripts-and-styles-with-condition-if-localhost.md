@@ -1,10 +1,13 @@
-Open `/functions.php`
+Because I want the proper way to load my compiled Sass (.scss) files as my theme stylesheet within `wp_head` and add more JavaScript files within the `wp_foot`...
+
+1. Edit `/functions.php`
+2. Add the following function
 
 
 	/**
 	 * Enqueue scripts and styles with conditionnal REMOTE_ADDR.
 	 */
-	function example_cssjs_scripts() {
+	function mytheme_cssjs_scripts() {
 
 		// List all stylesheets
 		wp_register_style( 'ub_base-minified', get_template_directory_uri() . '/css/theme.min.css', array(), null, 'all' );
@@ -36,4 +39,4 @@ Open `/functions.php`
 			wp_enqueue_script( 'comment-reply' );
 		}
 	}
-	add_action( 'wp_enqueue_scripts', 'example_cssjs_scripts' );
+	add_action( 'wp_enqueue_scripts', 'mytheme_cssjs_scripts' );
