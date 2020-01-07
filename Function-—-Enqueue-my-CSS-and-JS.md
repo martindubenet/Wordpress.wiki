@@ -1,4 +1,8 @@
-Because I want the proper way to load my compiled Sass (.scss) files as my theme stylesheet within `wp_head` and add more JavaScript files within the `wp_foot`...
+Because I want the proper way to load my compiled Sass (.scss) files as my theme stylesheet within `wp_head` and add more JavaScript files within the `wp_foot`.
+
+And I also want to load the extended `.css` and `.css.map` files to use my web-inspector when developping on my workstation's localhost.
+
+***
 
 Edit **/functions.php** and add the following code to it:
 
