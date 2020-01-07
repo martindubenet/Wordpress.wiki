@@ -1,7 +1,6 @@
 Because I want the proper way to load my compiled Sass (.scss) files as my theme stylesheet within `wp_head` and add more JavaScript files within the `wp_foot`...
 
-1. Edit `/functions.php`
-2. Add the following function
+Edit **/functions.php** and add the following code to it:
 
 
 	/**
