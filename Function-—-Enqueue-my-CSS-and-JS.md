@@ -2,7 +2,7 @@ Because I want the proper way to load my compiled Sass (.scss) files as my theme
 
 And I also want to load the extended `.css` and `.css.map` files to use my web-inspector when developping on my workstation's localhost.
 
-Versionning files fix the cached CSS issues. So if localhost, `$fakeVersionNumber = rand(0,100);`. Else, `$fakeVersionNumber = date(z);` so it echos the day of the year from 1 to 365.
+Versionning files fix the cached CSS issues. So if localhost, `$fakeVersionNumber` match the date as « Year+Day+Hours+Min+Sec ». Else, `$fakeVersionNumber` match only « Year+Day » so the version change once a day.
 
 ***
 
@@ -23,12 +23,12 @@ Edit **/functions.php** and add the following code to it:
 		// Conditional loading for DEV (localhost)
 		if (in_array($_SERVER['REMOTE_ADDR'], array('127.0.0.1', '::1'))) {
 			// localhost
-			$fakeVersionNumber = rand(0,100);
+			$fakeVersionNumber = date(yzHis);
 			wp_enqueue_style( 'ub_base-local' );
 			wp_enqueue_style( 'ub_base-localmap' );
 		} else {
 			// NOT local
-			$fakeVersionNumber = date(z);
+			$fakeVersionNumber = date(yz);
 			wp_enqueue_style( 'ub_base-minified' );
 		}
 
