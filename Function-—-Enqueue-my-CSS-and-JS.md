@@ -2,7 +2,7 @@ Because I want the proper way to load my compiled Sass (.scss) files as my theme
 
 And I also want to load the extended `.css` and `.css.map` files to use my web-inspector when developping on my workstation's localhost.
 
-Versionning files fix the cached CSS issues. So if localhost, `$fakeVersionNumber = rand(0,100);`. Else, `$fakeVersionNumber = date(z);`.
+Versionning files fix the cached CSS issues. So if localhost, `$fakeVersionNumber = rand(0,100);`. Else, `$fakeVersionNumber = date(z);` so it echos the day of the year from 1 to 365.
 
 ***
 
