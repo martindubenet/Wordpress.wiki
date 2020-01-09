@@ -1,3 +1,5 @@
+A tutorial on [how to change your password through phpMyAdmin](https://wordpress.org/support/article/resetting-your-password/#through-phpmyadmin).
+
 # Required WP Plugins
 
 * [JetPack](https://wordpress.org/plugins/jetpack/)
