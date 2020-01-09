@@ -2,14 +2,15 @@
 
 ## Functions for Theme Dev
 
-* Header
+### Header
 
-`echo( get_template_directory_uri() )`
-`language_attributes()`
-`wp_head`
-`bloginfo()`
-`wp_nav_menu()`
+`echo( get_template_directory_uri() . 'style.css' )` will print the URL of the **parent** theme's directory + the file `style.css`. If you need the **child theme** URL, use `echo( get_stylesheet_directory_uri() . 'style.css' )`.
 
-* Miscelionious
+`language_attributes()` , 
+[wp_head](https://developer.wordpress.org/reference/hooks/wp_head/) , 
+[bloginfo](https://developer.wordpress.org/reference/functions/bloginfo/) , 
+[wp_nav_menu](https://codex.wordpress.org/Navigation_Menus)
+
+### Miscelionious
 
 `<?php esc_html_e( 'Skip to content', 'themeUI nav' ); ?>` For short UI strings. Very useful for translations using [WPML](/martindubenet/Wordpress/wiki/Plugin-—-WPML-translations).
