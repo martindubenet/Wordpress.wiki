@@ -2,7 +2,7 @@
 
 This function dates from 2010, so it may not work on latest Wordpress.
 
-> The following scripts requires this image in your theme's root: `/img/wp-admin/login-logo.png`
+> The following scripts requires this 280 x 140 pixels image located in your theme's root `/img/wp-admin/login-logo.png`.
 
     /**
      * Customize replace WordPress's logo shown in `wp-longin.php`
