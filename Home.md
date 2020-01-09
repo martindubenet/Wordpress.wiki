@@ -1,4 +1,4 @@
-A tutorial on [how to change your password through phpMyAdmin](https://wordpress.org/support/article/resetting-your-password/#through-phpmyadmin).
+A tutorial on [how to change your user password through phpMyAdmin](https://wordpress.org/support/article/resetting-your-password/#through-phpmyadmin) when you can't remember it for `/wp-login.php`.
 
 # Required WP Plugins
 
