@@ -10,7 +10,7 @@ This function dates from 2010, so it may not work on latest Wordpress.
     function custom_wplogin_style() {
         echo '<style type="text/css">
     .login #nav a {color:#00458A!important;} .login #nav a:hover {color:#005EBD!important;}
-    h1 a { display:block; margin:0 auto; width:280px; height:140px; background-image: url('.get_bloginfo('template_directory').'/img/wp-admin/login-logo.png)!important; background-position: center center; }
+    h1 a { display:block; margin:0 auto; width:280px; height:140px; background-image: url(' . get_template_directory_uri() . '/img/wp-admin/login-logo.png)!important; background-position: center center; }
     input.button-primary, button.button-primary, a.button-primary {border-color:#333; background:#00458A;}
     input.button-primary:hover, button.button-primary:hover, a.button-primary:hover {border-color:#333; background:#005EBD;}
     </style>';
