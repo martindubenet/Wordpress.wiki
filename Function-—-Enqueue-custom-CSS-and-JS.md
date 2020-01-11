@@ -10,6 +10,7 @@ Versionning files fix the cached CSS issues. So if localhost, `$fakeVersionNumbe
 
 Edit **/functions.php** and add the following code to it:
 
+
 	/**
 	 * Enqueue scripts and styles with conditionnal REMOTE_ADDR.
 	 */
@@ -32,23 +33,28 @@ Edit **/functions.php** and add the following code to it:
 
 		// Conditional loading for DEV (localhost)
 		if (in_array($_SERVER['REMOTE_ADDR'], array('127.0.0.1', '::1'))) {
-			// localhost
+			// IF localhost
 			$fakeVersionNumber = date('yzHis');
-			wp_enqueue_style( 'wpubp1-local' );
-			wp_enqueue_style( 'wpubp1-localmap' );
 
+			// IF this theme URI is not equal to parent theme URI
 			if ( get_stylesheet_directory_uri() === get_stylesheet_directory_uri() ) {
+				// load the `child-theme.css`
 				wp_enqueue_style( 'wpubp1-childtheme-local' );
 				wp_enqueue_style( 'wpubp1-childtheme-localmap' );
+			} else {
+				// load the `theme.css`
+				wp_enqueue_style( 'wpubp1-local' );
+				wp_enqueue_style( 'wpubp1-localmap' );
 			}
 		} else {
 			// NOT local
 			$fakeVersionNumber = date('yz');
-			wp_enqueue_style( 'wpubp1-minified' );
-
-			// if this theme is not equal to parent theme, load the `child-theme.css`
+			
+			// IF this theme URI is not equal to parent theme URI
 			if ( get_stylesheet_directory_uri() === get_stylesheet_directory_uri() ) {
 				wp_enqueue_style( 'wpubp1-childtheme-minified' );
+			} else {
+				wp_enqueue_style( 'wpubp1-minified' );
 			}
 		}
 
