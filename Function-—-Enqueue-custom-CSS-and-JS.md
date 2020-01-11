@@ -1,6 +1,6 @@
 Because I want the proper way to load my compiled Sass (.scss) files as my theme stylesheet within `wp_head` and add more JavaScript files within the `wp_foot`.
 
-I want to load `child-theme.css` ONLY if this is a CHILD THEME, not loading it if no CHILD THEME is used.
+I want to load `css/child-theme.*` ONLY if this is a **CHILD THEME**. Otherwise load the (parent) `css/theme.*`.
 
 And I also want to load the extended `.css` and `.css.map` files to use my web-inspector when developping on my workstation's localhost.
 
