@@ -13,7 +13,11 @@
 
 ### Miscelionious
 
-`<?php esc_html_e( 'Skip to content', 'themeUI nav' ); ?>` For short UI strings. Very useful for translations using [WPML](/martindubenet/Wordpress/wiki/Plugin-—-WPML-translations).
+#### Echo strings of text that will get translated by [WPML](/martindubenet/Wordpress/wiki/Plugin-—-WPML-translations)
+
+Very useful for short UI strings
+
+	<?php esc_html_e( 'Skip to content', 'themeUI nav' ); ?>
 
 
 #### Detect if this is a child theme
