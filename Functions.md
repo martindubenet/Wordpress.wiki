@@ -14,3 +14,16 @@
 ### Miscelionious
 
 `<?php esc_html_e( 'Skip to content', 'themeUI nav' ); ?>` For short UI strings. Very useful for translations using [WPML](/martindubenet/Wordpress/wiki/Plugin-—-WPML-translations).
+
+
+#### Detect if this is a child theme
+
+If this theme's URI is not equal to parent theme's URI, then _We are in a child theme_
+
+	<?php
+	if ( get_stylesheet_directory_uri() === get_stylesheet_directory_uri() ) :
+	?>
+		We are in a child theme
+	<?php
+	endif;
+	?>
