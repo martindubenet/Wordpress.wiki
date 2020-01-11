@@ -1,5 +1,7 @@
 Because I want the proper way to load my compiled Sass (.scss) files as my theme stylesheet within `wp_head` and add more JavaScript files within the `wp_foot`.
 
+I want to load `child-theme.css` ONLY if this is a CHILD THEME, not loading it if no CHILD THEME is used.
+
 And I also want to load the extended `.css` and `.css.map` files to use my web-inspector when developping on my workstation's localhost.
 
 Versionning files fix the cached CSS issues. So if localhost, `$fakeVersionNumber` match the date as « Year+Day+Hours+Min+Sec ». Else, `$fakeVersionNumber` match only « Year+Day » so the version change once a day.
@@ -50,21 +52,10 @@ Edit **/functions.php** and add the following code to it:
 			}
 		}
 
-		// Conditional loading for CHILD THEME DEV (localhost)
-		if ( get_stylesheet_directory_uri() === get_stylesheet_directory_uri() ) {
-			$fakeVersionNumber = date('yzHis');
-			wp_enqueue_style( 'wpubp1-childtheme-local' );
-			wp_enqueue_style( 'wpubp1-childtheme-localmap' );
-		} else {
-			// NOT local
-			$fakeVersionNumber = date('yz');
-			wp_enqueue_style( 'wpubp1-childtheme-minified' );
-		}
-
 		// bootstrap4 requirements
-		wp_enqueue_script( 'bs4_jquery3', 'https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js', null, null, true );
-		wp_enqueue_script( 'bs4_popperjs', 'https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/popper.min.js');
-		wp_enqueue_script( 'bs4_minified', 'https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js' );
+		wp_enqueue_script( 'bs4_jquery3', 'https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js', null, null, false ); // false = <header>
+		wp_enqueue_script( 'bs4_popperjs', 'https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/popper.min.js', null, null, true );
+		wp_enqueue_script( 'bs4_minified', 'https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js', null, null, true );
 
 		// underscores scripts
 		wp_enqueue_script( 'wpubp1-navigation', get_template_directory_uri() . '/js/navigation.js', array(), $fakeVersionNumber, true );
