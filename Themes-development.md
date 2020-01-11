@@ -21,3 +21,8 @@ Installing the following plugins via NPM offers the advantage of setting a commo
 * [**Font Awesome 5**](https://fontawesome.com/how-to-use/on-the-web/setup/using-package-managers)
 * ~[**Gulp** and **Gulp Sass**](https://www.npmjs.com/package/gulp-sass) for [automating SASS compilation](https://code.visualstudio.com/docs/languages/css#_automating-sassless-compilation).~ — _Adds way too much dependencies. I prefer to use **Live Sass Compiler** plugin in my [_VS Code_ editor](/martindubenet/wed-dev/wiki/app-•-Visual-Studio-Code).
 * ~[**jQuery**](https://www.npmjs.com/package/jquery)~ — _Link to minified version on CDN instead_.
+
+
+
+[wp-bootstrap-navwalker](https://wp-bootstrap.github.io/wp-bootstrap-navwalker/) : A custom WordPress _Nav Walker_ Class to fully implement the Bootstrap 4 navigation style in a custom theme using the WordPress built in [wp_nav_menu](https://codex.wordpress.org/Navigation_Menus) feature. 
+Read more about it [_Proper WordPress menus with Bootstrap 4_](https://www.adampatterson.ca/2017/proper-wordpress-menus-bootstrap-4/).
