@@ -15,7 +15,7 @@
 
 #### Echo translation ready strings of text
 
-Very useful for short strings used as, for example, `title` attributes and more.
+Very useful for short strings used as, for example, `title` attributes that you want to get translated by [WPML](/martindubenet/Wordpress/wiki/Plugin-—-WPML-translations) later on.
 
 	<?php esc_html_e( 'Skip to content', 'themeUI nav' ); ?>
 
