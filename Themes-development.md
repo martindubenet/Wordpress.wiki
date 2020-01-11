@@ -28,3 +28,15 @@ Installing the following plugins via NPM offers the advantage of setting a commo
 
 [wp-bootstrap-navwalker](https://wp-bootstrap.github.io/wp-bootstrap-navwalker/) : A custom WordPress _Nav Walker_ Class to fully implement the Bootstrap 4 navigation style in a custom theme using the WordPress built in [wp_nav_menu](https://codex.wordpress.org/Navigation_Menus) feature. 
 Read more about it [_Proper WordPress menus with Bootstrap 4_](https://www.adampatterson.ca/2017/proper-wordpress-menus-bootstrap-4/).
+
+Code example
+
+	<?php
+	wp_nav_menu( array(
+		'theme_location'	=> 'header-main-nav',
+		'container'		=> 'section',
+		'menu_id'		=> 'headerMainMenu',
+		'menu_class'		=> 'collapse navbar-collapse',
+		'walker'		=> new wp_bootstrap_navwalker()
+	) );
+	?>
