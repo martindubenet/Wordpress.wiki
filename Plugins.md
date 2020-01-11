@@ -1,3 +1,5 @@
+## [WPML](/martindubenet/Wordpress/wiki/Plugin-—-WPML-translations)
+
 **WPML** is a major plugin for coding clean multiligual themes. The authors listed [plugins that are compatible with _WPML_](https://wpml.org/documentation/plugins-compatibility/). You should first navigate that list before choosing new plugins for your Wordpress site.
 
 ## Referencing related plugins that _you should_ install
