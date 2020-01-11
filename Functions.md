@@ -13,9 +13,9 @@
 
 ### Miscelionious
 
-#### Echo strings of text that will get translated by [WPML](/martindubenet/Wordpress/wiki/Plugin-—-WPML-translations)
+#### Echo translation ready strings of text
 
-Very useful for short UI strings
+Very useful for short strings used as, for example, `title` attributes and more.
 
 	<?php esc_html_e( 'Skip to content', 'themeUI nav' ); ?>
 
