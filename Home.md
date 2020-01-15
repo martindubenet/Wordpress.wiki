@@ -16,7 +16,7 @@ Interactive visualization of the [Wordpress template hierarchy](https://develope
 2. **[_underscores.me_](http://underscores.me/) :** 
 A free, open sourced [on Github](/automattic/_s), starter theme maintain by _Automatic_, the company behind the Wordpress solution. This theme, **NOT to be used as _Parent Theme_**, is given away to Wordpress.org developers as a clean vanilla theme to start from when integrating mockups as a one time custom theme.
 
-## Beginners ressources
+## Helpful ressources
 
 * [Codex](https://codex.wordpress.org/)
 * [WordPress Support](https://wordpress.org/support/) (_portal_)
@@ -24,6 +24,7 @@ A free, open sourced [on Github](/automattic/_s), starter theme maintain by _Aut
 * [Wordpress.tv](https://wordpress.tv/) : Free videos tutorials
 * **Getting Started with WP.ORG Custom Theming :** <https://developer.wordpress.org/themes/getting-started/>
 * « **[_The Wordpress loop explained for beginners_](https://www.elegantthemes.com/blog/tips-tricks/the-wordpress-loop-explained-for-beginners)** » is simply the best blog post I've find to get an easy for (non experienced PHP) coders to understand this WP basic feature.
+* [SmashingMagazine's Wordpress](https://www.smashingmagazine.com/category/wordpress/) related articles.
 
 ## Custom Theme Development
 
