@@ -30,6 +30,10 @@ A free, open sourced [on Github](/automattic/_s), starter theme maintain by _Aut
 
 > _See my_ [**Functions** _documentation here_](/martindubenet/Wordpress/wiki/Functions).
 
+### Wordpress native icons
+
+See the list of all available [SVG **dashicons** here](https://github.com/WordPress/dashicons/tree/master/sources/svg).
+
 ### Theme Unit Test Data
 WordPress's theme unit test data is an XML data file, maintained by [Automattic](https://automattic.com/), that contains dummy content for WordPress theme development. It is used by WordPress theme developers to test their themes. It is also used by WordPress theme review team to test the themes for inclusion in WordPress theme directory.
 
