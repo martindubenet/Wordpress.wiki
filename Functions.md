@@ -7,6 +7,7 @@
 | get_stylesheet_directory_uri() | Prints the complete path of the actual (child) theme. | `echo( get_stylesheet_directory_uri() . 'css/child-style.css' )` |
 | language_attributes() | Prints the language selected in the Dashboard Settings | `<html <?php language_attributes(); ?> >` |
 | register_nav_menus() | Prints an unordered list of the navigation that is designed via the [wp_nav_menu](https://codex.wordpress.org/Navigation_Menus) feature from the Dashboard's Style/Menus. | `<?php wp_nav_menu( array( 'theme_location' => 'header-main-nav', 'container' => 'section', 'menu_id' => 'headerMainMenu',  'menu_class' => 'collapse navbar-collapse', 'walker' => new wp_bootstrap_navwalker() ) ); ?>` |
+| [get_the_excerpt()](https://developer.wordpress.org/reference/functions/the_excerpt/) | Display the post excerpt. | `<meta name="description" content="<?php echo wp_strip_all_tags( get_the_excerpt(), true ); ?>" />` |  
 
 ## For theme developers
 
