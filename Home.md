@@ -28,6 +28,8 @@ A free, open sourced [on Github](/automattic/_s), starter theme maintain by _Aut
 
 ## Custom Theme Development
 
+> _See my [**functions** documentation here](/martindubenet/Wordpress/wiki/Functions)_
+
 ### Theme Unit Test Data
 WordPress's theme unit test data is an XML data file, maintained by [Automattic](https://automattic.com/), that contains dummy content for WordPress theme development. It is used by WordPress theme developers to test their themes. It is also used by WordPress theme review team to test the themes for inclusion in WordPress theme directory.
 
@@ -38,17 +40,6 @@ WordPress's theme unit test data is an XML data file, maintained by [Automattic]
 5. Click the **Choose** button and select the XML file you downloaded (from step 1).
 6. Your done. You shouild now have a wide variaty of contents to develop your theme with.
 
-### Important Functions for Custom Theming
-
-| [**developer.wordpress.org/reference/functions**](https://developer.wordpress.org/reference/functions/) |
-| --- |
-
-* `add_editor_style` : https://developer.wordpress.org/reference/functions/add_editor_style/
-* `esc_html_e` : https://developer.wordpress.org/reference/functions/esc_html_e/
-* `get_header` : https://codex.wordpress.org/Function_Reference/get_header/
-* `register_post_type` : https://developer.wordpress.org/reference/functions/register_post_type/
-* `the_excerpt` : https://developer.wordpress.org/reference/functions/the_excerpt/
-* `wp_nav_menu` : https://developer.wordpress.org/reference/functions/wp_nav_menu/
 
 ## Code validation
 
