@@ -10,6 +10,23 @@
 
 ## For theme developers
 
+### Get Header, Footer and Sidebar within your template `page-example.php`
+
+    <?php
+    /**
+     * Template Name: Example
+     */
+    get_header();
+    ?>
+
+    ...
+
+    <?php
+    get_sidebar();
+    get_footer();
+    ?>
+
+
 ### Echo translation ready strings of text
 
 Very useful for short strings used as, for example, `title` attributes that you want to get translated by [WPML](/martindubenet/Wordpress/wiki/Plugin-—-WPML-translations) later on.
