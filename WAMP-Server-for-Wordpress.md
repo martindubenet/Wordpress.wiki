@@ -1,3 +1,7 @@
+Bash terminal command line to go to my local Wamp environment:
+
+    cd c: && cd /c/wamp64/www/
+
 # Setting-up WAMPserver
 
 ## Install WAMPserver
