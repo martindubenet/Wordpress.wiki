@@ -22,9 +22,26 @@ Bash terminal command line to go to my local Wamp environment:
 
 ## Launch Worspress for the first time
 
+### Create my local **MySQL** database
+
+* Go to **http://localhost/**
+* From the WAMP Dashboard, click on [**phpmyadmin**](http://localhost/phpmyadmin/)
+
+| Login window | Value |
+| --- | --- |
+| **Username** | `root` |
+| **Password** | _leave empty_ |
+| **Server Choice** | Select `MySQL` instead of ~`MariaDB`~ |
+
+* Create your new database.
+
+### Fill in your database infos
+
 7. Before launching it, copy/paste `/wp-config-sample.php` from the root directery of Wordpress.
 8. Rename that copied file to `/wp-config.php`.
 9. Open `/wp-config.php` to edit the following MySQL settings:
+
+> _Since WAMPserver now install **MariaDB** by default, if you use the traditional MySQL database set-up, you need to add the **Port defined for MySQL** value that is defined on the `localhost` page. So far mine is `3308` but that can change._
 
 ```
 // ** MySQL settings - You can get this info from your web host ** //
@@ -32,24 +49,16 @@ Bash terminal command line to go to my local Wamp environment:
 define( 'DB_NAME', 'database_name_here' );
 
 /** MySQL database username */
-define( 'DB_USER', 'username_here' );
+define( 'DB_USER', 'root' );
 
 /** MySQL database password */
-define( 'DB_PASSWORD', 'password_here' );
+define( 'DB_PASSWORD', '' );
 
-/** MySQL hostname */
-define( 'DB_HOST', 'localhost' );
-```
-10. Fill in your database infos.
-
-> Since WAMPserver now install **MariaDB** by default, if you use the traditional MySQL database set-up, you need to add the _**Port defined for MySQL**_ value that is defined on the `localhost` page. So far mine is `3308` but that can change.
-
-```
 /** MySQL hostname */
 define( 'DB_HOST', 'localhost:3308' );
 ```
 
-11. http://localhost/scintendance.com/admin/install.php
+11. http://localhost/MY_WP_SITE/admin/install.php
 12. The `install.php` will ask to choose the default language for the admin view.
 13. Fillin the basic informations for your Wordpress site: `Site Title`, `Use name`, `Password`, `Your Email` and, if your are developping a new site live on a server, make sure to check the option `Search Engine Visibility ✅` so the `<meta name="robots">` content value will display **noindex,nofollow** until you uncheck it from the Dashboard.
 14. Click _Install Wordpress_ and **you're done!**
