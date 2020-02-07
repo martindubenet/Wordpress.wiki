@@ -13,6 +13,8 @@ Bash terminal command line to go to my local Wamp environment:
 2. Launch it and make sure to check **`✅ MySQL` in the installer window** since it is no more installed by default.
 3. After getting it installed, Start it. You should get a green icon if everything is OK.
 
+4. Define your [timezone in PHP](https://www.php.net/manual/en/timezones.php) ➥ php.ini ➥ **date.timezone ="~UTC~"** : `date.timezone ="America/New_York"`
+
 4. GO to http://localhost/phpmyadmin/.
 
 > _**NOTE 2: No password!** When starting phpMyAdmin, you will be asked for a user name and password. After installing Wampserver 3, the default username is "root" (without quotes) and there is no password, which means that you must leave the form Password box empty._
