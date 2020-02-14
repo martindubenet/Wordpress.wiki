@@ -4,6 +4,8 @@ Bash terminal command line to go to my local Wamp environment:
 
 # Setting-up WAMPserver
 
+> _Always useful to have this PHP var_ `$localhost_ip = "127.0.0.1";` _when setting up a web dev environment._
+
 ## Install WAMPserver
 
 1. Download `wampserverX.X.X_x64.exe`
