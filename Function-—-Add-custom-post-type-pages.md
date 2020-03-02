@@ -42,7 +42,7 @@ function customTheme_jobPostType_init() {
 		'supports'           => array( 'title', 'editor', 'author', 'thumbnail', 'custom-fields', 'excerpt', 'comments' )
 	);
 
-	register_post_type( 'book', $args );
+	register_post_type( 'jobpost', $args );
 }
 add_action( 'init', 'customTheme_jobPostType_init' );
 ```
