@@ -1,3 +1,5 @@
+Adding the labels `'thisTheme'` makes it compatible with the multi-lingual plugin **WPML**.
+ 
 ```
 /**
  * Add custom post-type `Job post`.
