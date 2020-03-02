@@ -49,7 +49,7 @@ add_action( 'init', 'customTheme_jobPostType_init' );
 
 ## Gutenberg editor
 
-In the code snippet above, you need to set `'show_in_rest' => true` to enable 
+In the code snippet above, you need to set `'show_in_rest' => true` to enable the new [Gutenberg editor in custom post-type](https://wordpress.stackexchange.com/a/331516/179690).
 
 ## Custom Fields Metabox
 
