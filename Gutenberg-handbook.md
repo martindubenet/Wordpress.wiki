@@ -1,6 +1,6 @@
 ### Tutorials
 
-* [Gutenberg from Scratch](https://www.youtube.com/watch?v=J71to18QaXs&list=PLriKzYyLb28lHhftzU7Z_DJ32mvLy4KKH) playlist:
+* **[Gutenberg from Scratch](https://www.youtube.com/watch?v=J71to18QaXs&list=PLriKzYyLb28lHhftzU7Z_DJ32mvLy4KKH) playlist:**
   1. Customize Global Theme Features: https://youtu.be/J71to18QaXs
   2. How to Create a Custom Block: https://youtu.be/2CGFLwSoDbY
   3. NPM Build Setup for Gutenberg: https://youtu.be/jwIpsW3UoUI
