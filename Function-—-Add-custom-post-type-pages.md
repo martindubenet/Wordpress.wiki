@@ -1,4 +1,4 @@
-Adding the labels `'thisTheme'` makes it compatible with the multi-lingual plugin **WPML**.
+> _NOTE: Adding the labels `'thisTheme'` makes it compatible with the multi-lingual plugin **WPML**._
  
 ```
 /**
@@ -46,3 +46,12 @@ function customTheme_jobPostType_init() {
 }
 add_action( 'init', 'customTheme_jobPostType_init' );
 ```
+
+## Gutenberg editor
+
+In the code snippet above, you need to set `'show_in_rest' => true` to enable 
+
+## Custom Fields Metabox
+
+1. **functions.php:** In the code snippet above, in the last lines, regarding the `support` array, you nee to list `custom-fields`.
+2. From the dashboard, go to your post page and follow this tutorial: https://kaspars.net/blog/custom-fields-metabox-gutenberg
