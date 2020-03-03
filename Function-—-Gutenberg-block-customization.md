@@ -72,7 +72,7 @@ function gutenberg_block_settings () {
 			array(
 				'name' => 'Primary',
 				'slug' => 'primary',
-				'color' => '#E10000',
+				'color' => '#E10000'
 			),
 			array(
 				'name' => 'Dark (text)',
