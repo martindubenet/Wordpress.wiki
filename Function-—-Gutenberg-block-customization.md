@@ -1,32 +1,19 @@
 The following blocks of code will allow customisation of **Gutenberg's Block Options** from the aside menu.
 
+The exemple below is suited for a **parent theme** but if in a child theme, where `function gutenberg_block_settings()`
+
 > _Read more about_ [Theme Support](https://developer.wordpress.org/block-editor/developers/themes/theme-support/) _for developpers_
 
-### `/functions.php`
+## Child theme
+
+Just paste this in your child theme's « /functions.php » page:
 
 ```
 /**
  * Customizing Gutenberg's Block Options
- * tutorial: www.youtube.com/watch?v=J71to18QaXs&list=PLriKzYyLb28lHhftzU7Z_DJ32mvLy4KKH&index=2
+ * @link https://developer.wordpress.org/block-editor/developers/themes/theme-support/
  */
-require get_template_directory() . '/inc/gutenberg-block-settings.php';
-```
-
-### `/inc/gutenberg-block-settings.php`
-
-```
-<?php
-
-/**
- * Custom Gutenberg Block
- */
-
-/**
- * Customizing Gutenberg's Block Options
- * tutorial: www.youtube.com/watch?v=J71to18QaXs&list=PLriKzYyLb28lHhftzU7Z_DJ32mvLy4KKH&index=2
- */
-
-function gutenberg_block_settings () {
+function gutenberg_block_settings() {
 	
 	// Text
 	add_theme_support( 'editor-font-sizes',
@@ -135,5 +122,34 @@ function gutenberg_block_settings () {
 }
 
 add_action( 'after_setup_theme', 'gutenberg_block_settings' );
+?>
+```
+
+## Parent theme
+
+If in a parent theme, you should use Wordpress « /inc » repository to store your function. Then import it using the `require get_the_template_directory()` method as shown below.
+
+### `/functions.php`
+
+```
+/**
+ * Customizing Gutenberg's Block Options
+ * @link https://developer.wordpress.org/block-editor/developers/themes/theme-support/
+ */
+require get_template_directory() . '/inc/gutenberg-block-settings.php';
+```
+
+### `/inc/gutenberg-block-settings.php`
+
+```
+<?php
+/**
+ * Customizing Gutenberg's Block Options
+ * @link https://developer.wordpress.org/block-editor/developers/themes/theme-support/
+ */
+function gutenberg_block_settings() {
+  ...(copy/paste the function here)...
+}
+add_action( 'init', 'gutenberg_block_settings' );
 ?>
 ```
