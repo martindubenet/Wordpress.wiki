@@ -6,7 +6,7 @@ The exemple below is suited for a **parent theme** but if in a child theme, wher
 
 ## Child theme
 
-Just paste this in your child theme's « /functions.php » page:
+Just paste this in your child theme's « **/functions.php** » page:
 
 ```
 /**
