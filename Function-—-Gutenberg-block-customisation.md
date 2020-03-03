@@ -9,11 +9,10 @@ The following blocks of code will allow customisation of **Gutenberg's Block Opt
  * Customizing Gutenberg's Block Options
  * tutorial: www.youtube.com/watch?v=J71to18QaXs&list=PLriKzYyLb28lHhftzU7Z_DJ32mvLy4KKH&index=2
  */
-require get_template_directory() . '/inc/gutenberg-text-settings.php';
-require get_template_directory() . '/inc/gutenberg-color-settings.php';
+require get_template_directory() . '/inc/gutenberg-block-settings.php';
 ```
 
-### `/inc/gutenberg-text-settings.php`
+### `/inc/gutenberg-block-settings.php`
 
 ```
 <?php
@@ -22,108 +21,119 @@ require get_template_directory() . '/inc/gutenberg-color-settings.php';
  * Custom Gutenberg Block
  */
 
-function my_gutenberg_text_settings () {
+/**
+ * Customizing Gutenberg's Block Options
+ * tutorial: www.youtube.com/watch?v=J71to18QaXs&list=PLriKzYyLb28lHhftzU7Z_DJ32mvLy4KKH&index=2
+ */
 
+function gutenberg_block_settings () {
+	
+	// Text
 	add_theme_support( 'editor-font-sizes',
 		array(
 
 			array(
-				'name' => 'Default text',
-				'slug' => 'Slug',
+				'name' => __('Default text', 'wpub-scintendance1'),
+				'slug' => 'base',
 				'size' => 16
 			),
 			array(
-				'name' => 'Heading 2',
-				'slug' => 'Slug',
+				'name' => __('Heading 2 ↑↑↑', 'wpub-scintendance1'),
+				'slug' => 'heading-level-2',
 				'size' => 32
+			),
+			array(
+				'name' => __('Heading 3 ↑↑', 'wpub-scintendance1'),
+				'slug' => 'heading-level-3',
+				'size' => 22
+			),
+			array(
+				'name' => __('Heading 4 ↑', 'wpub-scintendance1'),
+				'slug' => 'heading-level-4',
+				'size' => 20
+			),
+			array(
+				'name' => __('Small ↓', 'wpub-scintendance1'),
+				'slug' => 'small',
+				'size' => 14
+			),
+			array(
+				'name' => __('X-small ↓↓', 'wpub-scintendance1'),
+				'slug' => 'smallest',
+				'size' => 12
 			)
 		)
 	);
-}
 
-add_action( 'init', 'my_gutenberg_text_settings' );
-?>
-```
-
-### `/inc/gutenberg-color-settings.php`
-
-```
-<?php
-
-/**
- * Custom Gutenberg Block
- */
-
-function my_gutenberg_color_settings () {
-
+	// Colors
 	add_theme_support( 'editor-color-palette',
 		array(
 
 			array(
 				'name' => 'Primary',
-				'slug' => 'Slug',
-				'color' => '#E10000'
+				'slug' => 'primary',
+				'color' => '#E10000',
 			),
 			array(
 				'name' => 'Dark (text)',
-				'slug' => 'Slug',
+				'slug' => 'dark',
 				'color' => '#313131'
 			),
 			array(
 				'name' => 'Gray Darker',
-				'slug' => 'Slug',
+				'slug' => 'gray-darker',
 				'color' => '#707070'
 			),
 			array(
 				'name' => 'Gray Dark',
-				'slug' => 'Slug',
+				'slug' => 'gray-dark',
 				'color' => '#707070'
 			),
 			array(
 				'name' => 'Gray',
-				'slug' => 'Slug',
+				'slug' => 'gray',
 				'color' => '#D1CDCD'
 			),
 			array(
 				'name' => 'Gray Light',
-				'slug' => 'Slug',
+				'slug' => 'gray-light',
 				'color' => '#EFEFEF'
 			),
 			array(
 				'name' => 'Gray Lighter',
-				'slug' => 'Slug',
+				'slug' => 'gray-lighter',
 				'color' => '#FAFAFA'
 			),
 			array(
-				'name' => 'Light',
-				'slug' => 'Slug',
+				'name' => 'White',
+				'slug' => 'white',
 				'color' => '#FFFFFF'
 			),
 			array(
 				'name' => 'Info alert',
-				'slug' => 'Slug',
+				'slug' => 'alert-info',
 				'color' => '#32ACF3'
 			),
 			array(
 				'name' => 'Success alert',
-				'slug' => 'Slug',
+				'slug' => 'alert-success',
 				'color' => '#28A745'
 			),
 			array(
 				'name' => 'Danger alert',
-				'slug' => 'Slug',
+				'slug' => 'alert-danger',
 				'color' => '#DC3545'
 			),
 			array(
 				'name' => 'Warning alert',
-				'slug' => 'Slug',
+				'slug' => 'alert-warning',
 				'color' => '#FFC107'
 			)
 		)
 	);
+	
 }
 
-add_action( 'init', 'my_gutenberg_color_settings' );
-
+add_action( 'after_setup_theme', 'gutenberg_block_settings' );
 ?>
 ```
