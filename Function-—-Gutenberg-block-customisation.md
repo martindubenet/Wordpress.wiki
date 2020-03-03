@@ -1,4 +1,6 @@
-### `functions.php`
+The following blocks of code will allow customisation of **Gutenberg's Block Options** from the aside menu.
+
+### `/functions.php`
 
 ```
 /**
@@ -9,7 +11,7 @@ require get_template_directory() . '/inc/gutenberg-text-settings.php';
 require get_template_directory() . '/inc/gutenberg-color-settings.php';
 ```
 
-### `gutenberg-text-settings.php`
+### `/inc/gutenberg-text-settings.php`
 
 ```
 <?php
@@ -18,7 +20,7 @@ require get_template_directory() . '/inc/gutenberg-color-settings.php';
  * Custom Gutenberg Block
  */
 
-function ubp1_gutenberg_text_settings () {
+function my_gutenberg_text_settings () {
 
 	add_theme_support( 'editor-font-sizes',
 		array(
@@ -37,11 +39,11 @@ function ubp1_gutenberg_text_settings () {
 	);
 }
 
-add_action( 'init', 'ubp1_gutenberg_text_settings' );
+add_action( 'init', 'my_gutenberg_text_settings' );
 ?>
 ```
 
-### `gutenberg-color-settings.php`
+### `/inc/gutenberg-color-settings.php`
 
 ```
 <?php
@@ -50,7 +52,7 @@ add_action( 'init', 'ubp1_gutenberg_text_settings' );
  * Custom Gutenberg Block
  */
 
-function ubp1_gutenberg_color_settings () {
+function my_gutenberg_color_settings () {
 
 	add_theme_support( 'editor-color-palette',
 		array(
@@ -119,7 +121,7 @@ function ubp1_gutenberg_color_settings () {
 	);
 }
 
-add_action( 'init', 'ubp1_gutenberg_color_settings' );
+add_action( 'init', 'my_gutenberg_color_settings' );
 
 ?>
 ```
