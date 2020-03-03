@@ -1,5 +1,7 @@
 The following blocks of code will allow customisation of **Gutenberg's Block Options** from the aside menu.
 
+> _Read more about_ [Theme Support](https://developer.wordpress.org/block-editor/developers/themes/theme-support/) _for developpers_
+
 ### `/functions.php`
 
 ```
