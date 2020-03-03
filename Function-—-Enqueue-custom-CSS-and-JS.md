@@ -8,6 +8,14 @@ Versionning files fix the cached CSS issues. So if localhost, `$fakeVersionNumbe
 
 ***
 
+>
+> `get_stylesheet_directory_uri()` = Parant theme.
+>
+> `get_template_directory_uri()` = Child theme's path.
+>
+
+***
+
 Edit **/functions.php** and add the following code to it:
 
 ```
