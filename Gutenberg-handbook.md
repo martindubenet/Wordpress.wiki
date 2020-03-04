@@ -1,6 +1,6 @@
 ## Features
 
-* All (and only) the **floating** images are now wrapped witin a `<div class="wp-block-image">`. See the [doc here](https://developer.wordpress.org/block-editor/developers/themes/theme-support/#wide-alignments-and-floats) and an [example here](https://codepen.io/joen/pen/zLWvrW).
+* All (and only) the **floating** images are now wrapped within a `<div class="wp-block-image">`. See the [doc here](https://developer.wordpress.org/block-editor/developers/themes/theme-support/#wide-alignments-and-floats) and an [example here](https://codepen.io/joen/pen/zLWvrW).
 
 ### Tutorials
 
