@@ -20,3 +20,20 @@
 ### Theme Support
 
 * https://developer.wordpress.org/block-editor/developers/themes/theme-support/
+
+#### Function `add_theme_support`
+
+* https://developer.wordpress.org/reference/functions/add_theme_support/
+
+##### Native parameters
+
+* custom-background
+* custom-header
+* custom-header-uploads
+* custom-logo
+* html5
+* post-formats
+* post-thumbnails
+* responsive-embeds
+* starter-content
+* title-tag
