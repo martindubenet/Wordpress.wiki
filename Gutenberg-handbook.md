@@ -1,3 +1,7 @@
+## Features
+
+* All (and only) the floating images are now wrapped witin a `<div class="wp-block-image">`. See the [example here](https://codepen.io/joen/pen/zLWvrW).
+
 ### Tutorials
 
 * **[Gutenberg from Scratch](https://www.youtube.com/watch?v=J71to18QaXs&list=PLriKzYyLb28lHhftzU7Z_DJ32mvLy4KKH) playlist:**
