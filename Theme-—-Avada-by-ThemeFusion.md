@@ -1,0 +1,3 @@
+Les thèmes préfabriqués d’Avada sont en réalité des DÉMOs contruient avec le thème enfant « Avada-Child-Theme » qui lui est basé sur le thème parent « Avada ».
+
+Each DEMO theme, like [Electrician](https://avada.theme-fusion.com/electrician/) or [Driving](https://avada.theme-fusion.com/driving/), are in fact NOT _child-themes_ but pure contents that you can download by navigating to « Dashboard ➥ Avada ➥ Demos ».
