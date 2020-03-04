@@ -158,7 +158,7 @@ add_action( 'init', 'gutenberg_block_settings' );
 
 ```
 
-/* ----------------------------------
+/** ------------------
 * PIGMENTS
 */
 
@@ -179,7 +179,7 @@ $pigment_succes: 	#28a745;
 $pigment_warning: 	#ffc107;
 $pigment_danger: 	#dc3545;
 
-/**
+/** ------------------
  * GUTENBERG EDITOR
  * refers to function `wpubp1_gutenberg_block_settings()`
  * @link /wpubp1/inc/gutenberg-block-settings.php
