@@ -179,10 +179,10 @@ $pigment_succes: 	#28a745;
 $pigment_warning: 	#ffc107;
 $pigment_danger: 	#dc3545;
 
+
 /** ------------------
  * GUTENBERG EDITOR
- * refers to function `wpubp1_gutenberg_block_settings()`
- * @link /wpubp1/inc/gutenberg-block-settings.php
+ * refers to function `gutenberg_block_settings()`
  */
 
 .has-background {
