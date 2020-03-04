@@ -153,3 +153,34 @@ function gutenberg_block_settings() {
 add_action( 'init', 'gutenberg_block_settings' );
 ?>
 ```
+
+## CSS class
+
+```
+/**
+ * GUTENBERG EDITOR
+ * refers to function `wpubp1_gutenberg_block_settings()`
+ * @link /wpubp1/inc/gutenberg-block-settings.php
+ */
+
+.has-background {
+	.has-primary-background-color 		{ background-color: $pigment_primary; }
+	.has-dark-background-color 		{ background-color: $pigment_dark; }
+	.has-gray-darker-background-color 	{ background-color: $pigment_grayDarker; }
+	.has-gray-dark-background-color 	{ background-color: $pigment_grayDark; }
+	.has-gray-background-color 		{ background-color: $pigment_gray; }
+	.has-gray-light-background-color 	{ background-color: $pigment_grayLight; }
+	.has-gray-lighter-background-color 	{ background-color: $pigment_grayLighter; }
+	.has-white-background-color 		{ background-color: $white; }
+}
+.has-text-color {
+	.has-primary-color 			{ color: $pigment_primary; }
+	.has-dark-color 			{ color: $pigment_dark; }
+	.has-gray-darker-color 			{ color: $pigment_grayDarker; }
+	.has-gray-dark-color 			{ color: $pigment_grayDark; }
+	.has-gray-color 			{ color: $pigment_gray; }
+	.has-gray-light-color 			{ color: $pigment_grayLight; }
+	.has-gray-lighter-color 		{ color: $pigment_grayLighter; }
+	.has-white-color 			{ color: $white; }
+}
+```
