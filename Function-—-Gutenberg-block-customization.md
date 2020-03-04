@@ -157,6 +157,28 @@ add_action( 'init', 'gutenberg_block_settings' );
 ## CSS class
 
 ```
+
+/* ----------------------------------
+* PIGMENTS
+*/
+
+// colors
+$pigment_primary: 	#2a7fff;
+$pigment_secondary: 	#9061D4; // alternative accent color
+// shades
+$pigment_light: 	#fff;
+$pigment_dark: 		#313131;
+$pigment_grayDarker: 	#707070;
+$pigment_grayDark: 	#a8a8a8;
+$pigment_gray: 		#ccc;
+$pigment_grayLight: 	#efefef;
+$pigment_grayLighter: 	#fafafa;
+// alerts
+$pigment_info: 		#32acf3;
+$pigment_succes: 	#28a745;
+$pigment_warning: 	#ffc107;
+$pigment_danger: 	#dc3545;
+
 /**
  * GUTENBERG EDITOR
  * refers to function `wpubp1_gutenberg_block_settings()`
