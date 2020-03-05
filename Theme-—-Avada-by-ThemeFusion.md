@@ -13,3 +13,17 @@ Those DEMOs are purely created using the Avada Theme Options available via « Da
 ### Fusion Design Elements
 
 - https://avada.theme-fusion.com/design-elements/
+
+#### Text 
+
+No `<p>` tags
+
+```
+Lorem ipsum
+```
+
+#### Title
+
+```
+[fusion_highlight color="" text_color="" rounded="no" class="" id=""]Lorem ipsum[/fusion_highlight]
+```
