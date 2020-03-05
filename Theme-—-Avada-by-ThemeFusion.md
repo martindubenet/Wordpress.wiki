@@ -9,3 +9,7 @@ Those DEMOs are purely created using the Avada Theme Options available via « Da
 ## Avada Theme Options
 
 - https://theme-fusion.com/documentation/avada/options/
+
+### Fusion Design Elements
+
+- https://avada.theme-fusion.com/design-elements/
