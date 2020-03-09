@@ -22,7 +22,7 @@ Bash terminal command line to go to my local Wamp environment:
 > _**NOTE 2: No password!** When starting phpMyAdmin, you will be asked for a user name and password. After installing Wampserver 3, the default username is "root" (without quotes) and there is no password, which means that you must leave the form Password box empty._
 
 6. In the login form: _USERNAME_: `root` ; Leave the _PASSWORD_ empty ; _SERVICE CHOICE_: **MySQL** option.
-7. Following this video tutorial on [How to create database in phpMyAdmin WAMP SERVER](https://youtu.be/C-50GV2uUu0)
+7. Following this video tutorial on [How to create database in phpMyAdmin WAMP SERVER](https://youtu.be/C-50GV2uUu0?t=126)
 
 ## Launch Worspress for the first time
 
