@@ -31,6 +31,10 @@
 
 * [WP Slick Slider and Image Carousel](https://wordpress.org/plugins/wp-slick-slider-and-image-carousel/) is a robust responsive slider based on the excellent [jQuery Slick carousel](https://kenwheeler.github.io/slick/). I have a minimalistic tutorial regarding how to [custom style it here](https://jsfiddle.net/MartinDubeNet/fdtx1k8s/).
 
+#### Image banqs
+
+* [Instant images](https://wordpress.org/plugins/instant-images/) to get Unsplash access from within the post editor.
+
 ### Online paiement options
 
 * https://stripe.com/docs/plugins/wordpress
