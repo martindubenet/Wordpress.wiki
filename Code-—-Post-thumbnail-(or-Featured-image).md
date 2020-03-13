@@ -2,7 +2,7 @@
 
 The **POST IMAGE** is the hero image that is used as teaser to user's attention to make them click to read more about this content. This feature is turned off by default.
 
-# Enable Post Thumbnails in your theme
+## Enable Post Thumbnails in your theme
 
 1. Go to wp/theme repository.
 2. Edit the file « functions.php ».
@@ -12,8 +12,9 @@ The **POST IMAGE** is the hero image that is used as teaser to user's attention 
 add_theme_support( 'post-thumbnails' );
 ```
 
-# If post_thumbnail (or Featured image) is define
-## header.php
+## If post_thumbnail (or Featured image) is define
+
+### header.php
 
 If a `post_thumbnail` is defined, print the post_thumbnail (_image a la une_) as `og:image`.
 Else, print the `/screenshot.png` from the theme.
@@ -34,7 +35,7 @@ Else, print the `/screenshot.png` from the theme.
 ?>
 ```
 
-## page.php or post.php
+### page.php or post.php
 
 Ready to integrate example of a traditional header of a news article that may OR may NOT have a _post thumbnail_ image.
 Note in the array parameter that i've added the class `img-responsive`, as Bootstrap requires on the `<img>` tags.
