@@ -13,6 +13,26 @@ add_theme_support( 'post-thumbnails' );
 ```
 
 # If post_thumbnail (or Featured image) is define
+## header.php
+
+If a `post_thumbnail` is defined, print the post_thumbnail (_image a la une_) as `og:image`.
+Else, print the "screenshot.png" from the theme.
+
+```
+<?php
+    if ( has_post_thumbnail() ) {
+        $large_image_url = wp_get_attachment_image_src( get_post_thumbnail_id(), 'large' );
+            if ( ! empty( $large_image_url[0] ) ) {
+                printf(
+                    '<meta property="og:image" content="%1$s">',
+                    esc_url( $large_image_url[0] )
+                );
+            }
+    } else {
+        echo '<meta property="og:image" content="'. get_template_directory_uri() .'/screenshot.png">';
+    }
+?>
+```
 
 ## page.php or post.php
 
