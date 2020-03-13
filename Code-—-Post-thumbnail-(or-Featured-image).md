@@ -36,8 +36,8 @@ Else, print the "screenshot.png" from the theme.
 
 ## page.php or post.php
 
-Ready to integrate example of a traditional header of a news article that may OR may NOT have a primary image.
-Note the use of the, required by Bootstrap, class `img-responsive` on the `<img>` tag.
+Ready to integrate example of a traditional header of a news article that may OR may NOT have a _post thumbnail_ image.
+Note the use of the class `img-responsive` as Bootstrap requires on the `<img>` tag.
 
     <!-- post_thumbnail -->
     <?php if(has_post_thumbnail()) { ?>
