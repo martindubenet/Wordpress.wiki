@@ -1,6 +1,6 @@
 [codex.wordpress.org/Post_Thumbnails](https://codex.wordpress.org/Post_Thumbnails)
 
-The **POST IMAGE** is the hero image that is used as teaser to user's attention to make them click to read more about this content. This feature is turned off by default.
+The **POST IMAGE** is the hero image that is used as teaser to get user's attention so they click to read more about this content. This feature is turned off by default.
 
 ## Enable Post Thumbnails in your theme
 
