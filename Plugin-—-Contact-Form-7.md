@@ -1,0 +1,28 @@
+CSS to enhance usability of form generated with this plugin:
+
+```
+.wpcf7-captchar:focus,
+.wpcf7-form .wpcf7-date:focus,
+.wpcf7-form .wpcf7-number:focus,
+.wpcf7-form .wpcf7-quiz:focus,
+.wpcf7-form .wpcf7-select:focus,
+.wpcf7-form .wpcf7-text:focus,
+.wpcf7-form textarea:focus {
+    border-color: #707070 !important;
+}
+.wpcf7-form span input:not([type="checkbox"]),
+.wpcf7-form span textarea {
+    margin-top: .3rem;
+}
+.wpcf7-form span.wpcf7-form-control.wpcf7-radio input {
+    margin-top: 0;
+}
+.wpcf7-form span.wpcf7-form-control-wrap .wpcf7-radio {
+    display: block;
+    padding-top: .3rem;
+}
+.wpcf7-form .wpcf7-form-control.wpcf7-radio,
+.wpcf7-form .wpcf7-form-control.wpcf7-checkbox .wpcf7-list-item {
+    padding-top: .3rem;
+}
+```
