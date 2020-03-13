@@ -16,7 +16,7 @@ add_theme_support( 'post-thumbnails' );
 ## header.php
 
 If a `post_thumbnail` is defined, print the post_thumbnail (_image a la une_) as `og:image`.
-Else, print the "screenshot.png" from the theme.
+Else, print the `/screenshot.png` from the theme.
 
 ```
 <?php
