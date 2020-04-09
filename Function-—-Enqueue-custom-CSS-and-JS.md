@@ -9,9 +9,9 @@ Versionning files fix the cached CSS issues. So if localhost, `$fakeVersionNumbe
 ***
 
 >
-> `get_stylesheet_directory_uri()` = Parent theme's inner path.
+> `get_template_directory_uri()` = Parent theme's inner path.
 >
-> `get_template_directory_uri()` = Child theme's inner path.
+> `get_stylesheet_directory_uri()` = Child theme's inner path.
 >
 
 ***
