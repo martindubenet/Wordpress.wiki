@@ -6,7 +6,7 @@ The **POST IMAGE** is the hero image that is used as teaser to get user's attent
 
 1. Go to wp/theme repository.
 2. Edit the file « functions.php ».
-3. Add the following line of code at the end of the file, just before the closing PHP tag « `?>` » :
+3. Add the following line of code at the end of the file, just before the closing PHP tag «`?>`» if you have one (_the last closing tag is not required by PHP_) :
 
 ```
 add_theme_support( 'post-thumbnails' );
