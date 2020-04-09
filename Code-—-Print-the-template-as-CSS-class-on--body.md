@@ -6,6 +6,6 @@ Print Wordpress template informations as class within the front-end code so you 
 
 ### For theme debugging
 
-This will add `ICL_LANGUAGE_CODE`, the WPML language variable, within the set of class names on the `body` tag ONLY for loggin users.
+This will add `ICL_LANGUAGE_CODE`, the WPML language variable, within the set of class names on the `body` tag ONLY for loggin users. Considering that only developers and authors logs in the Wordpress, this gives developers more tools to analyse and repair bugs or procede with change request in a theme that is new to them.
 
     <body <?php if ( is_user_logged_in() ) { body_class(ICL_LANGUAGE_CODE); } ?>>
