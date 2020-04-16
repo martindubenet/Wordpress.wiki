@@ -13,7 +13,7 @@
 * [Health Check & Troubleshooting](https://wordpress.org/plugins/health-check/) : This plugin will perform a number of checks on your WordPress installation to detect common configuration errors and known issues, and also allows plugins and themes to add their own checks.
 * [Simple History](https://wordpress.org/plugins/simple-history/) shows recent changes made within WordPress, directly on your dashboard or on a separate page.
 * [WordPress SEO Plugin – Rank Math](https://wordpress.org/plugins/seo-by-rank-math/) : This plugin support the *Schema.org* snippets mentioned below - Youtube tutorial [here](https://www.youtube.com/watch?v=RJ4VXs7VnVE)
-* [Wp Migrate DB](https://en-ca.wordpress.org/plugins/wp-migrate-db/)
+* [Wp Migrate DB](https://en-ca.wordpress.org/plugins/wp-migrate-db/) : Powerfull back-up available under the « **Tool** » menu.
 
 > #### Schema.org within your theme
 > 
