@@ -4,16 +4,17 @@
 
 ## Referencing related plugins that _you should_ install
 
-* [Classic Editor](https://wordpress.org/plugins/classic-editor/) : By default, this plugin hides all functionality available in the new « _**Gutenberg**_ » Block Editor.
-* [Contact Form 7](https://wordpress.org/plugins/contact-form-7/) : This can manage multiple contact forms, it is [compatible with WPML](https://wpml.org/documentation/plugins-compatibility/using-contact-form-7-with-wpml/), plus you can customize the form and the mail contents flexibly with simple markup. The form supports Ajax-powered submitting, CAPTCHA, Akismet spam filtering and so on.
-  * [Contact Form 7 Shortcode Enabler](https://wordpress.org/plugins/contact-form-7-shortcode-enabler/) This plugin enables the usage of external shortcodes inside Contact Form 7 Forms. Allowing advance layout possibilities like multi-column form.
-* [File Manager](https://wordpress.org/plugins/wp-file-manager/) : Allow uploads/downlods within the theme using an FTP protocol from within the admin dashboard for any loged-in users that have the priviledge.
-* [Google Sitemap Generator](https://en-ca.wordpress.org/plugins/google-sitemap-generator/) : Use this plugin to greatly improve SEO to create special `XML` sitemaps which will helps SEO robots to better index your site.
-* [Google Site kit](https://webmasters.googleblog.com/2019/10/site-kit-is-now-available-for-all.html) : This one I've not tested yet.
-* [Health Check & Troubleshooting](https://wordpress.org/plugins/health-check/) : This plugin will perform a number of checks on your WordPress installation to detect common configuration errors and known issues, and also allows plugins and themes to add their own checks.
-* [Simple History](https://wordpress.org/plugins/simple-history/) shows recent changes made within WordPress, directly on your dashboard or on a separate page.
-* [WordPress SEO Plugin – Rank Math](https://wordpress.org/plugins/seo-by-rank-math/) : This plugin support the *Schema.org* snippets mentioned below - Youtube tutorial [here](https://www.youtube.com/watch?v=RJ4VXs7VnVE)
-* [Wp Migrate DB](https://en-ca.wordpress.org/plugins/wp-migrate-db/) : Powerfull back-up available under the « **Tool** » from the dashboard menu.
+1. [Advanced Custom Fields](https://wordpress.org/plugins/advanced-custom-fields/)
+1. [Classic Editor](https://wordpress.org/plugins/classic-editor/) : By default, this plugin hides all functionality available in the new « _**Gutenberg**_ » Block Editor.
+1. [Contact Form 7](https://wordpress.org/plugins/contact-form-7/) : This can manage multiple contact forms, it is [compatible with WPML](https://wpml.org/documentation/plugins-compatibility/using-contact-form-7-with-wpml/), plus you can customize the form and the mail contents flexibly with simple markup. The form supports Ajax-powered submitting, CAPTCHA, Akismet spam filtering and so on.
+   * [Contact Form 7 Shortcode Enabler](https://wordpress.org/plugins/contact-form-7-shortcode-enabler/) This plugin enables the usage of external shortcodes inside Contact Form 7 Forms. Allowing advance layout possibilities like multi-column form.
+1. [File Manager](https://wordpress.org/plugins/wp-file-manager/) : Allow uploads/downlods within the theme using an FTP protocol from within the admin dashboard for any loged-in users that have the priviledge.
+1. [Google Sitemap Generator](https://en-ca.wordpress.org/plugins/google-sitemap-generator/) : Use this plugin to greatly improve SEO to create special `XML` sitemaps which will helps SEO robots to better index your site.
+1. [Google Site kit](https://webmasters.googleblog.com/2019/10/site-kit-is-now-available-for-all.html) : This one I've not tested yet.
+1. [Health Check & Troubleshooting](https://wordpress.org/plugins/health-check/) : This plugin will perform a number of checks on your WordPress installation to detect common configuration errors and known issues, and also allows plugins and themes to add their own checks.
+1. [Simple History](https://wordpress.org/plugins/simple-history/) shows recent changes made within WordPress, directly on your dashboard or on a separate page.
+1. [WordPress SEO Plugin – Rank Math](https://wordpress.org/plugins/seo-by-rank-math/) : This plugin support the *Schema.org* snippets mentioned below - Youtube tutorial [here](https://www.youtube.com/watch?v=RJ4VXs7VnVE)
+1. [Wp Migrate DB](https://en-ca.wordpress.org/plugins/wp-migrate-db/) : Powerfull back-up available under the « **Tool** » from the dashboard menu.
 
 > #### Schema.org within your theme
 > 
