@@ -12,6 +12,7 @@
 1. [Google Sitemap Generator](https://en-ca.wordpress.org/plugins/google-sitemap-generator/) : Use this plugin to greatly improve SEO to create special `XML` sitemaps which will helps SEO robots to better index your site.
 1. [Google Site kit](https://webmasters.googleblog.com/2019/10/site-kit-is-now-available-for-all.html) : This one I've not tested yet.
 1. [Health Check & Troubleshooting](https://wordpress.org/plugins/health-check/) : This plugin will perform a number of checks on your WordPress installation to detect common configuration errors and known issues, and also allows plugins and themes to add their own checks.
+1. [imagify](https://imagify.io/) image compression within Wordpress dashboard.
 1. [Simple History](https://wordpress.org/plugins/simple-history/) shows recent changes made within WordPress, directly on your dashboard or on a separate page.
 1. [WordPress SEO Plugin – Rank Math](https://wordpress.org/plugins/seo-by-rank-math/) : This plugin support the *Schema.org* snippets mentioned below - Youtube tutorial [here](https://www.youtube.com/watch?v=RJ4VXs7VnVE)
 1. [Wp Migrate DB](https://en-ca.wordpress.org/plugins/wp-migrate-db/) : Powerfull back-up available under the « **Tool** » from the dashboard menu.
