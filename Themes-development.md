@@ -1,6 +1,9 @@
 ## Useful themes by [Automattic](https://automattic.com/)
 
-1. [Underscores](https://underscores.me/) is a webapp that generates an « [_s](https://github.com/automattic/_s) » starter theme developped by Automattic meant to be used as base to construct a parent theme from.
+1. [Underscores](https://underscores.me/) is a webapp that generates a starter theme developped by Automattic meant to be used as base to construct a parent theme from.
+   * Based on « [_s](https://github.com/automattic/_s) »
+   * Requires [composer](https://getcomposer.org/)
+   * Used by [many ThemeForest products](https://themeforest.net/attributes/framework/underscores?compatible_with=WPML%2CBootstrap&rating_min=4#content).
 1. [P2 theme](https://en-ca.wordpress.org/themes/p2/) is a theme developped by Automattic that turns a Wordpress site into a custom, privatly own, Twitter style wall of communications. Perfect for small business team communication.
 
 ---
