@@ -1,7 +1,7 @@
-# Recommanded favorites Themes
+# Useful themes by [Automattic](https://automattic.com/)
 
-* [_s (_Underscores_)](https://underscores.me/) is a starter theme developped by Automattic meant to be used as base to construct a parent theme from.
-* [P2 theme](https://p2theme.com/) is a theme developped by Automattic that turns a Wordpress site into a custom, privatly own, Twitter style wall of communications. Perfect for small business team communication.
+1. [Underscores](https://underscores.me/) is a webapp that generates an « [_s](https://github.com/automattic/_s) » starter theme developped by Automattic meant to be used as base to construct a parent theme from.
+1. [P2 theme](https://en-ca.wordpress.org/themes/p2/) is a theme developped by Automattic that turns a Wordpress site into a custom, privatly own, Twitter style wall of communications. Perfect for small business team communication.
 
 ---
 
