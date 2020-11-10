@@ -2,9 +2,12 @@
 
 **WPML** is a major plugin for coding clean multiligual themes. The authors listed [plugins that are compatible with _WPML_](https://wpml.org/documentation/plugins-compatibility/). You should first navigate that list before choosing new plugins for your Wordpress site.
 
-## Referencing related plugins that _you should_ install
+<p>&nbsp;</p>
+
+## List of plugins to consider for your site
 
 1. [Advanced Custom Fields](https://wordpress.org/plugins/advanced-custom-fields/)
+1. [Amazon AI Plugin (AWS for Wordpress)](https://wordpress.org/plugins/amazon-polly/) : Read WordPress pages through Amazon Alexa devices.
 1. [Classic Editor](https://wordpress.org/plugins/classic-editor/) : By default, this plugin hides all functionality available in the new « _**Gutenberg**_ » Block Editor.
 1. [Contact Form 7](https://wordpress.org/plugins/contact-form-7/) : This can manage multiple contact forms, it is [compatible with WPML](https://wpml.org/documentation/plugins-compatibility/using-contact-form-7-with-wpml/), plus you can customize the form and the mail contents flexibly with simple markup. The form supports Ajax-powered submitting, CAPTCHA, Akismet spam filtering and so on.
    * [Contact Form 7 Shortcode Enabler](https://wordpress.org/plugins/contact-form-7-shortcode-enabler/) This plugin enables the usage of external shortcodes inside Contact Form 7 Forms. Allowing advance layout possibilities like multi-column form.
