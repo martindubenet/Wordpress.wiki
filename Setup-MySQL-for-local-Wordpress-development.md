@@ -1,5 +1,9 @@
 # Create your local database
 
+In the browser:
+   * MAMP: http://localhost:8888/phpmyadmin/
+   * WAMP: http://localhost:3308/phpmyadmin/
+
 ### Fill in your database infos
 
 7. Before launching it, copy/paste `/wp-config-sample.php` from the root directery of Wordpress.
