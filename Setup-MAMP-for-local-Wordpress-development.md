@@ -1,3 +1,17 @@
 > MAMP: « **M**_acOS_ **A**_pache_ **M**_ySQL_ **P**_HP_ ». Also available as [**WAMP** for Windows](https://github.com/martindubenet/Wordpress/wiki/Setup-WAMP-for-local-Wordpress-development)
 
 ----
+
+1. Download and install latest version from https://www.mamp.info/en/downloads/ (it will include _MAMP PRO_ for free trial but it is not required),
+1. Launch MAMP (free version is the gray elephant icon),
+1. From the MAMP window click on `Preferences ➥ Ports` to access your **Apache**, **MySQL** and Nginx port numbers.
+1. Back to MAMP window, click on `Start/Stop` (in the upper right corner),
+1. In the browser:
+   * http://localhost:8888/
+   * http://localhost:8888/phpmyadmin/
+
+<p>&nbsp;</p>
+
+# Create your new database.
+
+7. [Setup MySQL for local Wordpress development](https://github.com/martindubenet/Wordpress/wiki/Setup-MySQL-for-local-Wordpress-development)
