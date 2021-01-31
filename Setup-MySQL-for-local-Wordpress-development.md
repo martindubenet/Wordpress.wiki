@@ -1,4 +1,4 @@
-Create your new database.
+# Create your local database
 
 ### Fill in your database infos
 
