@@ -41,4 +41,4 @@ Bash terminal command line to go to my local Wamp environment:
 
 # Create your new database.
 
-[7. Setup MySQL for local Wordpress development](https://github.com/martindubenet/Wordpress/wiki/Setup-MySQL-for-local-Wordpress-development)
+7. [Setup MySQL for local Wordpress development](https://github.com/martindubenet/Wordpress/wiki/Setup-MySQL-for-local-Wordpress-development)
