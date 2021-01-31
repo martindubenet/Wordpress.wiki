@@ -14,6 +14,6 @@
 
 <p>&nbsp;</p>
 
-# Create your local database.
+# Create your local database
 
 7. [Setup **MySQL** for local Wordpress development](https://github.com/martindubenet/Wordpress/wiki/Setup-MySQL-for-local-Wordpress-development)
