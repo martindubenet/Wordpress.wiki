@@ -1,4 +1,4 @@
-* Create your new database.
+Create your new database.
 
 ### Fill in your database infos
 
