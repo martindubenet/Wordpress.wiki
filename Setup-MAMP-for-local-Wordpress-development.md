@@ -7,7 +7,9 @@
 1. From the MAMP window click on `Preferences ➥ Ports` to access your **Apache**, **MySQL** and **Nginx** port numbers.
    * Apache default port: `8888`
    * MySQL default port: `8889`
-1. Define your timezone in Applications ➥ MAMP ➥ bin ➥ PHP ➥ PHP*.*.* ➥ php.ini ➥ ~`date.timezone ="UTC"`~ : `date.timezone ="America/New_York"`.
+1. Define your timezone in `Finder ➥ Applications ➥ MAMP ➥ bin ➥ php ➥ php*.*.* ➥ conf ➥ php.ini`:
+   * ~`date.timezone ="UTC"`~
+   * `date.timezone ="America/New_York"`.
 1. Back to MAMP window, click on `Start/Stop` (in the upper right corner).
 1. In the browser:
    * http://localhost:8888/
