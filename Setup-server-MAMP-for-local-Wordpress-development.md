@@ -15,6 +15,11 @@
    * http://localhost:8888/
    * http://localhost:8888/phpmyadmin/
 
+## Customise MAMP's index
+
+* File location: `Applications/MAMP/bin/mamp/index.php`
+* Add a link to **phpmyadmin** : `<p class="py-5" style="text-align: center;"><a class="btn btn-info px-5 py-3" style="text-align:center;" href="http://localhost:8888/phpmyadmin" target="phpmyadmin">phpmyadmin</a></p>`
+
 <p>&nbsp;</p>
 
 # Create your local database
