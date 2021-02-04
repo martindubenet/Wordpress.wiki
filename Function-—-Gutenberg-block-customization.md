@@ -59,12 +59,12 @@ function gutenberg_block_settings() {
 			array(
 				'name' => 'Primary',
 				'slug' => 'primary',
-				'color' => '#e10000'
+				'color' => '#a4403d'
 			),
 			array(
 				'name' => 'Secondary',
 				'slug' => 'secondary',
-				'color' => '#5e7b71'
+				'color' => '#9b8c6e'
 			),
 			array(
 				'name' => 'Dark (text)',
