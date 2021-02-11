@@ -2,6 +2,9 @@
 
 ----
 
+| First make sure that **Homebrew** is [installed](https://gist.github.com/lvoogdt/538d93ae35297b35e8b56db95b49469c#installing-homebrew) |
+| :---: |
+
 1. Download and install latest version from https://www.mamp.info/en/downloads/ (it will include _MAMP PRO_ for free trial but it is not required).
 1. Launch MAMP (free version is the gray elephant icon).
 1. From the MAMP window click on `Preferences ➥ Ports` to access your **Apache**, **MySQL** and **Nginx** port numbers.
