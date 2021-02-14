@@ -11,9 +11,8 @@
 1. Once created you will be automatically redirect to « _**Structure**_ » tab but you have nothing to fill there.
 1. Click on « _**Priviledges**_ » from navigation tab.
 1. Click on the « _**Create a new user**_ » link available down in the page.
-   1. _Login information:_
-      1. Fill in a `User name` (alphanumeric characters only),
-      1. Enter a simple `Password` and `Re-type` it a second time,
+   1. Fill in a `User name` (alphanumeric characters only),
+   1. Enter a simple `Password` and `Re-type` it a second time,
    1. _Global privileges_ `✅  Check all`
    1. Click the « _**Go**_ » button in the bottom right corner of the page.
 
