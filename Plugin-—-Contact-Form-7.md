@@ -26,3 +26,8 @@ CSS to enhance usability of form generated with this plugin:
     padding-top: .3rem;
 }
 ```
+
+# Third party plugins
+
+1. [Contact Form 7 – Conditional Fields](https://wordpress.org/plugins/cf7-conditional-fields/)
+1. [Contact Form 7 Extension For Mailchimp](https://wordpress.org/plugins/contact-form-7-mailchimp-extension/)
