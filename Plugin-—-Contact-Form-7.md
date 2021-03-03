@@ -8,15 +8,9 @@
 Those lines of CSS will optimize the UX and responsiveness of any form generated via this plugin:
 
 ```
-.wpcf7-captchar:focus,
-.wpcf7-form .wpcf7-date:focus,
-.wpcf7-form .wpcf7-number:focus,
-.wpcf7-form .wpcf7-quiz:focus,
-.wpcf7-form .wpcf7-select:focus,
-.wpcf7-form .wpcf7-text:focus,
-.wpcf7-form textarea:focus {
-    border-color: #707070 !important;
-}
+/*
+ * CF7 alignment issues.
+ */
 .wpcf7-form span input:not([type="checkbox"]),
 .wpcf7-form span textarea {
     margin-top: .3rem;
@@ -31,5 +25,17 @@ Those lines of CSS will optimize the UX and responsiveness of any form generated
 .wpcf7-form .wpcf7-form-control.wpcf7-radio,
 .wpcf7-form .wpcf7-form-control.wpcf7-checkbox .wpcf7-list-item {
     padding-top: .3rem;
+}
+/*
+ * CF7 focused control stands out from the others for better UX.
+ */
+.wpcf7-captchar:focus,
+.wpcf7-form .wpcf7-date:focus,
+.wpcf7-form .wpcf7-number:focus,
+.wpcf7-form .wpcf7-quiz:focus,
+.wpcf7-form .wpcf7-select:focus,
+.wpcf7-form .wpcf7-text:focus,
+.wpcf7-form textarea:focus {
+    border-color: #707070 !important;
 }
 ```
