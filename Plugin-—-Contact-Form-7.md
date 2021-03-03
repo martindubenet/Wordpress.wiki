@@ -1,6 +1,6 @@
 # Third party plugins
 
-1. [Contact Form 7 – Conditional Fields](https://wordpress.org/plugins/cf7-conditional-fields/)
+1. [Contact Form 7 – Conditional Fields](https://wordpress.org/plugins/cf7-conditional-fields/) : Allow a customized form that expands based on user’s inputs.
 1. [Contact Form 7 Extension For Mailchimp](https://wordpress.org/plugins/contact-form-7-mailchimp-extension/)
 
 # Enhance usability
