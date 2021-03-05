@@ -1,13 +1,20 @@
 A tutorial on [how to change your user password through phpMyAdmin](https://wordpress.org/support/article/resetting-your-password/#through-phpmyadmin) when you can't remember it for `/wp-login.php`.
 
-# Required WP Plugins
+# Required for theme and plugin development
 
-* [JetPack](https://wordpress.org/plugins/jetpack/)
-* [Show IDs by 99 Robots](https://wordpress.org/plugins/wpsite-show-ids/)
-* [WP Component](https://wordpress.org/plugins/wpcomponent/) _This plugin hasn’t been tested with the latest 3 major releases of WordPress._
-* [WPML (WordPress Multilingual Plugin)](/martindubenet/Wordpress/wiki/Plugin-—-WPML-translations)
-* WPML recommend a [ list of social sharing plugins](https://wpml.org/documentation/plugins-compatibility/?wpv-plugin-functionality=social-media&wpv_post_search=&wpv_filter_submit=Search) that are compatible.
-* [WP Super Cache](https://wordpress.org/plugins/wp-super-cache/)
+### Applications
+
+* [**Composer**](https://getcomposer.org/) : A Dependency Manager for PHP.
+* [**WP-cli**](https://wp-cli.org/) : A Terminal command line interface to update plugins, configure multisite installations and much more, without using a web browser. [Installing _WP-cli_ via _Homebrew_](https://make.wordpress.org/cli/handbook/guides/installing/#installing-via-homebrew)
+
+### Plugins
+
+* [**JetPack**](https://wordpress.org/plugins/jetpack/)
+* [**Show IDs by 99 Robots**](https://wordpress.org/plugins/wpsite-show-ids/)
+* [**WP Component**](https://wordpress.org/plugins/wpcomponent/) _This plugin hasn’t been tested with the latest 3 major releases of WordPress._
+* [**WPML** (_WordPress Multilingual Plugin_)](/martindubenet/Wordpress/wiki/Plugin-—-WPML-translations)
+* WPML recommend a [list of social sharing plugins](https://wpml.org/documentation/plugins-compatibility/?wpv-plugin-functionality=social-media&wpv_post_search=&wpv_filter_submit=Search) that are compatible.
+* [**WP Super Cache**](https://wordpress.org/plugins/wp-super-cache/)
 
 # Wordpress development references
 
