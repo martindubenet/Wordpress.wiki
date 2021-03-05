@@ -5,7 +5,7 @@ A tutorial on [how to change your user password through phpMyAdmin](https://word
 ### Applications
 
 * [**Composer**](https://getcomposer.org/) : A Dependency Manager for PHP.
-* [**WP-cli**](https://wp-cli.org/) : A Terminal command line interface to update plugins, configure multisite installations and much more, without using a web browser. [Installing _WP-cli_ via _Homebrew_](https://make.wordpress.org/cli/handbook/guides/installing/#installing-via-homebrew)
+* [**WP-cli**](https://wp-cli.org/) : A Terminal command line interface to update plugins, configure multisite installations and much more, without using a web browser. Installing _WP-cli_ [on _macOS_ via _Homebrew_](https://make.wordpress.org/cli/handbook/guides/installing/#installing-via-homebrew) or [on _Windows_](https://make.wordpress.org/cli/handbook/guides/installing/#installing-on-windows).
 
 ### Plugins
 
