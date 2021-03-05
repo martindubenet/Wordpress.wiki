@@ -7,6 +7,8 @@
 
 ### MySQL Workbench
 
+A [youtube tutorial](https://www.youtube.com/watch?v=A2P_Mw9qsr0) on « _How to install [Workbench version 8.0.22](https://downloads.mysql.com/archives/workbench/) on macOS M1_ ».
+
 * https://www.mysql.com/products/workbench/
 * [How to Setup MySQL Workbench Database for WordPress on Windows Server](https://www.michaelstults.com/2014/10/how-to-setup-mysql-workbench-database-for-wordpress-on-windows-server/)
 
