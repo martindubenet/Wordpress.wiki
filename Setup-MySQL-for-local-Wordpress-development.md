@@ -5,6 +5,10 @@
 | default port | `:8888` | `:3308` |
 | phpmyadmin | http://localhost:8888/phpmyadmin/ | http://localhost:3308/phpmyadmin/ |
 
+### MySQL Workbench
+
+* [How to Setup MySQL Workbench Database for WordPress on Windows Server](https://www.michaelstults.com/2014/10/how-to-setup-mysql-workbench-database-for-wordpress-on-windows-server/)
+
 ### phpMyAdmin
 
 1. Create a new database. _(**Note:** by default Wordpress is requirering that your database name starts with `wp_` as a prefix)_
