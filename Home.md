@@ -16,6 +16,11 @@ Interactive visualization of the [Wordpress template hierarchy](https://develope
 2. **[_underscores.me_](http://underscores.me/) :** 
 A free, open sourced [on Github](/automattic/_s), starter theme maintain by _Automatic_, the company behind the Wordpress solution. This theme, **NOT to be used as _Parent Theme_**, is given away to Wordpress.org developers as a clean vanilla theme to start from when integrating mockups as a one time custom theme.
 
+### Wp development stack
+
+1. **NodeJS** node_modules via [npm](https://www.npmjs.com/) or [Webpack](https://webpack.js.org/),
+1. **Vagrant** : [What Is Vagrant (And How Can You Use It for WordPress Development)?](https://www.elegantthemes.com/blog/wordpress/what-is-vagrant-and-how-can-you-use-it-for-wordpress-development)
+
 ## Helpful ressources
 
 * [Codex](https://codex.wordpress.org/)
