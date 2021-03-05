@@ -7,7 +7,7 @@
 
 ### MySQL Workbench
 
-* https://www.mysql.com/fr/products/workbench/
+* https://www.mysql.com/products/workbench/
 * [How to Setup MySQL Workbench Database for WordPress on Windows Server](https://www.michaelstults.com/2014/10/how-to-setup-mysql-workbench-database-for-wordpress-on-windows-server/)
 
 ### phpMyAdmin
