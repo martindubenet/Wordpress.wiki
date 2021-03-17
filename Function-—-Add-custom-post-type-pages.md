@@ -1,5 +1,9 @@
 > _NOTE: Adding the labels `'thisTheme'` makes it compatible with the multi-lingual plugin **WPML**._
- 
+
+## CTPs (_Custom Post Type_)
+
+### Jobpost CTP
+
 ```
 /**
  * Add custom post-type `Job post`.
@@ -45,6 +49,31 @@ function customTheme_jobPostType_init() {
 	register_post_type( 'jobpost', $args );
 }
 add_action( 'init', 'customTheme_jobPostType_init' );
+```
+
+### [Portfolio](https://www.cloudways.com/blog/gutenberg-wordpress-custom-post-type/) CPT
+
+```
+/*Register WordPress  Gutenberg CPT */
+function cw_post_type() {
+
+    register_post_type( 'portfolio',
+        // WordPress CPT Options Start
+        array(
+            'labels' => array(
+                'name' => __( 'Portfolio' ),
+                'singular_name' => __( 'Portfolio' )
+            ),
+            'has_archive' => true,
+            'public' => true,
+            'rewrite' => array('slug' => 'portfolio'),
+            'show_in_rest' => true,
+            'supports' => array('editor')
+        )
+    );
+}
+ 
+add_action( 'init', 'cw_post_type' );
 ```
 
 ## Gutenberg editor
