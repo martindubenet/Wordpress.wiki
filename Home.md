@@ -25,7 +25,8 @@ A tutorial on [how to change your user password through phpMyAdmin](https://word
 ### Wp development stack
 
 1. **NodeJS** node_modules via [npm](https://www.npmjs.com/) or [Webpack](https://webpack.js.org/),
-1. **Vagrant** : [What Is Vagrant (And How Can You Use It for WordPress Development)?](https://www.elegantthemes.com/blog/wordpress/what-is-vagrant-and-how-can-you-use-it-for-wordpress-development)
+   * [Wordpress Script](https://www.npmjs.com/package/@wordpress/scripts) Module.
+1. **Vagrant** : [What Is Vagrant (And How Can You Use It for WordPress Development)?](https://www.elegantthemes.com/blog/wordpress/what-is-vagrant-and-how-can-you-use-it-for-wordpress-development).
 
 ## Helpful ressources
 
