@@ -4,6 +4,8 @@
 
 ### Jobpost CTP
 
+Google's structured data schema for [_job posting_](https://developers.google.com/search/docs/data-types/job-posting)
+
 ```
 /**
  * Add custom post-type `Job post`.
@@ -52,6 +54,7 @@ add_action( 'init', 'customTheme_jobPostType_init' );
 ```
 
 ### [Portfolio](https://www.cloudways.com/blog/gutenberg-wordpress-custom-post-type/) CPT
+structured data schema for [portfolio]()
 
 ```
 /*Register WordPress  Gutenberg CPT */
@@ -75,6 +78,12 @@ function cw_post_type() {
  
 add_action( 'init', 'cw_post_type' );
 ```
+
+### Wine and Winery
+[Winery](https://schema.org/Winery)
+
+### Retail Items
+Google's structured data schema for [Product](https://developers.google.com/search/docs/data-types/product)
 
 ## Gutenberg editor
 
