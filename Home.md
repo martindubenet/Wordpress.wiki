@@ -1,4 +1,6 @@
-A tutorial on [how to change your user password through phpMyAdmin](https://wordpress.org/support/article/resetting-your-password/#through-phpmyadmin) when you can't remember it for `/wp-login.php`.
+### Origins
+
+On May 27h 2003 [Matt Mullenweg](https://en.wikipedia.org/wiki/Matt_Mullenweg) annonced the availability of the first version of WordPress. Since then Mullenweg founded [Automattic](https://automattic.com/about/) as corporation supervising the « Wordpress.COM » service while leaving the « Wordpress.ORG » as a PHP Open Source solution to be develop by the community.
 
 # Required for theme and plugin development
 
@@ -17,6 +19,10 @@ A tutorial on [how to change your user password through phpMyAdmin](https://word
 * [**WP Super Cache**](https://wordpress.org/plugins/wp-super-cache/)
 
 # Wordpress development references
+
+For properly developing a Wordpress Theme or Plugin a good practice is to understand the mindset of the Wordpress developers themeself. A good start is the [_**Gutenberg**_ Editor](https://github.com/WordPress/gutenberg) project that public on December 2018 whit Wordpress version 5. This is the mile stone in WP development as _Gutenberg_ is the first project developed with the **JavaScript library [ReactJS](https://reactjs.org/)**.
+
+### Wp Theme development
 
 1. **[_wpHierarchy.com_](https://wphierarchy.com/)**<br>Interactive visualization of the [Wordpress template hierarchy](https://developer.wordpress.org/themes/basics/template-hierarchy/).
 1. **[_underscores.me_](http://underscores.me/)**<br>A free, open sourced [on Github](/automattic/_s), starter theme maintain by _Automatic_, the company behind the Wordpress solution. This theme, **NOT to be used as _Parent Theme_**, is given away to Wordpress.org developers as a clean vanilla theme to start from when integrating mockups as a one time custom theme.
@@ -58,6 +64,6 @@ WordPress's theme unit test data is an XML data file, maintained by [Automattic]
 6. Your done. You shouild now have a wide variaty of contents to develop your theme with.
 
 
-## Code validation
+# Code validation
 
 * **Wordpress validation tools :** <https://developer.wordpress.org/themes/advanced-topics/validating-your-theme/>
