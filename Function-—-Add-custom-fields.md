@@ -25,6 +25,7 @@ Use [`the_meta()`](https://developer.wordpress.org/reference/functions/the_meta/
 
 #### Display _CF_ as an HTML Description List `dl.custom-fields`
 
+```
 function the_meta() {
     $keys = get_post_custom_keys();
     if ( $keys ) {
@@ -62,3 +63,4 @@ function the_meta() {
         }
     }
 }
+```
