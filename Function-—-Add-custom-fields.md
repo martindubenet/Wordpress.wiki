@@ -22,3 +22,43 @@ Use [`the_meta()`](https://developer.wordpress.org/reference/functions/the_meta/
 1. This will enable the _**Custom Fields**_ widget located under the main (Gutenberg) text editor area.
 
 ![Custom Fields widget](https://i0.wp.com/wordpress.org/support/files/2018/10/custom_field_example.jpg)
+
+#### Display _CF_ as an HTML Description List `dl.custom-fields`
+
+function the_meta() {
+    $keys = get_post_custom_keys();
+    if ( $keys ) {
+        $li_html = '';
+        foreach ( (array) $keys as $key ) {
+            $keyt = trim( $key );
+            if ( is_protected_meta( $keyt, 'post' ) ) {
+                continue;
+            }
+ 
+            $values = array_map( 'trim', get_post_custom_values( $key ) );
+            $value  = implode( ', ', $values );
+ 
+            $html = sprintf(
+                '<dl><dt class="post-meta-key">%s</dt><dd>%s</dd></dl>\n',
+                /* translators: %s: Post custom field name. */
+                sprintf( _x( '%s:', 'Post custom field name' ), $key ),
+                $value
+            );
+ 
+            /**
+             * Filters the HTML output of the li element in the post custom fields list.
+             *
+             * @since 2.2.0
+             *
+             * @param string $html  The HTML output for the li element.
+             * @param string $key   Meta key.
+             * @param string $value Meta value.
+             */
+            $li_html .= apply_filters( 'the_meta_key', $html, $key, $value );
+        }
+ 
+        if ( $li_html ) {
+            echo "<section class='post-meta-dl'>\n{$li_html}</section>\n";
+        }
+    }
+}
