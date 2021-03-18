@@ -2,6 +2,10 @@
 
 * All (and only) the **floating** images are now wrapped within a `<div class="wp-block-image">`. See the [doc here](https://developer.wordpress.org/block-editor/developers/themes/theme-support/#wide-alignments-and-floats) and an [example here](https://codepen.io/joen/pen/zLWvrW).
 
+### Gutenberg components
+
+* List of all [React Components](https://github.com/WordPress/gutenberg/tree/master/packages/components/src/)
+
 ### Tutorials
 
 * **[Gutenberg from Scratch](https://www.youtube.com/watch?v=J71to18QaXs&list=PLriKzYyLb28lHhftzU7Z_DJ32mvLy4KKH) playlist:**
