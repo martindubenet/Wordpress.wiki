@@ -53,11 +53,11 @@ function customTheme_jobPostType_init() {
 add_action( 'init', 'customTheme_jobPostType_init' );
 ```
 
-### [Portfolio](https://www.cloudways.com/blog/gutenberg-wordpress-custom-post-type/) CPT
-structured data schema for [portfolio]()
+### [💼](https://www.fileformat.info/info/unicode/char/1f4bc/index.htm) [Portfolio](https://www.cloudways.com/blog/gutenberg-wordpress-custom-post-type/) CPT
+Structured data schema for [portfolio]()
 
 ```
-/*Register WordPress  Gutenberg CPT */
+/* Register Custom Post Type for Portfolio */
 function cw_post_type() {
 
     register_post_type( 'portfolio',
@@ -79,11 +79,41 @@ function cw_post_type() {
 add_action( 'init', 'cw_post_type' );
 ```
 
-### Wine and Winery
-[Winery](https://schema.org/Winery)
+### [🍷](https://www.fileformat.info/info/unicode/char/1f377/index.htm) Wine
+Structured data schema [Winery](https://schema.org/Winery) and [Product](https://developers.google.com/search/docs/data-types/product)
 
-### Retail Items
-Google's structured data schema for [Product](https://developers.google.com/search/docs/data-types/product)
+```
+/* Register Custom Post Type for Wine Bottle */
+function cw_post_type() {
+
+    register_post_type( 'wine',
+        // WordPress CPT Options Start
+        array(
+            'labels' => array(
+                'name' => __( 'Wines' ),
+                'singular_name' => __( 'Wine' ),
+		'add_new'            => _x( 'Add new', 'job', 'thisTheme' ),
+		'add_new_item'       => __( 'Add a new wine', 'thisTheme' ),
+		'new_item'           => __( 'New wine', 'thisTheme' ),
+		'edit_item'          => __( 'Edit wine', 'thisTheme' ),
+		'view_item'          => __( 'View the wine', 'thisTheme' ),
+		'all_items'          => __( 'All wines', 'thisTheme' ),
+		'search_items'       => __( 'Search a wine', 'thisTheme' ),
+		'not_found'          => __( 'No wine found.', 'thisTheme' ),
+		'not_found_in_trash' => __( 'No wine found in trash.', 'thisTheme' )
+            ),
+            'has_archive' => true,
+            'public' => true,
+            'rewrite' => array('slug' => 'wine'),
+            'show_in_rest' => true,
+            'supports' => array('editor')
+        )
+    );
+}
+ 
+add_action( 'init', 'cw_post_type' );
+```
+
 
 ## Gutenberg editor
 
