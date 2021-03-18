@@ -2,6 +2,8 @@
 
 ## CTPs (_Custom Post Type_)
 
+You can find online _custom Post Type_ generator such as [cpt-generator.propernoun.co](https://cpt-generator.propernoun.co) that will save you a lot of time.
+
 ### Jobpost CTP
 
 Google's structured data schema for [_job posting_](https://developers.google.com/search/docs/data-types/job-posting)
