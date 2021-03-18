@@ -5,12 +5,6 @@
 
 # Adding Custom Fields (_CF_) data
 
-### Output _CF_ in the theme :
-
-Use [`the_meta()`](https://developer.wordpress.org/reference/functions/the_meta/) function to display a list of post custom fields.
-
-> Note : _This function will ignore meta_keys that begin with an underscore (`_*`)._
-
 ### Input _CF_ in a post :
 
 1. Edit the post or page,
@@ -23,13 +17,19 @@ Use [`the_meta()`](https://developer.wordpress.org/reference/functions/the_meta/
 
 ![Custom Fields widget](https://i0.wp.com/wordpress.org/support/files/2018/10/custom_field_example.jpg)
 
-#### Display _CF_ as an HTML Description List `dl.custom-fields`
+### Output _CF_ in the theme :
+
+Use [`the_meta()`](https://developer.wordpress.org/reference/functions/the_meta/) function to display a list of post custom fields.
+
+> Note : _This function will ignore meta_keys that begin with an underscore (`_*`)._
+
+# Display _CF_ as an HTML Description List `section.post-meta-dl`
 
 ```
 function the_meta() {
     $keys = get_post_custom_keys();
     if ( $keys ) {
-        $li_html = '';
+        $dl_html = '';
         foreach ( (array) $keys as $key ) {
             $keyt = trim( $key );
             if ( is_protected_meta( $keyt, 'post' ) ) {
@@ -40,14 +40,14 @@ function the_meta() {
             $value  = implode( ', ', $values );
  
             $html = sprintf(
-                '<dl><dt class="post-meta-key">%s</dt><dd>%s</dd></dl>\n',
+                '<dl class="meta-set"><dt class="post-meta-key">%s</dt><dd>%s</dd></dl>\n',
                 /* translators: %s: Post custom field name. */
                 sprintf( _x( '%s:', 'Post custom field name' ), $key ),
                 $value
             );
  
             /**
-             * Filters the HTML output of the li element in the post custom fields list.
+             * Filters the HTML output of the definition list element within the post custom fields section.
              *
              * @since 2.2.0
              *
@@ -55,11 +55,11 @@ function the_meta() {
              * @param string $key   Meta key.
              * @param string $value Meta value.
              */
-            $li_html .= apply_filters( 'the_meta_key', $html, $key, $value );
+            $dl_html .= apply_filters( 'the_meta_key', $html, $key, $value );
         }
  
-        if ( $li_html ) {
-            echo "<section class='post-meta-dl'>\n{$li_html}</section>\n";
+        if ( $dl_html ) {
+            echo '<section class="post-meta-list">\n{$li_html}</section>\n';
         }
     }
 }
