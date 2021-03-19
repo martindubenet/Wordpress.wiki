@@ -1,8 +1,8 @@
-> _NOTE: Adding the labels `'thisTheme'` makes it compatible with the multi-lingual plugin **WPML**._
+> _NOTES:<br>1. Adding the labels `'thisTheme'` makes it compatible with the multi-lingual plugin **WPML**.<br>2. You need to set your **permanlinks** to `/%category%/%postname%/` in other to access the posts generated from those custom types._
 
 ## CTPs (_Custom Post Type_)
 
-As a best practice you should **set _Custom Post Types_ within a dedicated Plugin** instead on your theme's `functions.php` file.<br>Refer to this tutorial: « [_WordPress Functionality Plugins_](https://css-tricks.com/wordpress-functionality-plugins/) » from _Css-Tricks_ to learn how.
+It is a best practice to **set _Custom Post Types_ within a dedicated Plugin** instead on the theme's `functions.php` file. Since CPTs are related to database contents<br>Refer to this tutorial: « [_WordPress Functionality Plugins_](https://css-tricks.com/wordpress-functionality-plugins/) » from _Css-Tricks_ to learn how.
 
 You can find online _custom Post Type_ generator such as [cpt-generator.propernoun.co](https://cpt-generator.propernoun.co) that will save you a lot of time.
 
