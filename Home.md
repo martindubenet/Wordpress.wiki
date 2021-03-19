@@ -22,6 +22,8 @@ On May 27h 2003 [Matt Mullenweg](https://en.wikipedia.org/wiki/Matt_Mullenweg) a
 
 For properly developing a Wordpress Theme or Plugin a good practice is to understand the mindset of the Wordpress developers themeself. A good start is the [_**Gutenberg**_ Editor](https://github.com/WordPress/gutenberg) project that public on December 2018 whit Wordpress version 5. This is the mile stone in WP development as _Gutenberg_ is the first project developed with the **JavaScript library [ReactJS](https://reactjs.org/)**.
 
+> A great tutorial by Tom McFarlin called « [_Object-Oriented Programming in WordPress_](https://code.tutsplus.com/tutorials/object-oriented-programming-in-wordpress-an-introduction--cms-19916) » to use Object Oriented Programing (OOP). This involves creating **PHP classes** and methods.
+
 ### Wp Theme development
 
 1. **[_wpHierarchy.com_](https://wphierarchy.com/)**<br>Interactive visualization of the [Wordpress template hierarchy](https://developer.wordpress.org/themes/basics/template-hierarchy/).
