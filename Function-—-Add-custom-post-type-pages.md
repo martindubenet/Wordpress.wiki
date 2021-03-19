@@ -122,7 +122,7 @@ function custom_wine_post_type() {
         'public'                => true,
         'show_ui'               => true,
         'show_in_menu'          => true,
-        'supports'              => array('title', 'trackbacks', 'content', 'revisions', 'excerpt', 'custom_fields', 'author', 'post_attributes', 'featured_image', 'post_formats', 'comments'),
+        'supports'              => array('editor', 'title', 'trackbacks', 'content', 'revisions', 'excerpt', 'custom_fields', 'author', 'post_attributes', 'featured_image', 'post_formats', 'comments'),
         'taxonomies'            => array('Bottle'),
         'show_in_admin_bar'     => true,
         'show_in_nav_menus'     => true,
