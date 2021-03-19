@@ -2,6 +2,8 @@
 
 ## CTPs (_Custom Post Type_)
 
+As a best practice you should **set _Custom Post Types_ within a dedicated Plugin** instead on your theme's `functions.php` file.<br>Refer to this tutorial: « [_WordPress Functionality Plugins_](https://css-tricks.com/wordpress-functionality-plugins/) » from _Css-Tricks_ to learn how.
+
 You can find online _custom Post Type_ generator such as [cpt-generator.propernoun.co](https://cpt-generator.propernoun.co) that will save you a lot of time.
 
 ### Jobpost CTP
