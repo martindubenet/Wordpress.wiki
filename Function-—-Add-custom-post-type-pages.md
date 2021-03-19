@@ -6,21 +6,15 @@ You can find online _custom Post Type_ generator such as [cpt-generator.properno
 
 ### Jobpost CTP
 
-Google's structured data schema for [_job posting_](https://developers.google.com/search/docs/data-types/job-posting)
+* Google's structured data schema for [_job posting_](https://developers.google.com/search/docs/data-types/job-posting)
 
 ```
-/**
- * Add custom post-type `Job post`.
- *
- * @link http://codex.wordpress.org/Function_Reference/register_post_type : codex_book_init
- */
+// Register Custom Post Type for Job Post.
 function customTheme_jobPostType_init() {
 	$labels = array(
 		'name'               => _x( 'Jobs', 'post type general name', 'thisTheme' ),
 		'singular_name'      => _x( 'Job', 'post type singular name', 'thisTheme' ),
-		'menu_name'          => _x( 'Job posts', 'admin menu', 'thisTheme' ),
-		'name_admin_bar'     => _x( 'Job', 'add new on admin bar', 'thisTheme' ),
-		'add_new'            => _x( 'Add New', 'job', 'thisTheme' ),
+		'menu_name'          => __( 'Job posts', 'admin menu', 'thisTheme' ),
 		'add_new_item'       => __( 'Add New Job Post', 'thisTheme' ),
 		'new_item'           => __( 'New Job Post', 'thisTheme' ),
 		'edit_item'          => __( 'Edit Job Post', 'thisTheme' ),
@@ -56,14 +50,13 @@ add_action( 'init', 'customTheme_jobPostType_init' );
 ```
 
 ### [💼](https://www.fileformat.info/info/unicode/char/1f4bc/index.htm) [Portfolio](https://www.cloudways.com/blog/gutenberg-wordpress-custom-post-type/) CPT
-Structured data schema for [portfolio]()
+* Structured data schema for [portfolio]()
 
 ```
 /* Register Custom Post Type for Portfolio */
 function cw_post_type() {
 
     register_post_type( 'portfolio',
-        // WordPress CPT Options Start
         array(
             'labels' => array(
                 'name' => __( 'Portfolio' ),
@@ -82,38 +75,61 @@ add_action( 'init', 'cw_post_type' );
 ```
 
 ### [🍷](https://www.fileformat.info/info/unicode/char/1f377/index.htm) Wine
-Structured data schema [Winery](https://schema.org/Winery) and [Product](https://developers.google.com/search/docs/data-types/product)
+* Structured data schema [Winery](https://schema.org/Winery) and [Product](https://developers.google.com/search/docs/data-types/product)
+
 
 ```
-/* Register Custom Post Type for Wine Bottle */
-function cw_post_type() {
-
-    register_post_type( 'wine',
-        // WordPress CPT Options Start
-        array(
-            'labels' => array(
-                'name' => __( 'Wines' ),
-                'singular_name' => __( 'Wine' ),
-		'add_new'            => _x( 'Add new', 'job', 'thisTheme' ),
-		'add_new_item'       => __( 'Add a new wine', 'thisTheme' ),
-		'new_item'           => __( 'New wine', 'thisTheme' ),
-		'edit_item'          => __( 'Edit wine', 'thisTheme' ),
-		'view_item'          => __( 'View the wine', 'thisTheme' ),
-		'all_items'          => __( 'All wines', 'thisTheme' ),
-		'search_items'       => __( 'Search a wine', 'thisTheme' ),
-		'not_found'          => __( 'No wine found.', 'thisTheme' ),
-		'not_found_in_trash' => __( 'No wine found in trash.', 'thisTheme' )
-            ),
-            'has_archive' => true,
-            'public' => true,
-            'rewrite' => array('slug' => 'wine'),
-            'show_in_rest' => true,
-            'supports' => array('editor')
-        )
+// Register Custom Post Type for Wine Bottles
+function custom_wine_post_type() {
+    $labels = array(
+        'name'                  => _x('wines', 'Post Type General Name', '1idweb'),
+        'singular_name'         => _x('wine', 'Post Type Singular Name', '1idweb'),
+        'add_new'               => __('Add New', '1idweb'),
+        'add_new_item'          => __('Add A New Wine', '1idweb'),
+        'all_items'             => __('All Wines', '1idweb'),
+        'archives'              => __('Wine Archives', '1idweb'),
+        'edit_item'             => __('Edit Item', '1idweb'),
+        'featured_image'        => __('Product Image', '1idweb'),
+        'filter_items_list'     => __('Filter Wines List', '1idweb'),
+        'insert_into_item'      => __('Post Types', '1idweb'),
+        'items_list'            => __('Wines List', '1idweb'),
+        'items_list_navigation' => __('Wines List Navigation', '1idweb'),
+        'menu_name'             => __('Wine Bottle', '1idweb'),
+        'name_admin_bar'        => __('Add New', '1idweb'),
+        'new_item'              => __('New Wine', '1idweb'),
+        'not_found'             => __('No Wine Found', '1idweb'),
+        'not_found_in_trash'    => __('Not Found In Trash', '1idweb'),
+        'parent_item_colon'     => __('Parent Item', '1idweb'),
+        'remove_featured_image' => __('Remove Product Image', '1idweb'),
+        'search_items'          => __('Search A Wine', '1idweb'),
+        'set_featured_image'    => __('Set Product Image', '1idweb'),
+        'update_item'           => __('Update Item', '1idweb'),
+        'uploaded_to_this_item' => __('Uploaded To This Product', '1idweb'),
+        'use_featured_image'    => __('Use As Product Image', '1idweb'),
+        'view_item'             => __('View Wine', '1idweb'),
     );
+    $args = array(
+        'capability_type'       => 'page',
+        'can_export'            => true,
+        'description'           => __('Wine product page', '1idweb'),
+        'exclude_from_search'   => false,
+        'label'                 => __('Post Type', '1idweb'),
+        'labels'                => $labels,
+        'has_archive'           => true,
+        'hierarchical'          => false,
+        'menu_position'         => 5,
+        'publicly_queryable'    => true,
+        'public'                => true,
+        'show_ui'               => true,
+        'show_in_menu'          => true,
+        'supports'              => array('title', 'trackbacks', 'content', 'revisions', 'excerpt', 'custom_fields', 'author', 'post_attributes', 'featured_image', 'post_formats', 'comments'),
+        'taxonomies'            => array('Bottle'),
+        'show_in_admin_bar'     => true,
+        'show_in_nav_menus'     => true,
+    );
+    register_post_type('wines', $args);
 }
- 
-add_action( 'init', 'cw_post_type' );
+add_action('init', 'custom_wine_post_type', 0);
 ```
 
 
