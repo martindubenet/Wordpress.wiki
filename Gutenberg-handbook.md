@@ -1,18 +1,41 @@
 ## Features
 
-* All (and only) the **floating** images are now wrapped within a `<div class="wp-block-image">`. See the [doc here](https://developer.wordpress.org/block-editor/developers/themes/theme-support/#wide-alignments-and-floats) and an [example here](https://codepen.io/joen/pen/zLWvrW).
-* Blocks List
-* Toolbars
-* Options
+* Blocks
+* Embeds
+* Formatting
+* Layout Elements
+* Widgets
 
 ![Native Gutenberg Blocks](https://miro.medium.com/max/1400/0*-OGV0O7MU6fD8Vie.png)
 
 > _Read this to overview all that Gutenberg as to offer : «&nbsp;[WordPress Gutenberg Blocks List, Toolbars and Options](https://medium.com/@AmDee_Elyssa/wordpress-gutenberg-blocks-list-toolbars-and-options-4a679d7822f9)&nbsp;»._
 
+<p>&nbsp;</p>
 
-### Gutenberg components
+## Theme Support
+
+* https://developer.wordpress.org/block-editor/developers/themes/theme-support/
+* [Function `add_theme_support()`](https://developer.wordpress.org/reference/functions/add_theme_support/)
+
+#### Native parameters
+
+* custom-background
+* custom-header
+* custom-header-uploads
+* custom-logo
+* html5
+* post-formats
+* post-thumbnails
+* responsive-embeds
+* starter-content
+* title-tag
+
+<p>&nbsp;</p>
+
+## Gutenberg Components
 
 * List of all [React Components](https://github.com/WordPress/gutenberg/tree/master/packages/components/src/)
+
 
 ### Tutorials
 
@@ -26,26 +49,3 @@
   7. Create a Custom Media Uploader: https://youtu.be/QHpUELUrwpo
   8. Background Image, Colors, and Range Controller: https://youtu.be/OnhB92-wQRo
   9. Front-end Style and Editor Style: https://youtu.be/TD51P6HRLcA
-
-## Official documentation
-
-### Theme Support
-
-* https://developer.wordpress.org/block-editor/developers/themes/theme-support/
-
-#### Function `add_theme_support`
-
-* https://developer.wordpress.org/reference/functions/add_theme_support/
-
-##### Native parameters
-
-* custom-background
-* custom-header
-* custom-header-uploads
-* custom-logo
-* html5
-* post-formats
-* post-thumbnails
-* responsive-embeds
-* starter-content
-* title-tag
