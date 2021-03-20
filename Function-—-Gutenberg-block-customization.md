@@ -20,32 +20,32 @@ function gutenberg_block_settings() {
 		array(
 
 			array(
-				'name' => __('Default text', 'wpub-scintendance1'),
+				'name' => __('Default text', 'thisTheme'),
 				'slug' => 'base',
 				'size' => 16
 			),
 			array(
-				'name' => __('Heading 2 ↑↑↑', 'wpub-scintendance1'),
+				'name' => __('Heading 2 ↑↑↑', 'thisTheme'),
 				'slug' => 'heading-level-2',
 				'size' => 32
 			),
 			array(
-				'name' => __('Heading 3 ↑↑', 'wpub-scintendance1'),
+				'name' => __('Heading 3 ↑↑', 'thisTheme'),
 				'slug' => 'heading-level-3',
 				'size' => 22
 			),
 			array(
-				'name' => __('Heading 4 ↑', 'wpub-scintendance1'),
+				'name' => __('Heading 4 ↑', 'thisTheme'),
 				'slug' => 'heading-level-4',
 				'size' => 20
 			),
 			array(
-				'name' => __('Small ↓', 'wpub-scintendance1'),
+				'name' => __('Small ↓', 'thisTheme'),
 				'slug' => 'small',
 				'size' => 14
 			),
 			array(
-				'name' => __('X-small ↓↓', 'wpub-scintendance1'),
+				'name' => __('X-small ↓↓', 'thisTheme'),
 				'slug' => 'smallest',
 				'size' => 12
 			)
