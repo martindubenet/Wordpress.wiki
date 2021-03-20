@@ -23,10 +23,10 @@ Use [`the_meta()`](https://developer.wordpress.org/reference/functions/the_meta/
 
 > Note : _This function will ignore meta_keys that begin with an underscore (`_*`)._
 
-# Display _CF_ as an HTML Description List `section.post-meta-dl`
+## Display _CF_ as an HTML Description List `section.post-meta-dl`
 
 ```
-function the_meta() {
+function the_meta_dl() {
     $keys = get_post_custom_keys();
     if ( $keys ) {
         $dl_html = '';
