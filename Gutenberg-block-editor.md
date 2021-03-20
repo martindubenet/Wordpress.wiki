@@ -39,13 +39,14 @@
 
 ### Tutorials
 
+* « **[_Block Editor: How To_](https://developer.wordpress.org/block-editor/how-to-guides/)** » from _Developer.Wordpress.org_.
 * **[Gutenberg from Scratch](https://www.youtube.com/watch?v=J71to18QaXs&list=PLriKzYyLb28lHhftzU7Z_DJ32mvLy4KKH) playlist:**
   1. Customize Global Theme Features: https://youtu.be/J71to18QaXs
-  2. How to Create a Custom Block: https://youtu.be/2CGFLwSoDbY
-  3. NPM Build Setup for Gutenberg: https://youtu.be/jwIpsW3UoUI
-  4. How to Create and Set Attributes: https://youtu.be/tML_46IPjcc
-  5. How to Use the RichText Markup Element: https://youtu.be/_mLPsCDvK3Q
-  6. How to Use the ColorPalette Element: https://youtu.be/wj6HkXMplNY
-  7. Create a Custom Media Uploader: https://youtu.be/QHpUELUrwpo
-  8. Background Image, Colors, and Range Controller: https://youtu.be/OnhB92-wQRo
-  9. Front-end Style and Editor Style: https://youtu.be/TD51P6HRLcA
+  1. How to Create a Custom Block: https://youtu.be/2CGFLwSoDbY
+  1. NPM Build Setup for Gutenberg: https://youtu.be/jwIpsW3UoUI
+  1. How to Create and Set Attributes: https://youtu.be/tML_46IPjcc
+  1. How to Use the RichText Markup Element: https://youtu.be/_mLPsCDvK3Q
+  1. How to Use the ColorPalette Element: https://youtu.be/wj6HkXMplNY
+  1. Create a Custom Media Uploader: https://youtu.be/QHpUELUrwpo
+  1. Background Image, Colors, and Range Controller: https://youtu.be/OnhB92-wQRo
+  1. Front-end Style and Editor Style: https://youtu.be/TD51P6HRLcA
