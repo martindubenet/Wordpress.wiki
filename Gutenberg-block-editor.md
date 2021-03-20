@@ -16,6 +16,7 @@
 
 * https://developer.wordpress.org/block-editor/developers/themes/theme-support/
 * [Function `add_theme_support()`](https://developer.wordpress.org/reference/functions/add_theme_support/)
+   * https://developer.wordpress.org/block-editor/how-to-guides/themes/theme-support/
 
 #### Native parameters
 
