@@ -3,7 +3,9 @@
 * https://wordpress.org/support/article/custom-fields/
 * tutorial « [_WordPress Custom Fields 101: Tips, Tricks, and Hacks_](https://www.wpbeginner.com/wp-tutorials/wordpress-custom-fields-101-tips-tricks-and-hacks/) »
 
-# Adding Custom Fields (_CF_) data
+<p>&nbsp;</p>
+
+## Adding Custom Fields (_CF_) data
 
 ### Input _CF_ in a post :
 
