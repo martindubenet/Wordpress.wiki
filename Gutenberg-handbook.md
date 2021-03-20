@@ -1,8 +1,14 @@
 ## Features
 
 * All (and only) the **floating** images are now wrapped within a `<div class="wp-block-image">`. See the [doc here](https://developer.wordpress.org/block-editor/developers/themes/theme-support/#wide-alignments-and-floats) and an [example here](https://codepen.io/joen/pen/zLWvrW).
+* Blocks List
+* Toolbars
+* Options
 
 ![Native Gutenberg Blocks](https://miro.medium.com/max/1400/0*-OGV0O7MU6fD8Vie.png)
+
+> _Read this to overview all that Gutenberg as to offer : «&nbsp;[WordPress Gutenberg Blocks List, Toolbars and Options](https://medium.com/@AmDee_Elyssa/wordpress-gutenberg-blocks-list-toolbars-and-options-4a679d7822f9)&nbsp;»._
+
 
 ### Gutenberg components
 
