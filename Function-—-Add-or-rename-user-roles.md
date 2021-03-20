@@ -2,6 +2,9 @@ https://wordpress.org/support/article/roles-and-capabilities/
 
 | Capability key | Administrator | Editor | Author | Contributor | Subscriber |
 | :--- | :---: | :---: | :---: | :---: | :---: |
+| activate_plugins |✅|❌|❌|❌|❌|
+| customize        |✅|❌|❌|❌|❌|
+
 | read | ✅ | ✅ | ✅ | ✅ | ✅ |
 | delete_posts | ✅ | ✅ | ✅ | ✅ | ❌ |
 | edit_posts | ✅ | ✅ | ✅ | ✅ | ❌ |
