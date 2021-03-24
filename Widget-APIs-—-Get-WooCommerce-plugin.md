@@ -6,7 +6,9 @@ Read these tutorials
 
 [Use **hooks** within your functions.php (or plugin)](https://docs.woocommerce.com/document/woocommerce-theme-developer-handbook/#section-3) to polulate the « `woocommerce.php`» template using your theme's `page.php` markup as a reference.
 
-## Enable Product Gallery
+## Available features
+
+### Enable Product Gallery
 
 > _This is optional. You do not have to support all 3 parts of the gallery._
 
