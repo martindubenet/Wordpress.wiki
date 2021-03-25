@@ -3,6 +3,7 @@
 Read these tutorials
 
 1. [Start with WooCommerce in 5 Steps](https://docs.woocommerce.com/document/start-with-woocommerce-in-5-steps/)
+1. [Configuration manuelle des taxes de ventes du Canada dans Woocommerce](https://www.wenovio.com/2020/07/13/guide-woocommerce-configuration-manuelle-des-taxes-du-canada/)
 1. [WooCommerce Theme Developer Handbook](https://docs.woocommerce.com/document/woocommerce-theme-developer-handbook/)
 
 ## Best Practice
