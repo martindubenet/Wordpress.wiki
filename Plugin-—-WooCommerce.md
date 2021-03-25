@@ -34,5 +34,5 @@ add_theme_support( 'wc-product-gallery-slider' );
 
 ## Woocommerce Sub-Plugins
 
-1. [Deposits for Woocommerce](https://wordpress.org/plugins/deposits-for-woocommerce/) Free by [CodeiXER](https://codeixer.com/).
-1. [Woocommerce Deposits](https://docs.woocommerce.com/document/woocommerce-deposits/) by Woocommerce.
+1. [Deposits for Woocommerce (_Free_)](https://wordpress.org/plugins/deposits-for-woocommerce/) by [CodeiXER](https://codeixer.com/).
+1. [Woocommerce Deposits](https://docs.woocommerce.com/document/woocommerce-deposits/) by **Woocommerce**.
