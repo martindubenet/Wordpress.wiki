@@ -1,9 +1,17 @@
 > WooCommerce is the world’s most popular (and FREE) open-source eCommerce solution.
 
-Read these tutorials
+# Tutoriel pour les produits vendus au Québec
+
+1. [Configuration manuelle des taxes de ventes du Canada dans Woocommerce](https://www.wenovio.com/2020/07/13/guide-woocommerce-configuration-manuelle-des-taxes-du-canada/)
+
+### Activer la taxe
+1. Sidebar menu &nbsp;↦&nbsp; « _**Woocommerce**_ »  &nbsp;↦&nbsp; Onglet « _**Général**_ »,
+1. Descendre à la ligne « _**Activer la taxe**_ »,
+1. Cocher l'option « **✅ Activer le calcul et le coût des taxes** »
+
+# Development tutorials
 
 1. [Start with WooCommerce in 5 Steps](https://docs.woocommerce.com/document/start-with-woocommerce-in-5-steps/)
-1. [Configuration manuelle des taxes de ventes du Canada dans Woocommerce](https://www.wenovio.com/2020/07/13/guide-woocommerce-configuration-manuelle-des-taxes-du-canada/)
 1. [WooCommerce Theme Developer Handbook](https://docs.woocommerce.com/document/woocommerce-theme-developer-handbook/)
 
 ## Best Practice
