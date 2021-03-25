@@ -5,6 +5,8 @@
 | First make sure that **Homebrew** is [installed](https://gist.github.com/lvoogdt/538d93ae35297b35e8b56db95b49469c#installing-homebrew) |
 | :---: |
 
+> Old documentation from **Codex** on [_How to install Wordpress with MAMP_](https://codex.wordpress.org/Installing_WordPress_Locally_on_Your_Mac_With_MAMP#Step_3:_Starting_MAMP_Servers_.26_Creating_The_Database)
+
 1. Download and install latest version from https://www.mamp.info/en/downloads/ (it will include _MAMP PRO_ for free trial but it is not required).
 1. Launch MAMP (free version is the gray elephant icon).
 1. From the MAMP window click on `Preferences ➥ Ports` to access your **Apache**, **MySQL** and **Nginx** port numbers.
