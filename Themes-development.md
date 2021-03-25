@@ -8,6 +8,21 @@
 
 ---
 
+## /functions.php
+
+If only French language:
+```
+define('WPLANG', 'fr_FR');
+```
+But if the site is english OR bilingual:
+```
+define('WPLANG', 'en_CA');
+```
+If you already know the domain name on PROD server you can encode it here:
+```
+define( 'WP_SITEURL', 'https://example.com' );
+```
+
 ## Plugins
 
 ### NPM packages for Wordpress theme
