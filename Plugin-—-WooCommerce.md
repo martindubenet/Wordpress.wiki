@@ -30,6 +30,8 @@ add_theme_support( 'wc-product-gallery-lightbox' );
 add_theme_support( 'wc-product-gallery-slider' );
 ```
 
+### WooCommerce data file xml for theme developer
+
 <p>&nbsp;</p>
 
 ## Woocommerce Sub-Plugins
