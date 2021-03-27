@@ -27,7 +27,7 @@ For properly developing a Wordpress Theme or Plugin a good practice is to unders
 ### Wp Theme development
 
 1. **[_wpHierarchy.com_](https://wphierarchy.com/)**<br>Interactive visualization of the [Wordpress template hierarchy](https://developer.wordpress.org/themes/basics/template-hierarchy/).
-1. **[_underscores.me_](http://underscores.me/)**<br>A free, open sourced [on Github](/automattic/_s), starter theme maintain by _Automatic_, the company behind the Wordpress solution. This theme, **NOT to be used as _Parent Theme_**, is given away to Wordpress.org developers as a clean vanilla theme to start from when integrating mockups as a one time custom theme.
+1. **[_underscores.me_](http://underscores.me/)**<br>A free, open sourced [on Github](/automattic/_s), starter theme maintain by _Automatic_, the company behind the Wordpress solution. This theme, **NOT to be used as _Parent Theme_**, is given away to Wordpress.org developers as a clean vanilla theme to start from when integrating mockups as a one time custom theme.<br>Read the « [_underscores Installation](https://github.com/automattic/_s#installation) » guide.
 1. [**VVV** (_Varying Vagrant Vagrants_)](https://varyingvagrantvagrants.org/)<br>_VVV_ is an open source local development environment focused on WordPress, powered by Vagrant. _VVV_ is ideal for developing themes and plugins as well as for contributing to WordPress core.
 
 ### Wp development stack
