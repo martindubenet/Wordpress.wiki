@@ -1,14 +1,41 @@
 ## Useful themes by [Automattic](https://automattic.com/)
 
-1. [Underscores](https://underscores.me/) is a webapp that generates a starter theme developped by Automattic meant to be used as base to construct a parent theme from.
-   * Based on « [_s](https://github.com/automattic/_s) »
-   * Requires [composer](https://getcomposer.org/)
-   * Used by [many ThemeForest products](https://themeforest.net/attributes/framework/underscores?compatible_with=WPML%2CBootstrap&rating_min=4#content).
+1. [Underscores.me](https://underscores.me/) is a webapp that generates a starter theme developped by Automattic meant to be used as base to construct a parent theme from. This theme fundation is used by many [_ThemeForest_ products](https://themeforest.net/attributes/framework/underscores?compatible_with=WPML%2CBootstrap&rating_min=4#content).
+   * Based on « [_s](https://github.com/automattic/_s) » developped by Automattic.
+   * Requires **npm** and [PHP Composer](https://getcomposer.org/).
 1. [P2 theme](https://en-ca.wordpress.org/themes/p2/) is a theme developped by Automattic that turns a Wordpress site into a custom, privatly own, Twitter style wall of communications. Perfect for small business team communication.
 
----
+<p>&nbsp;</p>
 
-## /functions.php
+## Useful functions.php
+
+### Set-up function
+
+Wrap the following options within a custom function.
+```
+if ( ! function_exists( 'yourThemeSlug_setup' ) ) :
+
+    function yourThemeSlug_setup(){
+        …
+    }
+endif;
+add_action( 'after_setup_theme', 'yourThemeSlug_setup' );
+```
+
+Make theme available for **translation** (_[WPML](/martindubenet/Wordpress/wiki/Plugin-%E2%80%94-WPML-translations)_). Translations can be filed in the `/languages/` directory. _This riquires your theme slug (`yourThemeSlug`) to be consistant accross all it's php files_.
+```
+load_theme_textdomain( 'yourThemeSlug', get_template_directory() . '/languages' );
+```
+Let WordPress manage the document title.
+```
+add_theme_support( 'title-tag' );
+```
+Enable support for Post Thumbnails on posts and pages.
+```
+add_theme_support( 'post-thumbnails' );
+```
+
+### Language
 
 If only French language:
 ```
@@ -18,10 +45,15 @@ But if the site is english OR bilingual:
 ```
 define('WPLANG', 'en_CA');
 ```
+
+### Force domaine name
+
 If you already know the domain name on PROD server you can encode it here:
 ```
 define( 'WP_SITEURL', 'https://example.com' );
 ```
+
+<p>&nbsp;</p>
 
 ## Plugins
 
@@ -44,6 +76,8 @@ Installing the following plugins via NPM offers the advantage of setting a commo
 ### [Timber](https://upstatement.com/timber/)
 
 **Twig** templating plugin for Wordpress Theme development using a more MVC approach.
+
+<p>&nbsp;</p>
 
 ## Custom class
 
