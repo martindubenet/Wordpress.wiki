@@ -13,7 +13,6 @@ On May 27h 2003 [Matt Mullenweg](https://en.wikipedia.org/wiki/Matt_Mullenweg) a
 
 * [**JetPack**](https://wordpress.org/plugins/jetpack/)
 * [**Show IDs by 99 Robots**](https://wordpress.org/plugins/wpsite-show-ids/)
-* [**WP Component**](https://wordpress.org/plugins/wpcomponent/) _This plugin hasn’t been tested with the latest 3 major releases of WordPress._
 * [**WPML** (_WordPress Multilingual Plugin_)](/martindubenet/Wordpress/wiki/Plugin-—-WPML-translations)
 * WPML recommend a [list of social sharing plugins](https://wpml.org/documentation/plugins-compatibility/?wpv-plugin-functionality=social-media&wpv_post_search=&wpv_filter_submit=Search) that are compatible.
 * [**WP Super Cache**](https://wordpress.org/plugins/wp-super-cache/)
