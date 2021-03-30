@@ -4,23 +4,6 @@ A [Custom Field](https://wordpress.org/support/article/custom-fields/) is compos
 
 <p>&nbsp;</p>
 
-## ACF Plugin (_Advanced Custom Fields_)
-
-It is highly recommanded to use « [_Advanced Custom Fields_](https://wordpress.org/plugins/advanced-custom-fields/) »  plugin to manage custom fields in your site. See a bunch of [code examples](https://www.advancedcustomfields.com/resources/code-examples/).
-
-* **[ACF Documentations](https://www.advancedcustomfields.com/resources/) :**
-   * [Displaying _CF_ values within your theme](https://www.advancedcustomfields.com/resources/displaying-custom-field-values-in-your-theme/),
-   * [Multilingual Custom Fields](https://www.advancedcustomfields.com/resources/multilingual-custom-fields/) supports WPML.
-   * Functions :
-      * [`get_field_object()`](https://www.advancedcustomfields.com/resources/get_field_object/) to display the `key` and/or `value` within your theme page.
-   * Guide :
-      * [Creating a new field type](https://www.advancedcustomfields.com/resources/creating-a-new-field-type/) using the starter kit [_ACF Field Type Template_](https://github.com/AdvancedCustomFields/acf-field-type-template) from Github.
-      * [Dynamically populate a select field’s choices](https://www.advancedcustomfields.com/resources/dynamically-populate-a-select-fields-choices/)
-* **ACF Child Plugins :**
-   1. [Advanced Custom Fields options import/export](https://wordpress.org/plugins/acf-options-importexport/)
-
-<p>&nbsp;</p>
-
 ## Adding Custom Fields (_CF_) data
 
 ### Input _CF_ in a post :
@@ -82,3 +65,20 @@ function the_meta_dl() {
     }
 }
 ```
+
+![ACF logo](https://ps.w.org/advanced-custom-fields/assets/icon-256x256.png)
+
+## ACF Plugin (_Advanced Custom Fields_)
+
+It is highly recommanded to use « [_Advanced Custom Fields_](https://wordpress.org/plugins/advanced-custom-fields/) »  plugin to manage custom fields in your site. See a bunch of [code examples](https://www.advancedcustomfields.com/resources/code-examples/).
+
+* **[ACF Documentations](https://www.advancedcustomfields.com/resources/) :**
+   * [Displaying _CF_ values within your theme](https://www.advancedcustomfields.com/resources/displaying-custom-field-values-in-your-theme/),
+   * [Multilingual Custom Fields](https://www.advancedcustomfields.com/resources/multilingual-custom-fields/) supports WPML.
+   * Functions :
+      * [`get_field_object()`](https://www.advancedcustomfields.com/resources/get_field_object/) to display the `key` and/or `value` within your theme page.
+   * Guide :
+      * [Creating a new field type](https://www.advancedcustomfields.com/resources/creating-a-new-field-type/) using the starter kit [_ACF Field Type Template_](https://github.com/AdvancedCustomFields/acf-field-type-template) from Github.
+      * [Dynamically populate a select field’s choices](https://www.advancedcustomfields.com/resources/dynamically-populate-a-select-fields-choices/)
+* **ACF Child Plugins :**
+   1. [Advanced Custom Fields options import/export](https://wordpress.org/plugins/acf-options-importexport/)
