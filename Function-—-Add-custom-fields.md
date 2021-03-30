@@ -68,7 +68,9 @@ function the_meta_dl() {
 
 <p>&nbsp;</p>
 
-## PLugin _Custom Field Suite_
+## Plugin _Custom Field Suite_
+
+[mgibbs189.github.io/custom-field-suite/](https://mgibbs189.github.io/custom-field-suite/)
 
 Available for **FREE** via [on GitHub](https://github.com/mgibbs189/custom-field-suite) or [Wordpress.org](https://wordpress.org/plugins/custom-field-suite/)
 
