@@ -1,4 +1,4 @@
-A [Custom Field](https://wordpress.org/support/article/custom-fields/) is composed of a `key` and a `value` metadatas associated with a post type. You only need to create a new `key` once, after which you can assign a `value` to that key **for every post** (of the same type), if you so desire. You can also assign more than one `value` to a `key`.
+A [Custom Field](https://wordpress.org/support/article/custom-fields/) is composed of a `key` and a `value` metadatas **stored in the database** and associated with a post type. You only need to create a new `key` once, after which you can assign a `value` to that key **for every post** (of the same type), if you so desire. You can also assign more than one `value` to a `key`.
 
 * Tutorial « [_WordPress Custom Fields 101: Tips, Tricks, and Hacks_](https://www.wpbeginner.com/wp-tutorials/wordpress-custom-fields-101-tips-tricks-and-hacks/) »
 * Plugins
