@@ -70,7 +70,9 @@ function the_meta_dl() {
 
 ## ACF Plugin (_Advanced Custom Fields_)
 
-It is highly recommanded to use « [_Advanced Custom Fields_](https://wordpress.org/plugins/advanced-custom-fields/) »  plugin to manage custom fields in your site. See a bunch of [code examples](https://www.advancedcustomfields.com/resources/code-examples/).
+> [**FREE**](https://wordpress.org/plugins/advanced-custom-fields/) or [PRO](https://www.advancedcustomfields.com/pro/) version are available.
+
+It is highly recommanded to use « [_Advanced Custom Fields_](https://www.advancedcustomfields.com/) »  plugin to manage custom fields in your site. See a bunch of [code examples](https://www.advancedcustomfields.com/resources/code-examples/).
 
 * **[ACF Documentations](https://www.advancedcustomfields.com/resources/) :**
    * [Displaying _CF_ values within your theme](https://www.advancedcustomfields.com/resources/displaying-custom-field-values-in-your-theme/),
