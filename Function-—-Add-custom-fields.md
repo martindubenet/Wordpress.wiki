@@ -66,9 +66,21 @@ function the_meta_dl() {
 }
 ```
 
-![ACF logo](https://ps.w.org/advanced-custom-fields/assets/icon-256x256.png)
+<p>&nbsp;</p>
 
-## ACF Plugin (_Advanced Custom Fields_)
+## PLugin _Custom Field Suite_
+
+Available for **FREE** via [on GitHub](https://github.com/mgibbs189/custom-field-suite) or [Wordpress.org](https://wordpress.org/plugins/custom-field-suite/)
+
+Code exemple for your theme page: `<?php echo CFS()->get( 'your_field_name' ); ?>`
+
+![Edit Field Group](https://ps.w.org/custom-field-suite/assets/screenshot-3.png)
+
+<p>&nbsp;</p>
+
+## Plugin _Advanced Custom Fields_
+
+![ACF logo](https://ps.w.org/advanced-custom-fields/assets/icon-256x256.png)
 
 > [**FREE**](https://wordpress.org/plugins/advanced-custom-fields/) or [PRO](https://www.advancedcustomfields.com/pro/) version are available.
 
