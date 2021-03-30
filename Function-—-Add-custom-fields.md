@@ -1,8 +1,20 @@
 A [Custom Field](https://wordpress.org/support/article/custom-fields/) is composed of a `key` and a `value` metadatas **stored in the database** and associated with a post type. You only need to create a new `key` once, after which you can assign a `value` to that key **for every post** (of the same type), if you so desire. You can also assign more than one `value` to a `key`.
 
 * Tutorial « [_WordPress Custom Fields 101: Tips, Tricks, and Hacks_](https://www.wpbeginner.com/wp-tutorials/wordpress-custom-fields-101-tips-tricks-and-hacks/) »
-* Plugins
-   1. [**Advanced Custom Fields**](https://wordpress.org/plugins/advanced-custom-fields/)
+
+<p>&nbsp;</p>
+
+## ACF plugin
+
+It is highly recommanded to use « [_Advanced Custom Fields_](https://wordpress.org/plugins/advanced-custom-fields/) »  (or _ACF_) plugin to manage custom fields in your site.
+
+* _ACF_ Documentation:
+   * [Ressources](https://www.advancedcustomfields.com/resources/)
+      * [Multilingual Custom Fields](https://www.advancedcustomfields.com/resources/multilingual-custom-fields/) supports WPML.
+   * Guide
+      * [Creating a new field type](https://www.advancedcustomfields.com/resources/creating-a-new-field-type/) using the starter kit [_ACF Field Type Template_](https://github.com/AdvancedCustomFields/acf-field-type-template) from Github.
+      * [Dynamically populate a select field’s choices](https://www.advancedcustomfields.com/resources/dynamically-populate-a-select-fields-choices/)
+* _ACF_ Plugins
    1. [Advanced Custom Fields options import/export](https://wordpress.org/plugins/acf-options-importexport/)
 
 <p>&nbsp;</p>
