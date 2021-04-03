@@ -20,8 +20,8 @@ In the code snippet above, you need to set `'show_in_rest' => true` to enable th
 
 ### Custom Fields Metabox
 
-1. **functions.php:** In the code snippet above, in the last lines, regarding the `support` array, you nee to list `custom-fields`.
-2. From the dashboard, go to your post page and follow this tutorial: https://kaspars.net/blog/custom-fields-metabox-gutenberg
+1. **From your theme or plugin :** In the code snippet where you declare the custom post type, set within the `$args` array key `support` the `'custom_fields'` as a value. If more then one values seperate them with comas (ex: `'other_value', 'custom_fields'`).
+2. **From the dashboard :** Follow this tutorial: https://kaspars.net/blog/custom-fields-metabox-gutenberg
 
 <p>&nbsp;</p>
 
@@ -67,7 +67,7 @@ function customTheme_jobPostType_init() {
 		'menu_position'      => 5, // positionned below `posts` in the side Admin Menu
 		'menu_icon'          => 'dashicons-id', // developer.wordpress.org/resource/dashicons/#id
 		'show_in_rest'       => true, // enable gutenberg editor
-		'supports'           => array( 'title', 'editor', 'author', 'thumbnail', 'custom-fields', 'excerpt', 'comments' )
+		'supports'           => array( 'title', 'editor', 'author', 'thumbnail', 'custom_fields', 'excerpt', 'comments' )
 	);
 
 	register_post_type( 'jobpost', $args );
