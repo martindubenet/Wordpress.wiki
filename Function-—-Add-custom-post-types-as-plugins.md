@@ -8,13 +8,13 @@ You can find online _custom Post Type_ generator such as [cpt-generator.properno
 
 ### Render CTP as a PHP template
 
-> `single-`_post_type_name_`.php`
+> `/single-`_post_type_name_`.php`
 
 The _single post_ template used when a visitor requests a single post from a custom post type. For example, `single-book.php` would be used for displaying single posts from a custom post type named book. The index.php
 
 ### Jobpost CTP
 
-> `single-jobpost.php`
+> `/single-jobpost.php`
 
 * Google's structured data schema for [_job posting_](https://developers.google.com/search/docs/data-types/job-posting)
 
@@ -61,7 +61,7 @@ add_action( 'init', 'customTheme_jobPostType_init' );
 
 ### [💼](https://www.fileformat.info/info/unicode/char/1f4bc/index.htm) [Portfolio](https://www.cloudways.com/blog/gutenberg-wordpress-custom-post-type/) CPT
 
-> `single-portfolio.php`
+> `/single-portfolio.php`
 
 * Structured data schema for [portfolio]()
 
@@ -89,7 +89,7 @@ add_action( 'init', 'cw_post_type' );
 
 ### [🍷](https://www.fileformat.info/info/unicode/char/1f377/index.htm) Wine
 
-> `single-wines.php`
+> `/single-wines.php`
 
 * Structured data schema [Winery](https://schema.org/Winery) and [Product](https://developers.google.com/search/docs/data-types/product)
 
