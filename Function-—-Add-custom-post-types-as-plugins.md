@@ -91,7 +91,7 @@ function cw_post_type() {
             'public' => true,
             //'rewrite' => array('slug' => 'portfolio'),
             'show_in_rest' => true,
-            'supports' => array('editor')
+            'supports' => array('editor', 'thumbnail', 'custom_fields', 'excerpt')
         )
     );
 }
