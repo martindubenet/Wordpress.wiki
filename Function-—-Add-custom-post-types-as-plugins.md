@@ -31,7 +31,7 @@ In the code snippet above, you need to set `'show_in_rest' => true` to enable th
 
 > `/single-jobpost.php`
 
-* Google's structured data schema for [_job posting_](https://developers.google.com/search/docs/data-types/job-posting)
+* Google's structured data schema for [_job posting_](https://developers.google.com/search/docs/data-types/job-posting) to use within the HTML template.
 
 ```
 // Register Custom Post Type for Job Post.
@@ -78,7 +78,7 @@ add_action( 'init', 'customTheme_jobPostType_init' );
 
 > `/single-portfolio.php`
 
-* Structured data schema for [portfolio]()
+* Structured data schema for [CreativeWork](https://schema.org/CreativeWork) to use within the HTML template.
 
 ```
 /* Register Custom Post Type for Portfolio */
@@ -106,7 +106,7 @@ add_action( 'init', 'cw_post_type' );
 
 > `/single-wines.php`
 
-* Structured data schema [Winery](https://schema.org/Winery) and [Product](https://developers.google.com/search/docs/data-types/product)
+* Structured data schema [Winery](https://schema.org/Winery) and [Product](https://developers.google.com/search/docs/data-types/product) to use within the HTML template.
 
 ```
 // Register Custom Post Type for Wine Bottles
