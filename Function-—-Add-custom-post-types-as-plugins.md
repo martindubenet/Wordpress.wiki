@@ -8,7 +8,7 @@ You can find online _custom Post Type_ generator such as [cpt-generator.properno
 
 ### Render CTP as a PHP template
 
-> `/single-`_post_type_name_`.php`
+> `/single-`_**register_post_type__value**_`.php`
 
 The _single post_ template used when a visitor requests a single post from a custom post type. For example, `single-book.php` would be used for displaying single posts from a custom post type named book. The index.php
 
