@@ -31,7 +31,7 @@ In the code snippet above, you need to set `'show_in_rest' => true` to enable th
 | :--- | :--- | :---
 | `posttype-jobpost` | `/single-jobpost.php` | Google [_job posting_](https://developers.google.com/search/docs/data-types/job-posting)
 | `posttype-portfolio` | `/single-portfolio.php` | [CreativeWork](https://schema.org/CreativeWork)
-| `posttype-wine` | `/single-wines.php` | [Winery](https://schema.org/Winery) and [Product](https://developers.google.com/search/docs/data-types/product)
+| [`posttype-wine`](https://github.com/1idweb/wp1id-posttype-wine) | `/single-wines.php` | [Winery](https://schema.org/Winery) and [Product](https://developers.google.com/search/docs/data-types/product)
 
 ### Jobpost CTP
 ```
