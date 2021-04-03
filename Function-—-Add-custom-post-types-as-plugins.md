@@ -6,11 +6,26 @@ It is a best practice to **set _Custom Post Types_ within a dedicated Plugin** i
 
 You can find online _custom Post Type_ generator such as [cpt-generator.propernoun.co](https://cpt-generator.propernoun.co) that will save you a lot of time.
 
-### Render CTP as a PHP template
+### Render a _CTP_ as a template
 
-> `/single-`_**register_post_type__value**_`.php`
+Copy/Paste & rename the `single.php` to your registered post-type value : 
 
-The _single post_ template used when a visitor requests a single post from a custom post type. For example, `single-book.php` would be used for displaying single posts from a custom post type named book. The index.php
+> `/single-`_**register_post_type()**_`.php`
+
+The _**single post**_ template used when a visitor requests a single post from a custom post type. For example, `single-book.php` would be used for displaying single posts from a custom post type named book. The `index.php` used if a specific query template for the custom post type is not present.
+
+### Gutenberg editor
+
+In the code snippet above, you need to set `'show_in_rest' => true` to enable the new [Gutenberg editor in custom post-type](https://wordpress.stackexchange.com/a/331516/179690).
+
+### Custom Fields Metabox
+
+1. **functions.php:** In the code snippet above, in the last lines, regarding the `support` array, you nee to list `custom-fields`.
+2. From the dashboard, go to your post page and follow this tutorial: https://kaspars.net/blog/custom-fields-metabox-gutenberg
+
+<p>&nbsp;</p>
+
+## _CTP_ Models
 
 ### Jobpost CTP
 
@@ -146,13 +161,3 @@ function custom_wine_post_type() {
 }
 add_action('init', 'custom_wine_post_type', 0);
 ```
-
-
-## Gutenberg editor
-
-In the code snippet above, you need to set `'show_in_rest' => true` to enable the new [Gutenberg editor in custom post-type](https://wordpress.stackexchange.com/a/331516/179690).
-
-## Custom Fields Metabox
-
-1. **functions.php:** In the code snippet above, in the last lines, regarding the `support` array, you nee to list `custom-fields`.
-2. From the dashboard, go to your post page and follow this tutorial: https://kaspars.net/blog/custom-fields-metabox-gutenberg
