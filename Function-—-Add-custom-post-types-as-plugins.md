@@ -27,12 +27,13 @@ In the code snippet above, you need to set `'show_in_rest' => true` to enable th
 
 ## _CTP_ Models
 
+| plugin name | theme template | Structured data schema
+| :--- | :--- | :---
+| `posttype-jobpost` | `/single-jobpost.php` | Google [_job posting_](https://developers.google.com/search/docs/data-types/job-posting)
+| `posttype-portfolio` | `/single-portfolio.php` | [CreativeWork](https://schema.org/CreativeWork)
+| `posttype-wine` | `/single-wines.php` | [Winery](https://schema.org/Winery) and [Product](https://developers.google.com/search/docs/data-types/product)
+
 ### Jobpost CTP
-
-> `/single-jobpost.php`
-
-* Google's structured data schema for [_job posting_](https://developers.google.com/search/docs/data-types/job-posting) to use within the HTML template.
-
 ```
 // Register Custom Post Type for Job Post.
 function customTheme_jobPostType_init() {
@@ -76,10 +77,6 @@ add_action( 'init', 'customTheme_jobPostType_init' );
 
 ### [💼](https://www.fileformat.info/info/unicode/char/1f4bc/index.htm) [Portfolio](https://www.cloudways.com/blog/gutenberg-wordpress-custom-post-type/) CPT
 
-> `/single-portfolio.php`
-
-* Structured data schema for [CreativeWork](https://schema.org/CreativeWork) to use within the HTML template.
-
 ```
 /* Register Custom Post Type for Portfolio */
 function cw_post_type() {
@@ -102,11 +99,7 @@ function cw_post_type() {
 add_action( 'init', 'cw_post_type' );
 ```
 
-### [🍷](https://www.fileformat.info/info/unicode/char/1f377/index.htm) Wine
-
-> `/single-wines.php`
-
-* Structured data schema [Winery](https://schema.org/Winery) and [Product](https://developers.google.com/search/docs/data-types/product) to use within the HTML template.
+### [🍷](https://www.fileformat.info/info/unicode/char/1f377/index.htm) Wines
 
 ```
 // Register Custom Post Type for Wine Bottles
