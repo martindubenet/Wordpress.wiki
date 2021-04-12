@@ -14,9 +14,20 @@
 1. [Start with WooCommerce in 5 Steps](https://docs.woocommerce.com/document/start-with-woocommerce-in-5-steps/)
 1. [WooCommerce Theme Developer Handbook](https://docs.woocommerce.com/document/woocommerce-theme-developer-handbook/)
 
-### Best Practice
+### Best practices to customize WooCommerce plugin from your theme
 
 [Use **hooks** within your functions.php (or plugin)](https://docs.woocommerce.com/document/woocommerce-theme-developer-handbook/#section-3) to polulate the « `woocommerce.php`» template using your theme's `page.php` markup as a reference.
+
+#### Overriding WooCommerce templates
+
+[Edit files in an **upgrade-safe method** using overrides](https://docs.woocommerce.com/document/template-structure/). Copy the template into a directory within your theme named `/woocommerce` keeping the same file structure but removing the `/templates/` subdirectory.
+
+#### Style WooCommerce via _functions.php_
+
+> [_Disable the default stylesheet_](https://docs.woocommerce.com/document/disable-the-default-stylesheet/)
+
+1. Stop WooCommerce plugin from loading all or specific stylesheets using their `woocommerce_enqueue_styles` method.
+1. Add your custom stylesheets within their plugin using the `wp_enqueue_woocommerce_style` allowing you to overrule _woocommerce.css_.
 
 ### Available features
 
