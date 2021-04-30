@@ -38,6 +38,7 @@ For properly developing a Wordpress Theme or Plugin a good practice is to unders
 ## Helpful ressources
 
 * [Codex](https://codex.wordpress.org/)
+* [Wordpress.StackExchange.com](https://wordpress.stackexchange.com/)
 * [WordPress Support](https://wordpress.org/support/) (_portal_)
   * [WordPress Lessons](https://wordpress.org/support/article/wordpress-lessons/)
 * [Wordpress.tv](https://wordpress.tv/) : Free videos tutorials
