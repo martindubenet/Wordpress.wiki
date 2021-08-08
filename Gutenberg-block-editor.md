@@ -35,6 +35,7 @@
 
 ## Gutenberg Components
 
+* Patheon's eBook [A Developer’s Adoption Guide to WordPress Gutenberg Editor](https://pantheon.io/sites/default/files/pdf/Pantheon-ebook-GutenbergAdoptionGuide.pdf) (pdf)
 * List of all [React Components](https://github.com/WordPress/gutenberg/tree/master/packages/components/src/)
 
 
