@@ -52,6 +52,10 @@
   1. Background Image, Colors, and Range Controller: https://youtu.be/OnhB92-wQRo
   1. Front-end Style and Editor Style: https://youtu.be/TD51P6HRLcA
 
+### Blocks Development
+
+* Gutenberg handbook: https://developer.wordpress.org/block-editor/reference-guides/block-api/block-registration/
+
 <p>&nbsp;</p>
 
 ## Gutenberg Block Pattern to replace Page Builder plugins
