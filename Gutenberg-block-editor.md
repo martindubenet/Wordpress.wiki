@@ -71,3 +71,4 @@ The time has come. The WordPress Gutenberg block editor has become reliable enou
 ## Coding parallax effects via Gutenberg
 
 1. [Add Parallax Effect to Background Image by Gutenberg Editor](https://leap-in.com/add-parallax-effect-to-gutenberg-background-image-in-wordpress-5-0-5minssample-attached/)
+1. _How to Create a Parallax Scrolling Effect on Any WordPress Theme_ > [Method 2: Parallax Scrolling Effect With CSS](https://www.greengeeks.com/tutorials/how-to-create-a-parallax-effect-on-any-wordpress-theme/)
