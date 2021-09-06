@@ -2,7 +2,7 @@
 
 || Mac MAMP | Mac MAMP PRO | Windows WAMP |
 | :---: | :--- | :--- | :--- |
-| default port | `:8888`| `demo:8889` | `:3308` |
+| default port | `:8889`| `demo:8889` | `:3308` |
 | phpmyadmin | http://localhost:8888/phpmyadmin/ | http://demo/phpmyadmin/ | http://localhost:3308/phpmyadmin/ |
 
 ### MySQL Workbench
