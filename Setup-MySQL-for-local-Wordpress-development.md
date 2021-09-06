@@ -48,7 +48,7 @@ define( 'DB_HOST', 'localhost:3308' );
 
 ## Launch Worspress for the first time
 
-4. **http:&#47;&#47;localhost/**MY_WP_SITE**/admin/install.php**
+4. `http://localhost/`_example.com_`/wp-admin/install.php`
 5. The `install.php` will ask to choose the default language for the admin view.
 6. Fillin the basic informations for your Wordpress site: `Site Title`, `Use name`, `Password`, `Your Email` and, if your are developping a new site live on a server, make sure to check the option `Search Engine Visibility ✅` so the `<meta name="robots">` content value will display **noindex,nofollow** until you uncheck it from the Dashboard.
 7. Click _Install Wordpress_ and **you're done!**
