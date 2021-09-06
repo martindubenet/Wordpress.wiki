@@ -40,10 +40,11 @@ define( 'DB_NAME', 'database_name_here' );
 define( 'DB_USER', 'root' );
 
 /** MySQL database password */
-define( 'DB_PASSWORD', '' );
+define( 'DB_PASSWORD', 'root' );
 
 /** MySQL hostname */
-define( 'DB_HOST', 'localhost:3308' );
+define( 'DB_HOST', 'localhost:8889' ); // MAMP
+define( 'DB_HOST', 'localhost:3308' ); // WAMP
 ```
 
 ## Launch Worspress for the first time
