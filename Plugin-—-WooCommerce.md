@@ -2,6 +2,9 @@
 
 > WooCommerce is the world’s most popular (and FREE) open-source eCommerce solution. It is also [translation ready and supported](https://wpml.org/documentation/related-projects/woocommerce-multilingual/) by [_WPML_ plugin](/martindubenet/Wordpress/wiki/Plugin-%E2%80%94-WPML-translations).
 
+
+<p>&nbsp;</p>
+
 ## Tutoriel pour les produits vendus au Québec
 
 1. [Configuration manuelle des taxes de ventes du Canada dans Woocommerce](https://www.wenovio.com/2020/07/13/guide-woocommerce-configuration-manuelle-des-taxes-du-canada/)
@@ -11,7 +14,23 @@
 1. Descendre à la ligne « _**Activer la taxe**_ »,
 1. Cocher l'option « **✅ Activer le calcul et le coût des taxes** »
 
-## Development tutorials
+
+<p>&nbsp;</p>
+
+## WooCommerce's StoreFront master theme
+
+> https://docs.woocommerce.com/documentation/themes/storefront/
+
+**StoreFront** is the default (free) master theme maintained by WooCommerce. They sale a bunch of plugins to extend the default functionality and features.
+
+* [Codex for StoreFront](https://docs.woocommerce.com/documentation/themes/storefront/woocommerce-codex-storefront/)
+* [StoreFront Extensions](https://docs.woocommerce.com/documentation/themes/storefront/extensions-storefront/)
+* [StoreFront Child Themes](https://docs.woocommerce.com/documentation/themes/storefront/child-themes/)
+
+
+<p>&nbsp;</p>
+
+## Custom theme development tutorials
 
 1. [Start with WooCommerce in 5 Steps](https://docs.woocommerce.com/document/start-with-woocommerce-in-5-steps/)
 1. [WooCommerce Theme Developer Handbook](https://docs.woocommerce.com/document/woocommerce-theme-developer-handbook/)
@@ -44,6 +63,7 @@ add_theme_support( 'wc-product-gallery-slider' );
 ```
 
 ### WooCommerce data file xml for theme developer
+
 
 <p>&nbsp;</p>
 
