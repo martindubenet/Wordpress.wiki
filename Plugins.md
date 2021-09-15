@@ -34,7 +34,7 @@
 
 * [Add Descendants As Submenu Items](https://wordpress.org/plugins/add-descendants-as-submenu-items/) _by [Viper007Bond](https://alex.blog/wordpress-plugins/)_
 * [Author Image](https://wordpress.org/plugins/sem-author-image/)
-* [Show IDs by 99 Robots](https://wordpress.org/plugins/wpsite-show-ids/)
+* [Catch IDs](https://wordpress.org/plugins/catch-ids/)
 * [Link Manager](https://wordpress.org/plugins/link-manager/) : This plugin will enable the **External Links, also known as Blogroll)** feature within your theme. This feature is **SO** useful to allow the theme editors the liberty of managing partnership visibility with associations, memberships or accreditations of a corporation. These links can be put into **categories, imported, exported, added, deleted, and edited**. Those helps acheive better ranking in search engine bots (SEO). Here a tutorial on [how to manage links](https://codex.wordpress.org/Links_Add_New_Screen).
     * OR if you don't like depending on plugins, just add this to **functionc.php** : `add_filter( 'pre_option_link_manager_enabled', '__return_true' );`
 
