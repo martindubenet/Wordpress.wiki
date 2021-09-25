@@ -1,5 +1,6 @@
-> MAMP: « **M**_acOS_ **A**_pache_ **M**_ySQL_ **P**_HP_ ». Also available as [**WAMP** for Windows](https://github.com/martindubenet/Wordpress/wiki/Setup-server-WAMP-for-local-Wordpress-development)
-
+> MAMP: « **M**_acOS_ **A**_pache_ **M**_ySQL_ **P**_HP_ ». Also available as [**WAMP** for Windows](https://github.com/martindubenet/Wordpress/wiki/Setup-—-solution-WAMP-for-local-Wordpress-development)
+>
+> Bash terminal command line to go to my local Wamp environment: `cd /Volumes/usbT7r/Projects/www/`
 ----
 
 > _Old documentation from **Codex** on « [How to install Wordpress with MAMP](https://codex.wordpress.org/Installing_WordPress_Locally_on_Your_Mac_With_MAMP#Step_3:_Starting_MAMP_Servers_.26_Creating_The_Database) » is available but it may be depricated (!?)._
