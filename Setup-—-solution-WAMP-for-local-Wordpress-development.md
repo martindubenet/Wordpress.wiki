@@ -1,10 +1,9 @@
 > WAMP: « **W**_indows_ **A**_pache_ **M**_ySQL_ **P**_HP_ ». Also available as [**MAMP** for macOS](https://github.com/martindubenet/Wordpress/wiki/Setup-server-MAMP-for-local-Wordpress-development)
-
+>
+> Bash terminal command line to go to my local Wamp environment: `cd c: && cd /c/wamp64/www/`
 ----
 
-Bash terminal command line to go to my local Wamp environment:
 
-`cd c: && cd /c/wamp64/www/`
 
 # Setting-up WAMPserver
 
