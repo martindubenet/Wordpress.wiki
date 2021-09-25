@@ -2,6 +2,11 @@
 
 On May 27h 2003 [Matt Mullenweg](https://en.wikipedia.org/wiki/Matt_Mullenweg) annonced the availability of the first version of WordPress. Since then Mullenweg founded [Automattic](https://automattic.com/about/) as corporation supervising the « Wordpress.COM » service while leaving the « Wordpress.ORG » as a PHP Open Source solution to be develop by the community.
 
+**Installed Wordpress**
+
+* `wp-admin/install`
+* `wp-login`
+
 # Required for theme and plugin development
 
 ### Applications
