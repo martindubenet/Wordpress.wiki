@@ -55,7 +55,7 @@ If you already know the domain name on PROD server you can encode it here:
 define( 'WP_SITEURL', 'https://example.com' );
 ```
 
-### Load stylesheets
+### Load custom stylesheets
 
 When developing custom theme we usualy rely on the basic `/style.css` file as a theme definition and load our own set of compiled Sass files within the `/dist/css/` repository. To do so we load our custom (compiled) stylesheets using a custom function that will get within the DOM's `<head>` using the Wordpress [`wp_enqueue_scripts` hook](https://developer.wordpress.org/reference/hooks/wp_enqueue_scripts/).
 
