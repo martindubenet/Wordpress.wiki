@@ -110,7 +110,7 @@ Part 4 :
 	wp_enqueue_style( 'wp_style', get_stylesheet_uri() );
 ```
 
-Part 5 : Master VS Child theme, which stylesheets to load?
+Part 5 : Master VS Child theme, which stylesheets? Dev local VS minified from public server?
 ```
 	// if DEV on localhost
 	if ($myTheme_devOnLocalhost = true) {
