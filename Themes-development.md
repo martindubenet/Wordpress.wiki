@@ -5,6 +5,8 @@
    * Requires **npm** and [PHP Composer](https://getcomposer.org/).
 1. [P2 theme](https://en-ca.wordpress.org/themes/p2/) is a theme developped by Automattic that turns a Wordpress site into a custom, privatly own, Twitter style wall of communications. Perfect for small business team communication.
 
+
+
 <p>&nbsp;</p>
 
 ## Useful functions.php
@@ -52,6 +54,109 @@ If you already know the domain name on PROD server you can encode it here:
 ```
 define( 'WP_SITEURL', 'https://example.com' );
 ```
+
+### Load stylesheets
+
+When developing custom theme we usualy rely on the basic `/style.css` file as a theme definition and load our own set of compiled Sass files within the `/dist/css/` repository. To do so we load our custom (compiled) stylesheets using a custom function that will get within the DOM's `<head>` using the Wordpress [`wp_enqueue_scripts` hook](https://developer.wordpress.org/reference/hooks/wp_enqueue_scripts/).
+
+#### Master theme VS child theme's stylesheets
+
+1. Master theme : `get_template_directory_uri()`
+1. Child theme :&nbsp;&nbsp; `get_stylesheet_directory_uri()`
+
+<p>&nbsp;</p>
+
+#### Step-by-step function explanations
+
+Part 1 : Declare the function
+```
+/**
+ * Enqueue scripts and styles within head tag.
+ */
+function myThemeHead_script() {
+```
+
+Part 2 : Are you browsing from a public server or from localhost (127.0.0.1)?
+
+```
+	// if DEV on localhost
+	if (in_array($_SERVER['REMOTE_ADDR'], array('127.0.0.1', '::1'))) {
+		$myTheme_devOnLocalhost = true;
+		$myTheme_fakeVersionNumber = date('yzHi.s'); // renewed every seconds
+	} else {
+		$myTheme_devOnLocalhost = false;
+		$myTheme_fakeVersionNumber = date('y.W'); // renewed once a week.
+	}
+```
+
+Part 3 : Declared all you custom stylesheets as variables
+```
+	// List all stylesheets
+	wp_register_style( 'myTheme-minified', get_template_directory_uri() . '/dist/css/theme.min.css', array(), null, 'all' );
+	wp_register_style( 'myTheme-local', get_template_directory_uri() . '/dist/css/theme.css', array(), $myTheme_fakeVersionNumber, 'all' );
+	wp_register_style( 'myTheme-localmap', get_template_directory_uri() . '/dist/css/theme.css.map', array(), 
+	$myTheme_fakeVersionNumber, 'all' );
+	wp_register_style( 'myTheme-childtheme-minified', get_stylesheet_directory_uri() . '/dist/css/child-theme.min.css', array(), 
+	$myTheme_fakeVersionNumber, 'all' );
+	wp_register_style( 'myTheme-childtheme-local', get_stylesheet_directory_uri() . '/dist/css/child-theme.css', array(), 
+	$myTheme_fakeVersionNumber, 'all' );
+	wp_register_style( 'myTheme-childtheme-localmap', get_stylesheet_directory_uri() . '/dist/css/child-theme.css.map', array(), 
+	$myTheme_fakeVersionNumber, 'all' );
+```
+
+Part 4 : 
+```
+	// Enqueue all stylesheets
+	wp_enqueue_style( 'wp_style', get_stylesheet_uri() );
+```
+
+Part 5 : Master VS Child theme, which stylesheets to load?
+```
+	// if DEV on localhost
+	if ($myTheme_devOnLocalhost = true) {
+		// IF this theme URI is not equal to parent theme URI
+		if ( get_template_directory_uri() != get_stylesheet_directory_uri() ) {
+			// load the `child-theme.css`
+			wp_enqueue_style( 'myTheme-childtheme-local' );
+			wp_enqueue_style( 'myTheme-childtheme-localmap' );
+		} else {
+			// load the `theme.css`
+			wp_enqueue_style( 'myTheme-local' );
+			wp_enqueue_style( 'myTheme-localmap' );
+		}
+	} else {
+		// IF this theme URI is not equal to parent theme URI
+		if ( get_template_directory_uri() != get_stylesheet_directory_uri() ) {
+			wp_enqueue_style( 'myTheme-childtheme-minified' );
+		} else {
+			wp_enqueue_style( 'myTheme-minified' );
+		}
+	}
+```
+
+Part 6 : Load underscores (_s) JavaScript files
+```
+	// underscores scripts
+	wp_enqueue_script( 'myTheme-navigation', get_template_directory_uri() . '/dist/js/navigation.js', array(), $myTheme_fakeVersionNumber, true );
+	wp_enqueue_script( 'myTheme-skip-link-focus-fix', get_template_directory_uri() . '/dist/js/skip-link-focus-fix.js', array(), $myTheme_fakeVersionNumber, true );
+
+	if ( is_singular() && comments_open() && get_option( 'thread_comments' ) ) {
+		wp_enqueue_script( 'comment-reply' );
+	}
+```
+
+Part 7 : Load my custom JavaScript file
+```
+	// custom scripts
+	wp_enqueue_script( 'myTheme-ux', get_template_directory_uri() . '/dist/js/theme.js', array(), $myTheme_fakeVersionNumber, true );
+```
+
+Last part : Close the function
+```
+}
+add_action( 'wp_enqueue_scripts', 'myThemeHead_script' );
+```
+
 
 <p>&nbsp;</p>
 
