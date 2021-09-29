@@ -38,8 +38,13 @@ For properly developing a Wordpress Theme or Plugin a good practice is to unders
 ### Wp development stack
 
 1. **NodeJS** node_modules via [npm](https://www.npmjs.com/) or [Webpack](https://webpack.js.org/),
-   * [Wordpress Script](https://www.npmjs.com/package/@wordpress/scripts) Module.
-1. **Vagrant** : [What Is Vagrant (And How Can You Use It for WordPress Development)?](https://www.elegantthemes.com/blog/wordpress/what-is-vagrant-and-how-can-you-use-it-for-wordpress-development).
+1. **Dart Sass**
+
+### Wp projects tools
+
+1. [Wordpress Script](https://www.npmjs.com/package/@wordpress/scripts) Module.
+1. **Vagrant** combined with [VirtualBox](https://www.virtualbox.org/) on Intel chips : [What Is Vagrant (And How Can You Use It for WordPress Development)?](https://www.elegantthemes.com/blog/wordpress/what-is-vagrant-and-how-can-you-use-it-for-wordpress-development).
+1. [Docker](https://www.docker.com/) for [Apple Silicon (_M1_) chips](https://www.docker.com/blog/released-docker-desktop-for-mac-apple-silicon/).
 
 ## Helpful ressources
 
