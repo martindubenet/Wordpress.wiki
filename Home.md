@@ -18,6 +18,7 @@ On May 27h 2003 [Matt Mullenweg](https://en.wikipedia.org/wiki/Matt_Mullenweg) a
 
 * [**JetPack**](https://wordpress.org/plugins/jetpack/)
 * [**Catch IDs**](https://wordpress.org/plugins/catch-ids/)
+* [**PHP Compatibility Checker**](https://wordpress.org/plugins/php-compatibility-checker/)
 * [**WPML** (_WordPress Multilingual Plugin_)](/martindubenet/Wordpress/wiki/Plugin-—-WPML-translations)
 * WPML recommend a [list of social sharing plugins](https://wpml.org/documentation/plugins-compatibility/?wpv-plugin-functionality=social-media&wpv_post_search=&wpv_filter_submit=Search) that are compatible.
 * [**WP Super Cache**](https://wordpress.org/plugins/wp-super-cache/)
