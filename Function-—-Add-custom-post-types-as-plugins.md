@@ -53,20 +53,21 @@ function customTheme_jobPostType_init() {
 	);
 
 	$args = array(
-		'labels'             => $labels,
-		'description'        => __( 'Description.', 'thisTheme' ),
-		'public'             => true,
-		'publicly_queryable' => true,
-		'show_ui'            => true,
-		'show_in_menu'       => true,
-		'query_var'          => true,
-		//'rewrite'            => array( 'slug' => 'job-post' ), // url rewriting for SEO
 		'capability_type'    => 'post',
+		'can_export'         => true,
+		'description'        => __( 'Description.', 'thisTheme' ),
 		'has_archive'        => false,
 		'hierarchical'       => false,
+		'labels'             => $labels,
 		'menu_position'      => 5, // positionned below `posts` in the side Admin Menu
 		'menu_icon'          => 'dashicons-id', // developer.wordpress.org/resource/dashicons/#id
-		'show_in_rest'       => true, // enable gutenberg editor
+		'public'             => true,
+		'publicly_queryable' => true,
+		'query_var'          => true,
+		//'rewrite'            => array( 'slug' => 'job-post' ), // url rewriting for SEO
+		'show_in_menu'       => true,
+		'show_in_rest'       => true, // true enables gutenberg editor
+		'show_ui'            => true,
 		'supports'           => array( 'title', 'editor', 'author', 'thumbnail', 'custom_fields', 'excerpt', 'comments' )
 	);
 
@@ -142,12 +143,13 @@ function custom_wine_post_type() {
         'menu_position'         => 5,
         'publicly_queryable'    => true,
         'public'                => true,
-        'show_ui'               => true,
+        'show_in_admin_bar'     => true,
         'show_in_menu'          => true,
+        'show_in_nav_menus'     => true,
+	'show_in_rest'          => true, // true enables gutenberg editor
+        'show_ui'               => true,
         'supports'              => array('editor', 'title', 'trackbacks', 'content', 'revisions', 'excerpt', 'custom_fields', 'author', 'post_attributes', 'featured_image', 'post_formats', 'comments'),
         'taxonomies'            => array('Bottle'),
-        'show_in_admin_bar'     => true,
-        'show_in_nav_menus'     => true,
     );
     register_post_type('wines', $args);
 }
