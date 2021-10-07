@@ -20,7 +20,7 @@ Save yourself nightmares and install the **free [Poedit.net](https://poedit.net/
 ./yourPlugin/languages/yourPlugin.pot
 ```
 
-## How
+## What
 
 > _Both `po` and `mo` are generated simultaniously by Poedit._
 
@@ -36,14 +36,14 @@ Save yourself nightmares and install the **free [Poedit.net](https://poedit.net/
 | `msgid_plural ""` | Plural variant of the ID
 | `msgstr ""` | _Message String_ | The translation. **ALWYS LEAVE the _message string_ value empty in `pot` files**
 
-_example.pot_
+_anyplugin.pot_
 ```
 # Copyright (C) 2017 Automattic
 msgid ""
 msgstr ""
-"Project-Id-Version: Example 1.0.0\n"
-"Report-Msgid-Bugs-To: https://example.com\n"
-"Last-Translator: Martin Dube <me@example.com>\n"
+"Project-Id-Version: Any Plugin 1.0.0\n"
+"Report-Msgid-Bugs-To: https://example.com/anyplugin\n"
+"Last-Translator: Me <anyplugin@example.com>\n"
 "POT-Creation-Date: 2016-12-23 16:00+0100\n"
 "PO-Revision-Date: 2021-10-06 HO:MI+ZONE\n"
 "X-Generator: Poedit 3.0\n"
@@ -53,7 +53,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: grunt-wp-i18n 0.5.4\n"
 
-#: comments.php:40
+#: anyplugin.php:40
 #. translators: 1: Comments count number, 2: Post title.
 msgctxt "Comments title"
 msgid "%1$s thought on %2$s"
@@ -61,13 +61,19 @@ msgid_plural "%1$s thoughts on %2$s"
 msgstr[0] ""
 msgstr[1] ""
 ```
-_Example vanilla template file for Wordpress_
+_anyplugin.php_
+```[php]
+printf( // WPCS: XSS OK.
+	/* translators: 1: Comments count number, 2: Post title. */
+	esc_html( _nx( '%1$s thought on %2$s', '%1$s thoughts on %2$s', $anyplugin_comment_count, 'Comments title', 'anyplugin Comments' ) ),
+	number_format_i18n( $anyplugin_comment_count ),
+	'<q>' . get_the_title() . '</q>'
+);
 ```
-
-```
+## How
 
 1. Regroup all your strings within a `.pot` named according to your Theme/Plugin directory,
-1. In your PHP Theme/Plugin declaration, the comments at the biginning of the main file (`./yourPlugin/yourPlugin.php`), add the `Domain Path` parameter : `Domain Path: /languages/`.
+1. In your PHP Theme/Plugin declaration, the comments at the biginning of the main file (`./anyplugin/anyplugin.php`), add the `Domain Path` parameter : `Domain Path: /languages/`.
 1. Set
 
 &nbsp;
