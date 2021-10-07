@@ -55,7 +55,7 @@ define( 'DB_HOST', 'localhost:3308' ); // WAMP (Windows)
 
 Force the `bloginfo( 'url' )` value that defines the `home_url()` function. PHP over-rules de database value without erasing it from mySql and maximise performance in the meantime. Now it is safer and faster to use `<?php echo esc_url( home_url( '/' ) ); ?>` in your theme header &amp; footer templates.
 ```
-define( 'WP_HOME', 'https://vignoble-leblanc.ca' );
+define( 'WP_HOME', 'https://example.com' );
 ```
 
 #### Set the path to the solution
@@ -65,7 +65,7 @@ define( 'WP_HOME', 'https://vignoble-leblanc.ca' );
 Force `bloginfo( 'wpurl' )` value that defines the `site_url()` function. This allows you to move the solution within a sub-directory making the root of your site more zen.
 
 ```
-define( 'WP_SITEURL', 'https://vignoble-leblanc.ca/wordpress' );
+define( 'WP_SITEURL', 'https://example.com/wordpress' );
 ```
 > _If you get in trouble after follow [these instructions](https://wordpress.org/support/article/changing-the-site-url/#changing-the-site-url) to fix the issue using your theme's `function.php` file that you'll access via FTP._
 
