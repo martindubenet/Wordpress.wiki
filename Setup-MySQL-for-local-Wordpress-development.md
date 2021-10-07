@@ -69,6 +69,14 @@ define( 'WP_SITEURL', 'https://example.com/wordpress' );
 ```
 > _If you get in trouble after follow [these instructions](https://wordpress.org/support/article/changing-the-site-url/#changing-the-site-url) to fix the issue using your theme's `function.php` file that you'll access via FTP._
 
+
+#### Desable auto-updates
+
+This is useful for professional developpers that prefers stability over « _freedom to bug-and-break_ » that come free updates on old projects.
+```
+define( 'WP_AUTO_UPDATE_CORE', false );
+```
+
 &nbsp;
 
 ## Launch Worspress for the first time
