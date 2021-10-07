@@ -77,6 +77,13 @@ This is useful for professional developpers that prefers stability over « _free
 define( 'WP_AUTO_UPDATE_CORE', false );
 ```
 
+#### Limit the amount of revisions
+
+This helps keeping the database from inflating by flushing older backups that in real life are not used often.
+```
+define( 'WP_POST_REVISIONS', 4 );
+```
+
 &nbsp;
 
 ## Launch Worspress for the first time
