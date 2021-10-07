@@ -2,12 +2,30 @@
 
 On May 27h 2003 [Matt Mullenweg](https://en.wikipedia.org/wiki/Matt_Mullenweg) annonced the availability of the first version of WordPress. Since then Mullenweg founded [Automattic](https://automattic.com/about/) as corporation supervising the « Wordpress.COM » service while leaving the « Wordpress.ORG » as a PHP Open Source solution to be develop by the community.
 
-**Installed Wordpress**
+&nbsp;
 
-* `wp-admin/install`
-* `wp-login`
+## Installing Wordpress.org
 
-# Required for theme and plugin development
+* `/wp-admin/install`
+* `/wp-login.php`
+
+### Common Settings
+
+| nav | option
+| :--- | :---
+| [General](###/wp-admin/options-general.php) ➥ Timezone | `New-York`
+| [General](###/wp-admin/options-general.php) ➥ Date format | `Y-m-d`
+| [General](###/wp-admin/options-general.php) ➥ Time format | `H:i`
+| [Writing](###/wp-admin/options-writing.php) ➥ Default Post Category | _Anything but default_
+| [Reading](###/wp-admin/options-reading.php) ➥ Your homepage displays | ⦿ `A static page (select below)`
+| [Discussion](###/wp-admin/options-discussion.php) ➥ Other comment settings | ☑ `Users must be registered and logged in to comment`
+| [Discussion](###/wp-admin/options-discussion.php) ➥ Before a comment appears | ☑ `Comment must be manually approved`
+| [Discussion](###/wp-admin/options-discussion.php) ➥ Disallowed Comment Keys | `cash`<br>`fuck`<br>`subscrib`<br>`sex`<br>`vaccin`
+| [Permalink](###/wp-admin/options-permalink.php) ➥ Custom Structure | `/%category%/%postname%/`
+
+&nbsp;
+
+## Required for theme and plugin development
 
 ### Applications
 
