@@ -48,19 +48,26 @@ define( 'DB_HOST', 'localhost:8889' ); // MAMP (macOS)
 define( 'DB_HOST', 'localhost:3308' ); // WAMP (Windows)
 ```
 
+
 ### Advance options for your « wp-config.php »
 
 #### Set URL of the site landing page
+
 Force the `bloginfo( 'url' )` value that defines the `home_url()` function. PHP over-rules de database value without erasing it from mySql and maximise performance in the meantime. Now it is safer and faster to use `<?php echo esc_url( home_url( '/' ) ); ?>` in your theme header &amp; footer templates.
 ```
 define( 'WP_HOME', 'https://vignoble-leblanc.ca' );
 ```
 
 #### Set the path to the solution
+
+> https://wordpress.org/support/article/giving-wordpress-its-own-directory/
+
 Force `bloginfo( 'wpurl' )` value that defines the `site_url()` function. This allows you to move the solution within a sub-directory making the root of your site more zen.
+
 ```
 define( 'WP_SITEURL', 'https://vignoble-leblanc.ca/wordpress' );
 ```
+> _If you get in trouble after follow [these instructions](https://wordpress.org/support/article/changing-the-site-url/#changing-the-site-url) to fix the issue using your theme's `function.php` file that you'll access via FTP._
 
 &nbsp;
 
