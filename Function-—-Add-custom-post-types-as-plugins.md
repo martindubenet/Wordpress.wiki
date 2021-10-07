@@ -68,7 +68,8 @@ function customTheme_jobPostType_init() {
 		'show_in_menu'       => true,
 		'show_in_rest'       => true, // true enables gutenberg editor
 		'show_ui'            => true,
-		'supports'           => array( 'title', 'editor', 'author', 'thumbnail', 'custom_fields', 'excerpt', 'comments' )
+		'supports'           => array( 'title', 'editor', 'author', 'thumbnail', 'custom_fields', 'excerpt', 'comments' ),
+                'taxonomies'         => array('post_tag', 'category')
 	);
 
 	register_post_type( 'jobpost', $args );
@@ -85,14 +86,15 @@ function cw_post_type() {
     register_post_type( 'portfolio',
         array(
             'labels' => array(
-                'name' => __( 'Portfolio' ),
+                'name'          => __( 'Portfolio' ),
                 'singular_name' => __( 'Portfolio' )
             ),
-            'has_archive' => true,
-            'public' => true,
-            //'rewrite' => array('slug' => 'portfolio'),
-            'show_in_rest' => true,
-            'supports' => array('editor', 'thumbnail', 'custom_fields', 'excerpt')
+            'has_archive'    => true,
+            'public'         => true,
+            //'rewrite'        => array('slug' => 'portfolio'),
+            'show_in_rest'   => true,
+            'supports'       => array('editor', 'thumbnail', 'custom_fields', 'excerpt')
+            'taxonomies'     => array('post_tag', 'category')
         )
     );
 }
@@ -149,7 +151,7 @@ function custom_wine_post_type() {
 	'show_in_rest'          => true, // true enables gutenberg editor
         'show_ui'               => true,
         'supports'              => array('editor', 'title', 'trackbacks', 'content', 'revisions', 'excerpt', 'custom_fields', 'author', 'post_attributes', 'featured_image', 'post_formats', 'comments'),
-        'taxonomies'            => array('Bottle'),
+        'taxonomies'            => array('post_tag', 'category')
     );
     register_post_type('wines', $args);
 }
