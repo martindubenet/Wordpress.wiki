@@ -1,4 +1,4 @@
-### Origins
+#### Origins
 
 On May 27h 2003 [Matt Mullenweg](https://en.wikipedia.org/wiki/Matt_Mullenweg) annonced the availability of the first version of WordPress. Since then Mullenweg founded [Automattic](https://automattic.com/about/) as corporation supervising the « Wordpress.COM » service while leaving the « Wordpress.ORG » as a PHP Open Source solution to be develop by the community.
 
@@ -41,7 +41,9 @@ On May 27h 2003 [Matt Mullenweg](https://en.wikipedia.org/wiki/Matt_Mullenweg) a
 * WPML recommend a [list of social sharing plugins](https://wpml.org/documentation/plugins-compatibility/?wpv-plugin-functionality=social-media&wpv_post_search=&wpv_filter_submit=Search) that are compatible.
 * [**WP Super Cache**](https://wordpress.org/plugins/wp-super-cache/)
 
-# Wordpress development references
+&nbsp;
+
+## Wordpress development references
 
 For properly developing a Wordpress Theme or Plugin a good practice is to understand the mindset of the Wordpress developers themeself. A good start is the [_**Gutenberg**_ Editor](https://github.com/WordPress/gutenberg) project that public on December 2018 whit Wordpress version 5. This is the mile stone in WP development as _Gutenberg_ is the first project developed with the **JavaScript library [ReactJS](https://reactjs.org/)**.
 
@@ -64,6 +66,8 @@ For properly developing a Wordpress Theme or Plugin a good practice is to unders
 1. **Vagrant** combined with [VirtualBox](https://www.virtualbox.org/) on Intel chips : [What Is Vagrant (And How Can You Use It for WordPress Development)?](https://www.elegantthemes.com/blog/wordpress/what-is-vagrant-and-how-can-you-use-it-for-wordpress-development).
 1. [Docker](https://www.docker.com/) for [Apple Silicon (_M1_) chips](https://www.docker.com/blog/released-docker-desktop-for-mac-apple-silicon/).
 
+&nbsp;
+
 ## Helpful ressources
 
 * [Codex](https://codex.wordpress.org/)
@@ -74,6 +78,8 @@ For properly developing a Wordpress Theme or Plugin a good practice is to unders
 * **Getting Started with WP.ORG Custom Theming :** <https://developer.wordpress.org/themes/getting-started/>
 * « **[_The Wordpress loop explained for beginners_](https://www.elegantthemes.com/blog/tips-tricks/the-wordpress-loop-explained-for-beginners)** » is simply the best blog post I've find to get an easy for (non experienced PHP) coders to understand this WP basic feature.
 * [SmashingMagazine's Wordpress](https://www.smashingmagazine.com/category/wordpress/) related articles.
+
+&nbsp;
 
 ## Custom Theme Development
 
@@ -94,7 +100,8 @@ WordPress's theme unit test data is an XML data file, maintained by [Automattic]
 5. Click the **Choose** button and select the XML file you downloaded (from step 1).
 6. Your done. You shouild now have a wide variaty of contents to develop your theme with.
 
+&nbsp;
 
-# Code validation
+## Code validation
 
 * **Wordpress validation tools :** <https://developer.wordpress.org/themes/advanced-topics/validating-your-theme/>
