@@ -36,7 +36,7 @@ Save yourself nightmares and install the **free [Poedit.net](https://poedit.net/
 | `msgid_plural ""` | Plural variant of the ID
 | `msgstr ""` | _Message String_ | The translation. **ALWYS LEAVE the _message string_ value empty in `pot` files**
 
-_anyplugin.pot_
+_underscore/languages/underscore.pot_
 ```
 # Copyright (C) 2017 Automattic
 msgid ""
@@ -53,7 +53,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: grunt-wp-i18n 0.5.4\n"
 
-#: anyplugin.php:40
+#: content.php:40
 #. translators: 1: Comments count number, 2: Post title.
 msgctxt "Comments title"
 msgid "%1$s thought on %2$s"
@@ -61,7 +61,7 @@ msgid_plural "%1$s thoughts on %2$s"
 msgstr[0] ""
 msgstr[1] ""
 ```
-_anyplugin.php_
+_underscore/content.php_
 ```[php]
 printf( // WPCS: XSS OK.
 	/* translators: 1: Comments count number, 2: Post title. */
