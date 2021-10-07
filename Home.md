@@ -9,13 +9,13 @@ On May 27h 2003 [Matt Mullenweg](https://en.wikipedia.org/wiki/Matt_Mullenweg) a
 * `/wp-admin/install`
 * `/wp-login.php`
 
-### 1) Common Settings
+### 1) Common Settings for Canadians
 
 | nav | option
 | :--- | :---
 | [General](###/wp-admin/options-general.php) ➥ Site Title | _Your brand name (NOT the domain)_
 | [General](###/wp-admin/options-general.php) ➥ Tagline | _A maximum of 66 characters to describe what this site is about_
-| [General](###/wp-admin/options-general.php) ➥ Timezone | `New-York`
+| [General](###/wp-admin/options-general.php) ➥ Timezone | `New-York` _for Montrealers_
 | [General](###/wp-admin/options-general.php) ➥ Date format | `Y-m-d`
 | [General](###/wp-admin/options-general.php) ➥ Time format | `H:i`
 | [Writing](###/wp-admin/options-writing.php) ➥ Default Post Category | _Anything but default_
