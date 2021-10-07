@@ -9,10 +9,12 @@ On May 27h 2003 [Matt Mullenweg](https://en.wikipedia.org/wiki/Matt_Mullenweg) a
 * `/wp-admin/install`
 * `/wp-login.php`
 
-### Common Settings
+### 1) Common Settings
 
 | nav | option
 | :--- | :---
+| [General](###/wp-admin/options-general.php) ➥ Site Title | _Your brand name (NOT the domain)_
+| [General](###/wp-admin/options-general.php) ➥ Tagline | _A maximum of 66 characters to describe what this site is about_
 | [General](###/wp-admin/options-general.php) ➥ Timezone | `New-York`
 | [General](###/wp-admin/options-general.php) ➥ Date format | `Y-m-d`
 | [General](###/wp-admin/options-general.php) ➥ Time format | `H:i`
@@ -22,6 +24,8 @@ On May 27h 2003 [Matt Mullenweg](https://en.wikipedia.org/wiki/Matt_Mullenweg) a
 | [Discussion](###/wp-admin/options-discussion.php) ➥ Before a comment appears | ☑ `Comment must be manually approved`
 | [Discussion](###/wp-admin/options-discussion.php) ➥ Disallowed Comment Keys | `cash`<br>`fuck`<br>`subscrib`<br>`sex`<br>`vaccin`
 | [Permalink](###/wp-admin/options-permalink.php) ➥ Custom Structure | `/%category%/%postname%/`
+
+### 2) 
 
 &nbsp;
 
