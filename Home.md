@@ -15,7 +15,12 @@ Cause nobody wants to publish within a non sense «**_Uncategorized_**» categor
 
 > Note: For better SEO I recommand using a plural wording for the category `name` and singular for `slug`.
 
-### 2) Common Settings for Canadians
+### 2) Edite existing pages
+
+1. Rename the « Example page » to « Contact »
+1. Create a new page « Home » page.
+
+### 3) Common Settings for Canadians
 
 | nav | option
 | :--- | :---
@@ -25,7 +30,7 @@ Cause nobody wants to publish within a non sense «**_Uncategorized_**» categor
 | [General](###/wp-admin/options-general.php) ➥ Date format | `Y-m-d`
 | [General](###/wp-admin/options-general.php) ➥ Time format | `H:i`
 | [Writing](###/wp-admin/options-writing.php) ➥ Default Post Category | _Anything but «Uncategorized»_
-| [Reading](###/wp-admin/options-reading.php) ➥ Your homepage displays | ⦿ `A static page (select below)`
+| [Reading](###/wp-admin/options-reading.php) ➥ Your homepage displays | ⦿ `A static page (select below)` ➥ _Choose your Home page_
 | [Discussion](###/wp-admin/options-discussion.php) ➥ Other comment settings | ☑ `Users must be registered and logged in to comment`
 | [Discussion](###/wp-admin/options-discussion.php) ➥ Before a comment appears | ☑ `Comment must be manually approved`
 | [Discussion](###/wp-admin/options-discussion.php) ➥ Disallowed Comment Keys | `cash`<br>`fuck`<br>`subscrib`<br>`sex`<br>`vaccin`
