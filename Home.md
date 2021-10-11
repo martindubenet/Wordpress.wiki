@@ -9,7 +9,13 @@ On May 27h 2003 [Matt Mullenweg](https://en.wikipedia.org/wiki/Matt_Mullenweg) a
 * `/wp-admin/install`
 * `/wp-login.php`
 
-### 1) Common Settings for Canadians
+### 1) Edit Post Categories
+
+Cause nobody wants to publish within a non sense «**_Uncategorized_**» category, go and either **edit** the default category `name` and `slug` for «**_Post_**» or or create multiple categories if if you plan to publish more than just a blog post.
+
+> Note: For better SEO I recommand using a plural wording for the category `name` and singular for `slug`.
+
+### 2) Common Settings for Canadians
 
 | nav | option
 | :--- | :---
@@ -18,18 +24,12 @@ On May 27h 2003 [Matt Mullenweg](https://en.wikipedia.org/wiki/Matt_Mullenweg) a
 | [General](###/wp-admin/options-general.php) ➥ Timezone | `New-York` _for Montrealers_
 | [General](###/wp-admin/options-general.php) ➥ Date format | `Y-m-d`
 | [General](###/wp-admin/options-general.php) ➥ Time format | `H:i`
-| [Writing](###/wp-admin/options-writing.php) ➥ Default Post Category | _Anything but default_
+| [Writing](###/wp-admin/options-writing.php) ➥ Default Post Category | _Anything but «Uncategorized»_
 | [Reading](###/wp-admin/options-reading.php) ➥ Your homepage displays | ⦿ `A static page (select below)`
 | [Discussion](###/wp-admin/options-discussion.php) ➥ Other comment settings | ☑ `Users must be registered and logged in to comment`
 | [Discussion](###/wp-admin/options-discussion.php) ➥ Before a comment appears | ☑ `Comment must be manually approved`
 | [Discussion](###/wp-admin/options-discussion.php) ➥ Disallowed Comment Keys | `cash`<br>`fuck`<br>`subscrib`<br>`sex`<br>`vaccin`
 | [Permalink](###/wp-admin/options-permalink.php) ➥ Custom Structure | `/%category%/%postname%/`
-
-### 2) Edit Post Categories
-
-Cause nobody wants to publish within a non sense «**_Uncategorized_**» category, go and either **edit** the default category `name` and `slug` for «**_Post_**» or or create multiple categories if if you plan to publish more than just a blog post.
-
-> Note: For better SEO I recommand using a plural wording for the category `name` and singular for `slug`.
 
 
 
