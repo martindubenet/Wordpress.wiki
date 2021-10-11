@@ -6,13 +6,19 @@ It is a best practice to **set _Custom Post Types_ within a dedicated Plugin** i
 
 You can find online _custom Post Type_ generator such as [cpt-generator.propernoun.co](https://cpt-generator.propernoun.co) that will save you a lot of time.
 
-### Render a _CPT_ as a template
+### Render a _CPT_ as a template file
 
 Copy/Paste & rename the `single.php` to your registered post-type value : 
 
 > `/single-`_**register_post_type()**_`.php`
 
 The _**single post**_ template used when a visitor requests a single post from a custom post type. For example, `single-book.php` would be used for displaying single posts from a custom post type named book. The `index.php` used if a specific query template for the custom post type is not present.
+
+### Render a list of your CPTs
+
+[WP_Query](https://developer.wordpress.org/reference/classes/wp_query/) is a class used in WordPress theming that accepts a variety of parameters to request and fetch posts around those parameters. Use it lo loop within your CPTs and display it in a page.
+
+* [Using WP_Query with Custom Post Types](https://denverdata.com/blog/how-use-wpquery-display-custom-post-type)
 
 ### Gutenberg editor
 
@@ -23,7 +29,9 @@ In the code snippet above, you need to set `'show_in_rest' => true` to enable th
 1. **From your theme or plugin :** In the code snippet where you declare the custom post type, set within the `$args` array key `support` the `'custom_fields'` as a value. If more then one values seperate them with comas (ex: `'other_value', 'custom_fields'`).
 2. **From the dashboard :** Follow this tutorial: https://kaspars.net/blog/custom-fields-metabox-gutenberg
 
-<p>&nbsp;</p>
+
+
+&nbsp;
 
 ## _CPT_ Models
 
