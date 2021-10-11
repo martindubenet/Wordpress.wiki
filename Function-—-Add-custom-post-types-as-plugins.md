@@ -1,6 +1,6 @@
 > _NOTES:<br>1. Adding the labels `'thisTheme'` makes it compatible with the multi-lingual plugin **WPML**.<br>2. You need to set your **permanlinks** to `/%category%/%postname%/` in other to access the posts generated from those custom types._
 
-## CTPs (_Custom Post Type_)
+## CPTs (_Custom Post Type_)
 
 It is a best practice to **set _Custom Post Types_ within a dedicated Plugin** instead on the theme's `functions.php` file. Since CPTs are related to database contents<br>Refer to this tutorial: « [_WordPress Functionality Plugins_](https://css-tricks.com/wordpress-functionality-plugins/) » from _Css-Tricks_ to learn how.
 
@@ -25,7 +25,7 @@ In the code snippet above, you need to set `'show_in_rest' => true` to enable th
 
 <p>&nbsp;</p>
 
-## _CTP_ Models
+## _CPT_ Models
 
 | plugin name | theme template | Structured data schema
 | :--- | :--- | :---
