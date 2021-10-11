@@ -6,7 +6,7 @@ It is a best practice to **set _Custom Post Types_ within a dedicated Plugin** i
 
 You can find online _custom Post Type_ generator such as [cpt-generator.propernoun.co](https://cpt-generator.propernoun.co) that will save you a lot of time.
 
-### Render a _CTP_ as a template
+### Render a _CPT_ as a template
 
 Copy/Paste & rename the `single.php` to your registered post-type value : 
 
@@ -33,7 +33,7 @@ In the code snippet above, you need to set `'show_in_rest' => true` to enable th
 | `posttype-portfolio` | `/single-portfolio.php` | [CreativeWork](https://schema.org/CreativeWork)
 | [`posttype-wine`](https://github.com/1idweb/wp1id-posttype-wine) | `/single-wines.php` | [Winery](https://schema.org/Winery) and [Product](https://developers.google.com/search/docs/data-types/product)
 
-### Jobpost CTP
+### Jobpost CPT
 ```
 // Register Custom Post Type for Job Post.
 function customTheme_jobPostType_init() {
