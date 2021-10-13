@@ -62,6 +62,8 @@ add_action( 'wp_enqueue_scripts', 'childtheme_styles_scripts' );
 ?>
 ```
 
+&nbsp;
+
 ## Sass your styles (_optional_)
 
 * Create the required by [npm](/martindubenet/wed-dev/wiki/app-•-NodeJS) `package.json` file at the root of your theme.
