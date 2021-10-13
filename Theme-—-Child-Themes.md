@@ -36,7 +36,7 @@ License URI:        Any
 
 ### functions.php
 
-> Don't forget that 4 mod colors are declared in `function twentytwenty_get_color_for_area()` (twentytwenty/functions.php, #667).
+> Don't forget that 4 mod colors are declared in the parent theme's function `twentytwenty_get_color_for_area()` (twentytwenty/functions.php, #667).
 
 The following function is for loading a distinct stylesheet. The logic been that you use the default `/style.css` only for declaring your theme and load a second CSS file where you can minify all your styles.
 
