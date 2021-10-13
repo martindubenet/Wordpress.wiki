@@ -9,6 +9,8 @@
 ## Create a child of TwentyTwenty
 
 > TwentyTwenty already use the `assets` repository to store static files so I do the same here. Following a common nomenclature helps for future maintenance.
+>
+> Don't forget that 4 mod colors are declared in `function twentytwenty_get_color_for_area()` (functions.php, #667).
 
 1. Create a new repository within that same folder: `/wp-content/themes/child-theme`.
 1. Create the following folders and files in that new child repository:
@@ -101,7 +103,7 @@ This is the main stylesheet. Use it to declare the variables at the top so they 
 /**
  * `ttc` is the acronyme for `Twenty Twenty Child`
  */
-$ttc_primary: #e22658;
+$ttc_accent: #e22658;
 
 @import '_twenty20.scss';
 @import '_style.scss';
