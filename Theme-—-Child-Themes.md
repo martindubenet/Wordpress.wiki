@@ -32,7 +32,7 @@ License URI:        Any
 /**
  * Enqueue scripts and styles with conditionnal REMOTE_ADDR.
  */
-function twentychild_styles_scripts() {
+function childtheme_styles_scripts() {
 
 	// IF developping on localhost clear browser’s cache often, ELSE once a week
 	if (in_array($_SERVER['REMOTE_ADDR'], array('127.0.0.1', '::1'))) {
@@ -49,6 +49,6 @@ function twentychild_styles_scripts() {
 	wp_enqueue_script( 'twentychild-theme', get_template_directory_uri() . '/assets/js/theme.js', array(), $twentychild_fakeVersionNumber, true );
 }
 
-add_action( 'wp_enqueue_scripts', 'twentychild_styles_scripts' );
+add_action( 'wp_enqueue_scripts', 'childtheme_styles_scripts' );
 ?>
 ```
