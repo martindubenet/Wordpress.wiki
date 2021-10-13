@@ -6,11 +6,11 @@
 1. Download a Wordpress solution from https://wordpress.org/download/
 1. Parent theme: https://wordpress.org/themes/twentytwenty/<br>Download and install this parent theme within the `/wp-content/themes/` repository of your localhosted Wordpress site.
 
+&nbsp;
+
 ## Create a child of TwentyTwenty
 
 > TwentyTwenty already use the `assets` repository to store static files so I do the same here. Following a common nomenclature helps for future maintenance.
->
-> Don't forget that 4 mod colors are declared in `function twentytwenty_get_color_for_area()` (functions.php, #667).
 
 1. Create a new repository within that same folder: `/wp-content/themes/child-theme`.
 1. Create the following folders and files in that new child repository:
@@ -35,6 +35,8 @@ License URI:        Any
 ```
 
 ### functions.php
+
+> Don't forget that 4 mod colors are declared in `function twentytwenty_get_color_for_area()` (twentytwenty/functions.php, #667).
 
 The following function is for loading a distinct stylesheet. The logic been that you use the default `/style.css` only for declaring your theme and load a second CSS file where you can minify all your styles.
 
