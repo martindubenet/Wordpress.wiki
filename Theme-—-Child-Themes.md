@@ -88,7 +88,7 @@ The following lines will load the **Dart Sass** compiler as a `node_modules` for
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "watch": "sass src/sass:assets/css --embed-sources --style=compressed --quiet --watch",
-    "compile": "sass src/sass:assets/css --embed-sources --style=compressed --quiet"
+    "compile": "sass src/sass:assets/css --embed-sources --style=compressed"
   }
 }
 ```
@@ -119,7 +119,7 @@ In the Bash Terminal run the script that suites your need:
 | script | Description 
 | :--- | :---
 | `npm run watch` | Recompile the files everytime the OS detects a _Save_ action in the `src/sass/*` repository.
-| `npm run compile` | Compiles the `src/sass/*` repository only ounce.
+| `npm run compile` | Compiles the `src/sass/*` repository only ounce and show all alerts
 
 &nbsp;
 
