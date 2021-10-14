@@ -4,9 +4,7 @@
 
 &nbsp;
 
-## Plugins
-
-### Plugins for developers
+## Plugins for developers
 
 1. [JetPack](https://wordpress.org/plugins/jetpack/)
 1. [Catch IDs](https://wordpress.org/plugins/catch-ids/)
@@ -20,7 +18,7 @@
 1. [Wp Migrate DB](https://en-ca.wordpress.org/plugins/wp-migrate-db/) : Powerfull back-up available under the « **Tool** » from the dashboard menu.
 1. [WP Super Cache](https://wordpress.org/plugins/wp-super-cache/)
 
-#### Related to contents
+### Related to contents
 
 1. [Advanced Custom Fields](https://wordpress.org/plugins/advanced-custom-fields/)
 1. [CodePen Embed Block](https://wordpress.org/plugins/codepen-embed-block/). Documentation is [available here](https://blog.codepen.io/documentation/features/wordpress-plugin/)
@@ -31,15 +29,19 @@
 1. [Safe SVG](https://wordpress.org/plugins/safe-svg/) allowes uploading of SVG images in the media library via the Dashboard.
 1. [SyntaxHighlighter Evolved](https://wordpress.org/plugins/syntaxhighlighter/) _by [Viper007Bond](https://alex.blog/wordpress-plugins/)_
 
-> ##### Schema.org within your theme
+> #### Schema.org within your theme
 > 
 > I did NOT tried (yet) to integrate « [SCHEMA.ORG](https://schema.org/docs/documents.html) » using Wordpress plugins so I can not recommand one product over an other. But I worked at coding rich snippets within dynamique pages before and I can tell that it's a delicate process that requires to ALWAYS validate your markup (using [Google Search's Structure Data Testing Tool](https://search.google.com/structured-data/testing-tool/u/0/?hl=en)).
 > 
 > So feel free to read this post and decide by yourself whichone suits your needs : _[Schema Wordpress Plugins - Improve CTR & Website Ranking](https://www.joomdev.com/blog/entry/best-schema-wordpress-plugins)_.
 
-### Plugins for webmasters and site owners
+
+&nbsp;
+
+## Plugins for webmasters and site owners
 
 1. [Amazon AI Plugin (AWS for Wordpress)](https://wordpress.org/plugins/amazon-polly/) : Read WordPress pages through Amazon Alexa devices. [_Read more_](https://aws.amazon.com/fr/blogs/machine-learning/read-wordpress-sites-through-amazon-alexa-devices/)
+1. [Author Image](https://wordpress.org/plugins/sem-author-image/)
 1. [Classic Editor](https://wordpress.org/plugins/classic-editor/) : By default, this plugin hides all functionality available in the new « _**Gutenberg**_ » Block Editor.
 1. [Google Site kit](https://wordpress.org/plugins/google-site-kit/) : _This one I've not tested yet!_ It provides authoritative, up-to-date insights from multiple Google products (Analytics, Tag Manager, etc) directly on the WordPress dashboard for easy access, all for free. [Read webmasters post about the lanch in 2019](https://webmasters.googleblog.com/2019/10/site-kit-is-now-available-for-all.html). Documentation is [available here](https://sitekit.withgoogle.com/documentation/).
 1. [Simple History](https://wordpress.org/plugins/simple-history/) shows recent changes made within WordPress, directly on your dashboard or on a separate page.
@@ -47,19 +49,19 @@
 1. [WordPress SEO Plugin – Rank Math](https://wordpress.org/plugins/seo-by-rank-math/) : This plugin support the *Schema.org* snippets mentioned below - Youtube tutorial [here](https://www.youtube.com/watch?v=RJ4VXs7VnVE)
 1. [XML Sitemaps](https://en-ca.wordpress.org/plugins/google-sitemap-generator/) : Use this plugin to greatly improve SEO to create special `XML` sitemaps which will helps SEO robots (Google, Bing, Yahoo!) to better index your site.
 
+&nbsp;
 
-### Bonified features
+## Adds features to themes
 
 * [Add Descendants As Submenu Items](https://wordpress.org/plugins/add-descendants-as-submenu-items/) _by [Viper007Bond](https://alex.blog/wordpress-plugins/)_
-* [Author Image](https://wordpress.org/plugins/sem-author-image/)
 * [Link Manager](https://wordpress.org/plugins/link-manager/) : This plugin will enable the **External Links, also known as Blogroll)** feature within your theme. This feature is **SO** useful to allow the theme editors the liberty of managing partnership visibility with associations, memberships or accreditations of a corporation. These links can be put into **categories, imported, exported, added, deleted, and edited**. Those helps acheive better ranking in search engine bots (SEO). Here a tutorial on [how to manage links](https://codex.wordpress.org/Links_Add_New_Screen).
     * OR if you don't like depending on plugins, just add this to **functionc.php** : `add_filter( 'pre_option_link_manager_enabled', '__return_true' );`
 
-### Plugins for Carousels
+### Carousels
 
 * [WP Slick Slider and Image Carousel](https://wordpress.org/plugins/wp-slick-slider-and-image-carousel/) is a robust responsive slider based on the excellent [jQuery Slick carousel](https://kenwheeler.github.io/slick/). I have a minimalistic tutorial regarding how to [custom style it here](https://jsfiddle.net/MartinDubeNet/fdtx1k8s/).
 
-#### Images
+### Images
 
 * [imagify](https://imagify.io/) image compression within Wordpress dashboard.
 * [Instant images](https://wordpress.org/plugins/instant-images/) to get Unsplash access from within the post editor.
