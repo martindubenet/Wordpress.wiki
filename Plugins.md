@@ -17,6 +17,7 @@
 1. [Google Site kit](https://webmasters.googleblog.com/2019/10/site-kit-is-now-available-for-all.html) : This one I've not tested yet.
 1. [Health Check & Troubleshooting](https://wordpress.org/plugins/health-check/) : This plugin will perform a number of checks on your WordPress installation to detect common configuration errors and known issues, and also allows plugins and themes to add their own checks.
 1. [imagify](https://imagify.io/) image compression within Wordpress dashboard.
+1. [Page List](https://wordpress.org/plugins/page-list/) allowes to dynamicaly display a list of child-pages within a parent page using shortcode in Gutenberg.
 1. [Safe SVG](https://wordpress.org/plugins/safe-svg/) allow uploading of SVG images in the library.
 1. [Simple History](https://wordpress.org/plugins/simple-history/) shows recent changes made within WordPress, directly on your dashboard or on a separate page.
 1. [User Switching](https://wordpress.org/plugins/user-switching/) : Quickly swap between user accounts in WordPress at the click of a button.
