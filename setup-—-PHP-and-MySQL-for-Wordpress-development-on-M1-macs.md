@@ -3,7 +3,11 @@
 
 &nbsp;
 
-> Read about [_Setting up a WordPress development environment on an **M1 Mac**_](https://jrizmal.medium.com/setting-up-a-wordpress-development-environment-on-an-m1-mac-b0f4728982ae) by [Jaka Rizmal](https://jrizmal.medium.com/).
+## First read
+
+Read this post about [_Setting up a WordPress development environment on an **M1 Mac**_](https://jrizmal.medium.com/setting-up-a-wordpress-development-environment-on-an-m1-mac-b0f4728982ae) by [Jaka Rizmal](https://jrizmal.medium.com/).
+
+The following instructions are related to that post.
 
 
 &nbsp;
