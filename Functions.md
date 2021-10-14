@@ -1,3 +1,6 @@
+&#91;&nbsp; [Home]() &nbsp;&#93;&#91;&nbsp; [Plugins](/martindubenet/Wordpress/wiki/Plugins) &nbsp;&#93;&#91;&nbsp; _Functions_ &nbsp;&#93;&#91;&nbsp; [MySQL &amp; PHP setup](/martindubenet/Wordpress/wiki/Functions#:~:text=setup%20%E2%80%94%20PHP%20and%20MySQL%20for%20Wordpress%20development%20on%20M1%20macs) &nbsp;&#93;
+
+
 ## Common Functions
 
 | Function | Description | Example |
