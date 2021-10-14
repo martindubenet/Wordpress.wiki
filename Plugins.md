@@ -13,7 +13,6 @@
    * [Contact Form 7 Shortcode Enabler](https://wordpress.org/plugins/contact-form-7-shortcode-enabler/) This plugin enables the usage of external shortcodes inside Contact Form 7 Forms. Allowing advance layout possibilities like multi-column form.
 1. [Events Calendar, The](https://fr.wordpress.org/plugins/the-events-calendar/) : _Should [now support WPML](https://wordpress.org/support/topic/issue-with-wmpl-string-translation-mixed-up/#post-14495746)_
 1. [File Manager](https://wordpress.org/plugins/wp-file-manager/) : Allow uploads/downlods within the theme using an FTP protocol from within the admin dashboard for any loged-in users that have the priviledge.
-1. [Google Sitemap Generator](https://en-ca.wordpress.org/plugins/google-sitemap-generator/) : Use this plugin to greatly improve SEO to create special `XML` sitemaps which will helps SEO robots to better index your site.
 1. [Google Site kit](https://webmasters.googleblog.com/2019/10/site-kit-is-now-available-for-all.html) : This one I've not tested yet.
 1. [Health Check & Troubleshooting](https://wordpress.org/plugins/health-check/) : This plugin will perform a number of checks on your WordPress installation to detect common configuration errors and known issues, and also allows plugins and themes to add their own checks.
 1. [imagify](https://imagify.io/) image compression within Wordpress dashboard.
@@ -25,6 +24,7 @@
 1. [WordPress SEO Plugin – Rank Math](https://wordpress.org/plugins/seo-by-rank-math/) : This plugin support the *Schema.org* snippets mentioned below - Youtube tutorial [here](https://www.youtube.com/watch?v=RJ4VXs7VnVE)
 1. WP Component : _This plugin hasn’t been tested with the latest 3 major releases of WordPress._
 1. [Wp Migrate DB](https://en-ca.wordpress.org/plugins/wp-migrate-db/) : Powerfull back-up available under the « **Tool** » from the dashboard menu.
+1. [XML Sitemaps](https://en-ca.wordpress.org/plugins/google-sitemap-generator/) : Use this plugin to greatly improve SEO to create special `XML` sitemaps which will helps SEO robots (Google, Bing, Yahoo!) to better index your site.
 
 > #### Schema.org within your theme
 > 
