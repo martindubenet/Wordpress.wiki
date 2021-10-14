@@ -8,6 +8,7 @@
 
 1. [Advanced Custom Fields](https://wordpress.org/plugins/advanced-custom-fields/)
 1. [Amazon AI Plugin (AWS for Wordpress)](https://wordpress.org/plugins/amazon-polly/) : Read WordPress pages through Amazon Alexa devices. [_Read more_](https://aws.amazon.com/fr/blogs/machine-learning/read-wordpress-sites-through-amazon-alexa-devices/)
+1. [Catch IDs](https://wordpress.org/plugins/catch-ids/)
 1. [Classic Editor](https://wordpress.org/plugins/classic-editor/) : By default, this plugin hides all functionality available in the new « _**Gutenberg**_ » Block Editor.
 1. [Contact Form 7](https://wordpress.org/plugins/contact-form-7/) : This can manage multiple contact forms, it is [compatible with WPML](https://wpml.org/documentation/plugins-compatibility/using-contact-form-7-with-wpml/), plus you can customize the form and the mail contents flexibly with simple markup. The form supports Ajax-powered submitting, CAPTCHA, Akismet spam filtering and so on.
    * [Contact Form 7 Shortcode Enabler](https://wordpress.org/plugins/contact-form-7-shortcode-enabler/) This plugin enables the usage of external shortcodes inside Contact Form 7 Forms. Allowing advance layout possibilities like multi-column form.
@@ -36,7 +37,6 @@
 
 * [Add Descendants As Submenu Items](https://wordpress.org/plugins/add-descendants-as-submenu-items/) _by [Viper007Bond](https://alex.blog/wordpress-plugins/)_
 * [Author Image](https://wordpress.org/plugins/sem-author-image/)
-* [Catch IDs](https://wordpress.org/plugins/catch-ids/)
 * [Link Manager](https://wordpress.org/plugins/link-manager/) : This plugin will enable the **External Links, also known as Blogroll)** feature within your theme. This feature is **SO** useful to allow the theme editors the liberty of managing partnership visibility with associations, memberships or accreditations of a corporation. These links can be put into **categories, imported, exported, added, deleted, and edited**. Those helps acheive better ranking in search engine bots (SEO). Here a tutorial on [how to manage links](https://codex.wordpress.org/Links_Add_New_Screen).
     * OR if you don't like depending on plugins, just add this to **functionc.php** : `add_filter( 'pre_option_link_manager_enabled', '__return_true' );`
 
