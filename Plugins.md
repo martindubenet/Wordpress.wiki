@@ -26,6 +26,7 @@
    * [Contact Form 7 Shortcode Enabler](https://wordpress.org/plugins/contact-form-7-shortcode-enabler/) This plugin enables the usage of external shortcodes inside Contact Form 7 Forms. Allowing advance layout possibilities like multi-column form.
 1. [Events Calendar, The](https://fr.wordpress.org/plugins/the-events-calendar/) : _Should [now support WPML](https://wordpress.org/support/topic/issue-with-wmpl-string-translation-mixed-up/#post-14495746)_
 1. [Page List](https://wordpress.org/plugins/page-list/) allowes to dynamicaly display a list of child-pages within a parent page using shortcode in Gutenberg.
+1. [Regenerate Thumbnails](https://wordpress.org/plugins/regenerate-thumbnails/) _by [Viper007Bond](https://alex.blog/wordpress-plugins/)_ allows you to regenerate all thumbnail sizes for one or more images that have been uploaded to your Media Library.
 1. [Safe SVG](https://wordpress.org/plugins/safe-svg/) allowes uploading of SVG images in the media library via the Dashboard.
 1. [SyntaxHighlighter Evolved](https://wordpress.org/plugins/syntaxhighlighter/) _by [Viper007Bond](https://alex.blog/wordpress-plugins/)_
 
@@ -75,7 +76,6 @@
 ### Theme maintenance tools
 
 * [Bulk Change Attachment Parent](https://wordpress.org/plugins/bulk-change-attachment-parent/) _by [Viper007Bond](https://alex.blog/wordpress-plugins/)_
-* [Regenerate Thumbnails](https://wordpress.org/plugins/regenerate-thumbnails/) _by [Viper007Bond](https://alex.blog/wordpress-plugins/)_
 
 ### Pagelayout
 
