@@ -1,4 +1,4 @@
-&#91;&nbsp; [Home](/martindubenet/Wordpress/wiki) &nbsp;&#93;&#91;&nbsp; _Plugins_ &nbsp;&#93;&#91;&nbsp; [Functions](/martindubenet/Wordpress/wiki/Functions) &nbsp;&#93;&#91;&nbsp; [MySQL setup](/martindubenet/Wordpress/wiki/Setup-MySQL-for-local-Wordpress-development) &nbsp;&#93;
+&#91;&nbsp; [Home](/martindubenet/Wordpress/wiki) &nbsp;&#93;&#91;&nbsp; [Plugins](/martindubenet/Wordpress/wiki/Plugins) &nbsp;&#93;&#91;&nbsp; [Functions](/martindubenet/Wordpress/wiki/Functions) &nbsp;&#93;&#91;&nbsp; _MySQL setup_ &nbsp;&#93;
 
 ## Create your local database
 
