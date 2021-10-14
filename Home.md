@@ -1,6 +1,10 @@
+&#91;&nbsp; [Plugins](/martindubenet/Wordpress/wiki/Plugins) &nbsp;&#93;&#91;&nbsp; [Functions](/martindubenet/Wordpress/wiki/Functions) &nbsp;&#93;&#91;&nbsp; [MySQL &amp; PHP setup](/martindubenet/Wordpress/wiki/Functions#:~:text=setup%20%E2%80%94%20PHP%20and%20MySQL%20for%20Wordpress%20development%20on%20M1%20macs) &nbsp;&#93;
+
+
 #### Origins
 
 On May 27h 2003 [Matt Mullenweg](https://en.wikipedia.org/wiki/Matt_Mullenweg) annonced the availability of the first version of WordPress. Since then Mullenweg founded [Automattic](https://automattic.com/about/) as corporation supervising the « Wordpress.COM » service while leaving the « Wordpress.ORG » as a PHP Open Source solution to be develop by the community.
+
 
 &nbsp;
 
