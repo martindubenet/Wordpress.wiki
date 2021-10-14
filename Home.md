@@ -47,14 +47,6 @@ Cause nobody wants to publish within a non sense «**_Uncategorized_**» categor
 * [**Composer**](https://getcomposer.org/) : A Dependency Manager for PHP.
 * [**WP-cli**](https://wp-cli.org/) : A Terminal command line interface to update plugins, configure multisite installations and much more, without using a web browser. Installing _WP-cli_ [on _macOS_ via _Homebrew_](https://make.wordpress.org/cli/handbook/guides/installing/#installing-via-homebrew) or [on _Windows_](https://make.wordpress.org/cli/handbook/guides/installing/#installing-on-windows).
 
-### Plugins
-
-* [**JetPack**](https://wordpress.org/plugins/jetpack/)
-* [**Catch IDs**](https://wordpress.org/plugins/catch-ids/)
-* [**PHP Compatibility Checker**](https://wordpress.org/plugins/php-compatibility-checker/)
-* [**WPML** (_WordPress Multilingual Plugin_)](/martindubenet/Wordpress/wiki/Plugin-—-WPML-translations)
-* WPML recommend a [list of social sharing plugins](https://wpml.org/documentation/plugins-compatibility/?wpv-plugin-functionality=social-media&wpv_post_search=&wpv_filter_submit=Search) that are compatible.
-* [**WP Super Cache**](https://wordpress.org/plugins/wp-super-cache/)
 
 &nbsp;
 
