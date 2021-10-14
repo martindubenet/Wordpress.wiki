@@ -1,4 +1,4 @@
-&#91;&nbsp; [Home]() &nbsp;&#93;&#91;&nbsp; _Plugins_ &nbsp;&#93;&#91;&nbsp; [Functions](/martindubenet/Wordpress/wiki/Functions) &nbsp;&#93;&#91;&nbsp; [MySQL &amp; PHP setup](/martindubenet/Wordpress/wiki/setup-—-PHP-and-MySQL-for-Wordpress-development-on-M1-macs) &nbsp;&#93;
+&#91;&nbsp; [Home](/martindubenet/Wordpress/wiki) &nbsp;&#93;&#91;&nbsp; _Plugins_ &nbsp;&#93;&#91;&nbsp; [Functions](/martindubenet/Wordpress/wiki/Functions) &nbsp;&#93;&#91;&nbsp; [MySQL &amp; PHP setup](/martindubenet/Wordpress/wiki/setup-—-PHP-and-MySQL-for-Wordpress-development-on-M1-macs) &nbsp;&#93;
 
 
 
