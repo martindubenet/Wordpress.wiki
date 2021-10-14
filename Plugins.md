@@ -1,6 +1,4 @@
-## [WPML](/martindubenet/Wordpress/wiki/Plugin-—-WPML-translations)
-
-**WPML** is a major plugin for coding clean multiligual themes. The authors listed [plugins that are compatible with _WPML_](https://wpml.org/documentation/plugins-compatibility/). You should first navigate that list before choosing new plugins for your Wordpress site.
+&#91;&nbsp; [Home]() &nbsp;&#93;&#91;&nbsp; _Plugins_ &nbsp;&#93;&#91;&nbsp; [Functions](/martindubenet/Wordpress/wiki/Functions) &nbsp;&#93;&#91;&nbsp; [MySQL &amp; PHP setup](/martindubenet/Wordpress/wiki/Functions#:~:text=setup%20%E2%80%94%20PHP%20and%20MySQL%20for%20Wordpress%20development%20on%20M1%20macs) &nbsp;&#93;
 
 &nbsp;
 
@@ -12,8 +10,9 @@
 1. [Health Check & Troubleshooting](https://wordpress.org/plugins/health-check/) : This plugin will perform a number of checks on your WordPress installation to detect common configuration errors and known issues, and also allows plugins and themes to add their own checks.
 1. [PHP Compatibility Checker](https://wordpress.org/plugins/php-compatibility-checker/)
 1. [What The File](https://wordpress.org/plugins/what-the-file/) displays the php template file used for a page when login Dashboard.
-1. [WPML (_WordPress Multilingual Plugin_)](/martindubenet/Wordpress/wiki/Plugin-—-WPML-translations)
-   * WPML's recommend a [list of social sharing plugins](https://wpml.org/documentation/plugins-compatibility/?wpv-plugin-functionality=social-media&wpv_post_search=&wpv_filter_submit=Search) that are compatible with their products.
+1. [**WPML** (_WordPress Multilingual Plugin_)](/martindubenet/Wordpress/wiki/Plugin-—-WPML-translations)
+   * This is a major plugin for coding clean multiligual themes. The authors list [all plugins that are compatible with _WPML_](https://wpml.org/documentation/plugins-compatibility/). You should first navigate that list before choosing new plugins for your Wordpress site.
+   * WPML also recommends a [list of social sharing plugins](https://wpml.org/documentation/plugins-compatibility/?wpv-plugin-functionality=social-media&wpv_post_search=&wpv_filter_submit=Search) that are compatible with their products.
 1. WP Component : _This plugin hasn’t been tested with the latest 3 major releases of WordPress._
 1. [Wp Migrate DB](https://en-ca.wordpress.org/plugins/wp-migrate-db/) : Powerfull back-up available under the « **Tool** » from the dashboard menu.
 1. [WP Super Cache](https://wordpress.org/plugins/wp-super-cache/)
