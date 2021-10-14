@@ -1,10 +1,12 @@
 &#91;&nbsp; [Home](/martindubenet/Wordpress/wiki) &nbsp;&#93;&#91;&nbsp; _Plugins_ &nbsp;&#93;&#91;&nbsp; [Functions](/martindubenet/Wordpress/wiki/Functions) &nbsp;&#93;&#91;&nbsp; [MySQL &amp; PHP setup](/martindubenet/Wordpress/wiki/setup-—-PHP-and-MySQL-for-Wordpress-development-on-M1-macs) &nbsp;&#93;
 
+
 &nbsp;
 
 > Read about [_Setting up a WordPress development environment on an **M1 Mac**_](https://jrizmal.medium.com/setting-up-a-wordpress-development-environment-on-an-m1-mac-b0f4728982ae) by [Jaka Rizmal](https://jrizmal.medium.com/).
 
 
+&nbsp;
 
 ## Install 
 
