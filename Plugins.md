@@ -20,6 +20,7 @@
 1. [Safe SVG](https://wordpress.org/plugins/safe-svg/) allow uploading of SVG images in the library.
 1. [Simple History](https://wordpress.org/plugins/simple-history/) shows recent changes made within WordPress, directly on your dashboard or on a separate page.
 1. [User Switching](https://wordpress.org/plugins/user-switching/) : Quickly swap between user accounts in WordPress at the click of a button.
+1. [What The File](https://wordpress.org/plugins/what-the-file/) displays the php template file used for a page when login Dashboard.
 1. [WordPress SEO Plugin – Rank Math](https://wordpress.org/plugins/seo-by-rank-math/) : This plugin support the *Schema.org* snippets mentioned below - Youtube tutorial [here](https://www.youtube.com/watch?v=RJ4VXs7VnVE)
 1. [WP Component](https://wordpress.org/plugins/wpcomponent/) : _This plugin hasn’t been tested with the latest 3 major releases of WordPress._
 1. [Wp Migrate DB](https://en-ca.wordpress.org/plugins/wp-migrate-db/) : Powerfull back-up available under the « **Tool** » from the dashboard menu.
