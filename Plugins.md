@@ -4,6 +4,8 @@
 
 ## Plugins for developers
 
+> Shortcut to my custom [personnal](/martindubenet?tab=repositories) and [1idweb](/orgs/1idweb/repositories) branded plugins hosted on GitHub.
+
 1. [JetPack](https://wordpress.org/plugins/jetpack/)
 1. [Catch IDs](https://wordpress.org/plugins/catch-ids/)
 1. [File Manager](https://wordpress.org/plugins/wp-file-manager/) : Allow uploads/downlods within the theme using an FTP protocol from within the admin dashboard for any loged-in users that have the priviledge.
