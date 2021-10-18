@@ -17,7 +17,9 @@
 
 &nbsp;
 
-## Create a custom blocks via Gutenberg
+## Create a common custom blocks via Gutenberg
+
+> _The contents of these custom blocks are statics. If you edit it in a specific post it is gonna get updated in EVERY pages or posts where it has been used._
 
 1. Whether you are in a _Page_ or a _Post_ does not matter for the following instructions, just make sur to **publish it at the end**,
 1. Position yourself **within the Guteinberg** editor,
