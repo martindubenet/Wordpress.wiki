@@ -1,16 +1,36 @@
 ### Features
 
-* Blocks
-* Embeds
-* Formatting
-* Layout Elements
-* Widgets
+* Default blocks
+   1. Common Blocks
+   1. Embeds
+   1. Formatting
+   1. Layout Elements
+   1. Widgets
+* Optional blocks (_needs to be enable_)
+   1. My Custom Blocks
 
 ![Native Gutenberg Blocks](https://miro.medium.com/max/1400/0*-OGV0O7MU6fD8Vie.png)
 
 > _Read this to overview all that Gutenberg as to offer : «&nbsp;[WordPress Gutenberg Blocks List, Toolbars and Options](https://medium.com/@AmDee_Elyssa/wordpress-gutenberg-blocks-list-toolbars-and-options-4a679d7822f9)&nbsp;»._
 
-<p>&nbsp;</p>
+
+
+&nbsp;
+
+## Create a custom blocks via Gutenberg
+
+1. Whether you are in a _Page_ or a _Post_ does not matter for the following instructions, just make sur to **publish it at the end**,
+1. Position yourself **within the Guteinberg** editor,
+1. **Make a content** that you want to reuse in other pages or posts. Wheter your content is created from _**View**_ or _**HTML**_ mode does not matter.
+1. From the Guteinberg contextual menu, chose the following options in that same order:
+   1. _**Create a group**_,
+   2. _**Save as a custom block**_.
+1. **Name it**. This name is gonna be helpful to access it quickly via the **Block Searchbar**.
+1. **Publish** the page where this block has been created first,
+1. From there your custom block is listend under the «_**My Custom Blocks**_».
+
+
+&nbsp;
 
 ## Theme Support
 
@@ -31,7 +51,8 @@
 * starter-content
 * title-tag
 
-<p>&nbsp;</p>
+
+&nbsp;
 
 ## Gutenberg Components
 
@@ -57,7 +78,9 @@
 
 * Gutenberg handbook: https://developer.wordpress.org/block-editor/reference-guides/block-api/block-registration/
 
-<p>&nbsp;</p>
+
+
+&nbsp;
 
 ## Gutenberg Block Pattern to replace Page Builder plugins
 
