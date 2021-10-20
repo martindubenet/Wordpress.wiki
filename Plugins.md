@@ -30,6 +30,7 @@
 1. [Regenerate Thumbnails](https://wordpress.org/plugins/regenerate-thumbnails/) _by [Viper007Bond](https://alex.blog/wordpress-plugins/)_ allows you to regenerate all thumbnail sizes for one or more images that have been uploaded to your Media Library.
 1. [Safe SVG](https://wordpress.org/plugins/safe-svg/) allowes uploading of SVG images in the media library via the Dashboard.
 1. [SyntaxHighlighter Evolved](https://wordpress.org/plugins/syntaxhighlighter/) _by [Viper007Bond](https://alex.blog/wordpress-plugins/)_
+1. [TaxoPress](https://wordpress.org/plugins/simple-tags/) Tag, Category, and Taxonomy Manager.
 
 > #### Schema.org within your theme
 > 
