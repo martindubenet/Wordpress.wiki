@@ -12,7 +12,7 @@
 1. Analyse your needs,
 1. From the Dashboard menu click on the **ACF**,
    1. **Add or Edit** your fields groups,
-   1. Define the **location** where does field(s) should appear within the Wordpress webapp (post, page, page template, custom post, taxonomy),
+   1. Define the **location** where those field(s) should appear within the Wordpress webapp (_post, page, page template, custom post, taxonomy_),
    1. Define the **settings** for this group.
 1. Navigate to (ACF) **Tools** from the menu,
    1. Click the **Export the PHP** option to [register your fields](https://www.advancedcustomfields.com/resources/register-fields-via-php/),
