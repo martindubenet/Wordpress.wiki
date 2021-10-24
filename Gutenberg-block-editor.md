@@ -31,6 +31,7 @@
 1. **Publish** the page where this block has been created first,
 1. From there your custom block is listend under the «_**My Custom Blocks**_».
 
+> _Example from _Advanced Custom Fields_ on how to register a custom block type using their [`acf_register_block_type()` function](https://www.advancedcustomfields.com/resources/acf_register_block_type/) with their [block API v2](https://www.advancedcustomfields.com/resources/block-api-v2/)._
 
 &nbsp;
 
