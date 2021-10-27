@@ -1,4 +1,5 @@
-https://wpml.org/documentation/support/translating-the-theme-you-created/
+1. «[_Translating WordPress_](https://translate.wordpress.org/)» project to get `.po` or contribute in translations for popular themes or plugins.
+1. «[_Translating the theme you created_](https://wpml.org/documentation/support/translating-the-theme-you-created/)» by WPML.
 
 ## Method
 
@@ -15,17 +16,17 @@ This means that if you composed your strings of text in _French_, _Spanish_ or w
 1. Open `yourPlugin.pot` using the [Poedit](https://poedit.net/) free app,
    1. Specify in what lang you want to translate the PO Template,
    1. Translate the strings,
-   1. Save the file again with your exact Theme/Plugin directory name to which you add at the end [« _Language_ » and « _Country_ » in their ISO-639 format](https://www.fincher.org/Utilities/CountryLanguageList.shtml) : `yourPlugin-fr-CA.po`.
+   1. Save the file as « _Language_ » and « _Country_ » [ in their ISO-639 format](https://www.fincher.org/Utilities/CountryLanguageList.shtml) : `fr_CA.po`.
 
 ### Files
 
 ```
-./yourPlugin/languages/yourPlugin-en-CA.mo
-./yourPlugin/languages/yourPlugin-en-CA.po
-./yourPlugin/languages/yourPlugin-fr-CA.mo
-./yourPlugin/languages/yourPlugin-fr-CA.po
-./yourPlugin/languages/yourPlugin-fr-FR.mo
-./yourPlugin/languages/yourPlugin-fr-FR.po
+./yourPlugin/languages/en_CA.mo
+./yourPlugin/languages/en_CA.po
+./yourPlugin/languages/fr_CA.mo
+./yourPlugin/languages/fr_CA.po
+./yourPlugin/languages/fr_FR.mo
+./yourPlugin/languages/fr_FR.po
 ./yourPlugin/languages/yourPlugin.pot
 ```
 
@@ -43,7 +44,7 @@ This means that if you composed your strings of text in _French_, _Spanish_ or w
 
 &nbsp;
 
-## Pot (_Po Template_) file
+## Portable Object Template (_POT_) file
 
 > _Both `po` and `mo` are generated simultaniously by [Poedit.net](https://poedit.net/) when editing a `.pot` file._
 
@@ -56,7 +57,7 @@ This means that if you composed your strings of text in _French_, _Spanish_ or w
 | `#.` | Comment for translators | Use with plural IDs so the editor app knows how to handle it.
 | `msgctxt ""` | _Message Context_ | _OPTIONAL!_ Comments for the translators. Helps to explain where the string(s) is/are used.
 | `msgid ""` | _Message ID_ | The original string (in en_US)
-| `msgid_plural ""` | Plural variant of the ID
+| `msgid_plural ""` | _Plural Message ID_ | _OPTIONAL!_ Plural variant of the ID string
 | `msgstr ""` | _Message String_ | The translation. **ALWYS LEAVE the _message string_ value empty in `pot` files**
 
 _underscore/languages/underscore.pot_
