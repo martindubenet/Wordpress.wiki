@@ -22,19 +22,19 @@ This means that if you composed your strings of text in _French_, _Spanish_ or w
 
 &nbsp;
 
-## Tools
+## How
 
-### App
-
-Save yourself nightmares and install the **free [Poedit.net](https://poedit.net/)** standalone app.
+In your theme/plugin…
+1. Regroup all your strings within a `.pot` named according to the EXACT name of your Theme/Plugin directory,
+1. In your PHP Theme/Plugin declaration, the comments at the biginning of the main file (`./anyplugin/anyplugin.php`), add the `Domain Path` parameter : `Domain Path: /languages/`.
 
 ### Files
 
 ```
-./yourPlugin/languages/fr_CA.mo
-./yourPlugin/languages/fr_CA.po
-./yourPlugin/languages/fr_FR.mo
-./yourPlugin/languages/fr_FR.po
+./yourPlugin/languages/yourPlugin-fr-CA.mo
+./yourPlugin/languages/yourPlugin-fr-CA.po
+./yourPlugin/languages/yourPlugin-fr-FR.mo
+./yourPlugin/languages/yourPlugin-fr-FR.po
 ./yourPlugin/languages/yourPlugin.pot
 ```
 
@@ -88,13 +88,15 @@ printf( // WPCS: XSS OK.
 	'<q>' . get_the_title() . '</q>'
 );
 ```
-## How
 
-1. Regroup all your strings within a `.pot` named according to your Theme/Plugin directory,
-1. In your PHP Theme/Plugin declaration, the comments at the biginning of the main file (`./anyplugin/anyplugin.php`), add the `Domain Path` parameter : `Domain Path: /languages/`.
-1. Set
 
 &nbsp;
 
-## References
+## Tools
+
+### App
+
+Save yourself nightmares and install the **free [Poedit.net](https://poedit.net/)** standalone app.
+
+### References
 * https://www.smashingmagazine.com/2018/01/internationalize-your-wordpress-website/
