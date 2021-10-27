@@ -17,7 +17,7 @@ This means that if you composed your strings of text in _French_, _Spanish_ or w
 
 | call method | description | example
 | :--- | :--- | :---
-| `__()` | Echo the string within an argument of a function OR within an already existing `echo()`. | `<?php`<br>`function( __('String', 'Comment', Context'));`<br>`?>`
+| `__()` | Echo the string within an argument of a function OR within an already existing `echo()`. | `<?php`<br>`function {`<br>&nbsp;&nbsp;&nbsp;&nbsp;`echo( __('String', 'Comment', Context') );`<br>`};`<br>`?>`
 | `_e()` | Shorthand for « `echo( __())` » | `<?= _e('String', 'Comment', Context'); ?>`
 
 &nbsp;
