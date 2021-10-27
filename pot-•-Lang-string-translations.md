@@ -10,7 +10,7 @@ This means that if you composed your strings of text in _French_, _Spanish_ or w
 
 
 ### PHP format
-![String translation format](https://i.imgur.com/vEUT8bB.png)
+![String translation format](https://i.imgur.com/NFBztjT.png)
 1. **String** to translate,
 2. **Comment** for the translator,
 3. **Context** where the string is used. _In Wordpress that would be your theme’s `Text Domain` slug declared in your `style.css` file._
