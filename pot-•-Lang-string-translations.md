@@ -3,6 +3,7 @@
 1. «[_Translating WordPress_](https://translate.wordpress.org/)» project to get `.po` or contribute in translations for popular themes or plugins.
 1. «[_Translating the theme you created_](https://wpml.org/documentation/support/translating-the-theme-you-created/)» by WPML.
 1. «[_Internationalize your wordpress site_](https://www.smashingmagazine.com/2018/01/internationalize-your-wordpress-website/)» by Lizzie Kardon on Smashing Magazine.
+1. «[_How to Localize a WordPress Theme and Make it Translation Ready_](https://wpmudev.com/blog/how-to-localize-a-wordpress-theme-and-make-it-translation-ready/)» by Raelene Morey on _WP MU Dev_.
 1. «[gettext](https://en.wikipedia.org/wiki/Gettext)» system and «[i18n](https://en.wikipedia.org/wiki/Internationalization_and_localization)» internationalization and localization protocols.
 
 ![String translation format](https://i.imgur.com/NFBztjT.png)
