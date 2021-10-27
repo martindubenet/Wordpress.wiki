@@ -8,7 +8,7 @@ When dealign with translations (in WordPress) it is mandatory to compose your st
 
 This means that if you composed your strings of text in _French_, _Spanish_ or whatever other language this means that you FIRST need to translate your sources files right away in `en_US` **BEFORE starting** your `pot` template otherwise you will hit a wall later on. 
 
-In your theme/plugin…
+### In your theme/plugin…
 
 1. Regroup all your strings within a `.pot` file named according to the EXACT name of your Theme/Plugin directory,
 1. In your PHP Theme/Plugin declaration, the comments at the biginning of the main file (`./anyplugin/anyplugin.php`), add the `Domain Path` parameter : `Domain Path: /languages/`.
