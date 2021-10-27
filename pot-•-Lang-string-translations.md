@@ -121,6 +121,17 @@ It is possible to over-rule the **language set** that a dashboard user has defin
 define ('WPLANG', 'fr_CA');
 ```
 
+Useful PHP lines to get the first two letters from the `WPLANG` parameter in your theme plage.
+
+```php
+$page_lang	= substr( get_bloginfo ( 'language' ), 0, 2 );
+if ($page_lang === 'fr') {
+	$page_lang_fr = true;
+} else {
+	$page_lang_fr = false;
+}
+```
+
 ### App
 
 Save yourself nightmares and install the **free [Poedit.net](https://poedit.net/)** standalone app.
