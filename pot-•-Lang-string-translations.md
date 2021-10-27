@@ -130,6 +130,10 @@ if ($page_lang === 'fr') {
 } else {
 	$page_lang_fr = false;
 }
+…
+if ( $page_lang_fr === true ) {
+    …
+}
 ```
 
 ### App
