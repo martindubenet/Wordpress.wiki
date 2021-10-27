@@ -1,5 +1,16 @@
+### References
+
 1. «[_Translating WordPress_](https://translate.wordpress.org/)» project to get `.po` or contribute in translations for popular themes or plugins.
 1. «[_Translating the theme you created_](https://wpml.org/documentation/support/translating-the-theme-you-created/)» by WPML.
+1. «[_Internationalize your wordpress site_](https://www.smashingmagazine.com/2018/01/internationalize-your-wordpress-website/)» by Lizzie Kardon on Smashing Magazine.
+1. «[gettext](https://en.wikipedia.org/wiki/Gettext)» system and «[i18n](https://en.wikipedia.org/wiki/Internationalization_and_localization)» internationalization and localization protocols.
+
+![String translation format](https://i.imgur.com/NFBztjT.png)
+1. **String** to translate,
+2. **Comment** for the translator,
+3. **Context** where the string is used according to gettext/i18n standards.<br>_In Wordpress that would be your theme’s `Text Domain` slug declared in your `style.css` file._
+
+&nbsp;
 
 ## Method
 
@@ -30,17 +41,18 @@ This means that if you composed your strings of text in _French_, _Spanish_ or w
 ./yourPlugin/languages/yourPlugin.pot
 ```
 
-### PHP format
+### PHP method
 
-![String translation format](https://i.imgur.com/NFBztjT.png)
-1. **String** to translate,
-2. **Comment** for the translator,
-3. **Context** where the string is used. _In Wordpress that would be your theme’s `Text Domain` slug declared in your `style.css` file._
+> _If you need to integrate a `<br>` (break line) within a string use the *Regular Expression*_ «`\n`».
 
 | call method | description | example
 | :--- | :--- | :---
 | `__()` | Echo the string within an argument of a function OR within an already existing `echo()`. | `<?php function {`<br>&nbsp;&nbsp;&nbsp;&nbsp;`echo( __('String', 'Comment', Context') );`<br>`}; ?>`
 | `_e()` | Shorthand for « `echo( __() )` » | `<?= _e('String', 'Comment', Context'); ?>`
+| `printf()` | [PHP _Print Function_](https://www.php.net/manual/en/function.printf.php) to output a formatted string
+| `_n()` | Same as `ngettext()` in a [Wordpress function](https://developer.wordpress.org/reference/functions/_n/) that translates and retrieves the singular or plural form based on the supplied number.  | `printf( _n( '%s person', '%s people', $count, 'text-domain' ), number_format_i18n( $count ) );`
+| `_nx()` | Same type of [Wordpress function](https://developer.wordpress.org/reference/functions/_nx/) then `_n()` but with with gettext context.  | `printf( _nx( '%s group', '%s groups', $people, 'group of people', 'text-domain' ), number_format_i18n( $people ) );`
+
 
 &nbsp;
 
@@ -100,9 +112,15 @@ printf( // WPCS: XSS OK.
 
 ## Tools
 
+### Force the language
+
+It is possible to over-rule the **language set** that a dashboard user has define in the database by declaring the « language and country » in its [i18n](https://en.wikipedia.org/wiki/Internationalization_and_localization) format.
+
+```php
+// Force language and country code for this site.
+define ('WPLANG', 'fr_CA');
+```
+
 ### App
 
 Save yourself nightmares and install the **free [Poedit.net](https://poedit.net/)** standalone app.
-
-### References
-* https://www.smashingmagazine.com/2018/01/internationalize-your-wordpress-website/
