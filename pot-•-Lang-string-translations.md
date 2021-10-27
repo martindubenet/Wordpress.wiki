@@ -6,10 +6,27 @@ https://wpml.org/documentation/support/translating-the-theme-you-created/
 
 When dealign with translations (in WordPress) it is mandatory to compose your strings of text in **_US English_ (`en_US`)**, not in any other (Canadian) English variant. Since Wordpress, like most of the webapps today, is coded by/for Americans. And both our primary tools and the vanilla Wordpress.org applications are set as `en_US` by default.
 
-This means that if you composed your strings of text in _French_, _Spanish_ or whatever other language this means that you FIRST need to translate your sources files right away, **BEFORE starting** your `pot` template otherwise you will hit a wall later on. 
+This means that if you composed your strings of text in _French_, _Spanish_ or whatever other language this means that you FIRST need to translate your sources files right away in `en_US` **BEFORE starting** your `pot` template otherwise you will hit a wall later on. 
 
+In your theme/plugin…
+
+1. Regroup all your strings within a `.pot` file named according to the EXACT name of your Theme/Plugin directory,
+1. In your PHP Theme/Plugin declaration, the comments at the biginning of the main file (`./anyplugin/anyplugin.php`), add the `Domain Path` parameter : `Domain Path: /languages/`.
+
+### Files
+
+```
+./yourPlugin/languages/yourPlugin-en-CA.mo
+./yourPlugin/languages/yourPlugin-en-CA.po
+./yourPlugin/languages/yourPlugin-fr-CA.mo
+./yourPlugin/languages/yourPlugin-fr-CA.po
+./yourPlugin/languages/yourPlugin-fr-FR.mo
+./yourPlugin/languages/yourPlugin-fr-FR.po
+./yourPlugin/languages/yourPlugin.pot
+```
 
 ### PHP format
+
 ![String translation format](https://i.imgur.com/NFBztjT.png)
 1. **String** to translate,
 2. **Comment** for the translator,
@@ -21,22 +38,6 @@ This means that if you composed your strings of text in _French_, _Spanish_ or w
 | `_e()` | Shorthand for « `echo( __() )` » | `<?= _e('String', 'Comment', Context'); ?>`
 
 &nbsp;
-
-## How
-
-In your theme/plugin…
-1. Regroup all your strings within a `.pot` named according to the EXACT name of your Theme/Plugin directory,
-1. In your PHP Theme/Plugin declaration, the comments at the biginning of the main file (`./anyplugin/anyplugin.php`), add the `Domain Path` parameter : `Domain Path: /languages/`.
-
-### Files
-
-```
-./yourPlugin/languages/yourPlugin-fr-CA.mo
-./yourPlugin/languages/yourPlugin-fr-CA.po
-./yourPlugin/languages/yourPlugin-fr-FR.mo
-./yourPlugin/languages/yourPlugin-fr-FR.po
-./yourPlugin/languages/yourPlugin.pot
-```
 
 ## What
 
