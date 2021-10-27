@@ -1,8 +1,28 @@
-## en_US first!
+https://wpml.org/documentation/support/translating-the-theme-you-created/
+
+## Method
+
+![String translation format](https://i.imgur.com/VoQLX5s.png)
+1. _**String** to translate_
+2. _**Comment** for the translator_
+3. _**Context** where the string is used_
+
+### `en_US` first!
 
 When dealign with translations (in WordPress) it is mandatory to compose your strings of text in **_US English_ (`en_US`)**, not in any other (Canadian) English variant. Since Wordpress, like most of the webapps today, is coded by/for Americans. And both our primary tools and the vanilla Wordpress.org applications are set as `en_US` by default.
 
 This means that if you composed your strings of text in _French_, _Spanish_ or whatever other language this means that you FIRST need to translate your sources files right away, **BEFORE starting** your `pot` template otherwise you will hit a wall later on. 
+
+&nbsp;
+
+## Code
+
+| call method | description | example
+| :--- | :--- | :---
+| `__()` | Echo the string within an argument of a function OR within an already existing `echo()`. | `<?php the_content( __('String to translate')); ?>`
+| `_e()` | Shorthand for « `echo( __())` » | `<?= _e('String to translate'); ?>`
+
+&nbsp;
 
 ## Tools
 
