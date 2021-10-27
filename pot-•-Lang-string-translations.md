@@ -12,6 +12,10 @@ This means that if you composed your strings of text in _French_, _Spanish_ or w
 
 1. Regroup all your strings within a `.pot` file named according to the EXACT name of your Theme/Plugin directory,
 1. In your PHP Theme/Plugin declaration, the comments at the biginning of the main file (`./anyplugin/anyplugin.php`), add the `Domain Path` parameter : `Domain Path: /languages/`.
+1. Open `yourPlugin.pot` using the [Poedit](https://poedit.net/) free app,
+   1. Specify in what lang you want to translate the PO Template,
+   1. Translate the strings,
+   1. Save the file again with your exact Theme/Plugin directory name to which you add at the end [« _Language_ » and « _Country_ » in their ISO-639 format](https://www.fincher.org/Utilities/CountryLanguageList.shtml) : `yourPlugin-fr-CA.po`.
 
 ### Files
 
@@ -39,9 +43,9 @@ This means that if you composed your strings of text in _French_, _Spanish_ or w
 
 &nbsp;
 
-## What
+## Pot (_Po Template_) file
 
-> _Both `po` and `mo` are generated simultaniously by Poedit._
+> _Both `po` and `mo` are generated simultaniously by [Poedit.net](https://poedit.net/) when editing a `.pot` file._
 
 | nomenclature | name | definition |
 | :---: |--- |---
