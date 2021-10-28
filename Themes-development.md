@@ -14,7 +14,7 @@
 ### Set-up function
 
 Wrap the following options within a custom function.
-```
+```php
 if ( ! function_exists( 'yourThemeSlug_setup' ) ) :
 
     function yourThemeSlug_setup(){
@@ -25,33 +25,41 @@ add_action( 'after_setup_theme', 'yourThemeSlug_setup' );
 ```
 
 Make theme available for **translation** (_[WPML](/martindubenet/Wordpress/wiki/Plugin-%E2%80%94-WPML-translations)_). Translations can be filed in the `/languages/` directory. _This riquires your theme slug (`yourThemeSlug`) to be consistant accross all it's php files_.
-```
+```php
 load_theme_textdomain( 'yourThemeSlug', get_template_directory() . '/languages' );
 ```
+
 Let WordPress manage the document title.
-```
+```php
 add_theme_support( 'title-tag' );
 ```
+
 Enable support for Post Thumbnails on posts and pages.
-```
+```php
 add_theme_support( 'post-thumbnails' );
+```
+
+Enable Excerpt (also) for pages
+```php
+add_post_type_support( 'page', 'excerpt' );
 ```
 
 ### Language
 
 If only French language:
-```
+```php
 define('WPLANG', 'fr_FR');
+
 ```
 But if the site is english OR bilingual:
-```
+```php
 define('WPLANG', 'en_CA');
 ```
 
 ### Force domaine name
 
 If you already know the domain name on PROD server you can encode it here:
-```
+```php
 define( 'WP_SITEURL', 'https://example.com' );
 ```
 
@@ -69,7 +77,7 @@ When developing custom theme we usualy rely on the basic `/style.css` file as a 
 #### Step-by-step function explanations
 
 Part 1 : Declare the function
-```
+```php
 /**
  * Enqueue scripts and styles within head tag.
  */
@@ -78,7 +86,7 @@ function myThemeHead_script() {
 
 Part 2 : Are you browsing from a public server or from localhost (127.0.0.1)?
 
-```
+```php
 	// if DEV on localhost
 	if (in_array($_SERVER['REMOTE_ADDR'], array('127.0.0.1', '::1'))) {
 		$myTheme_devOnLocalhost = true;
@@ -90,7 +98,7 @@ Part 2 : Are you browsing from a public server or from localhost (127.0.0.1)?
 ```
 
 Part 3 : Declared all you custom stylesheets as variables
-```
+```php
 	// List all stylesheets
 	wp_register_style( 'myTheme-minified', get_template_directory_uri() . '/dist/css/theme.min.css', array(), null, 'all' );
 	wp_register_style( 'myTheme-local', get_template_directory_uri() . '/dist/css/theme.css', array(), $myTheme_fakeVersionNumber, 'all' );
@@ -105,13 +113,13 @@ Part 3 : Declared all you custom stylesheets as variables
 ```
 
 Part 4 : 
-```
+```php
 	// Enqueue all stylesheets
 	wp_enqueue_style( 'wp_style', get_stylesheet_uri() );
 ```
 
 Part 5 : Master VS Child theme, which stylesheets? Dev local VS minified from public server?
-```
+```php
 	// if DEV on localhost
 	if ($myTheme_devOnLocalhost = true) {
 		// IF this theme URI is not equal to parent theme URI
@@ -135,7 +143,7 @@ Part 5 : Master VS Child theme, which stylesheets? Dev local VS minified from pu
 ```
 
 Part 6 : Load underscores (_s) JavaScript files
-```
+```php
 	// underscores scripts
 	wp_enqueue_script( 'myTheme-navigation', get_template_directory_uri() . '/dist/js/navigation.js', array(), $myTheme_fakeVersionNumber, true );
 	wp_enqueue_script( 'myTheme-skip-link-focus-fix', get_template_directory_uri() . '/dist/js/skip-link-focus-fix.js', array(), $myTheme_fakeVersionNumber, true );
@@ -146,13 +154,13 @@ Part 6 : Load underscores (_s) JavaScript files
 ```
 
 Part 7 : Load my custom JavaScript file
-```
+```php
 	// custom scripts
 	wp_enqueue_script( 'myTheme-ux', get_template_directory_uri() . '/dist/js/theme.js', array(), $myTheme_fakeVersionNumber, true );
 ```
 
 Last part : Close the function
-```
+```php
 }
 add_action( 'wp_enqueue_scripts', 'myThemeHead_script' );
 ```
@@ -192,13 +200,14 @@ Installing the following plugins via NPM offers the advantage of setting a commo
 Read more about it [_Proper WordPress menus with Bootstrap 4_](https://www.adampatterson.ca/2017/proper-wordpress-menus-bootstrap-4/).
 
 Code example
-
-	<?php
-	wp_nav_menu( array(
-		'theme_location'	=> 'header-main-nav',
-		'container'		=> 'section',
-		'menu_id'		=> 'headerMainMenu',
-		'menu_class'		=> 'collapse navbar-collapse',
-		'walker'		=> new wp_bootstrap_navwalker()
-	) );
-	?>
+```php
+<?php
+wp_nav_menu( array(
+    'theme_location'	=> 'header-main-nav',
+    'container'		=> 'section',
+    'menu_id'		=> 'headerMainMenu',
+    'menu_class'		=> 'collapse navbar-collapse',
+    'walker'		=> new wp_bootstrap_navwalker()
+) );
+?>
+```
