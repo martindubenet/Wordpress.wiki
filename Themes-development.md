@@ -57,12 +57,12 @@ define( 'WP_SITEURL', 'https://example.com' );
 
 ### Load custom stylesheets
 
-When developing custom theme we usualy rely on the basic `/style.css` file as a theme definition and load our own set of compiled Sass files within the `/dist/css/` repository. To do so we load our custom (compiled) stylesheets using a custom function that will get within the DOM's `<head>` using the Wordpress [`wp_enqueue_scripts` hook](https://developer.wordpress.org/reference/hooks/wp_enqueue_scripts/).
+When developing custom theme we usualy rely on the basic `/style.css` file as a theme definition and load our own set of [compiled **Sass** files](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor) within the `/assets/css/` repository. To do so we load our custom (compiled) stylesheets using a custom function that will get within the DOM's `<head>` using the Wordpress [`wp_enqueue_scripts` hook](https://developer.wordpress.org/reference/hooks/wp_enqueue_scripts/).
 
 #### Master theme VS child theme's stylesheets
 
 1. Master theme : `get_template_directory_uri()`
-1. Child theme :&nbsp;&nbsp; `get_stylesheet_directory_uri()`
+1. Child theme  :&nbsp;&nbsp; `get_stylesheet_directory_uri()`
 
 <p>&nbsp;</p>
 
