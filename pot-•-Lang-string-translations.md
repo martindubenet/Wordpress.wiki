@@ -59,7 +59,7 @@ This means that if you composed your strings of text in _French_, _Spanish_ or w
 | [`_nx()`](https://developer.wordpress.org/reference/functions/_nx/) | Same type of Wordpress function as `_n()` but with with gettext context.  | `printf( _nx( '%s group', '%s groups', $people, 'group of people', 'Context' ), number_format_i18n( $people ) );`
 | [`_n_noop()`](https://developer.wordpress.org/reference/functions/_n_noop/) | Registers plural strings **in POT file**, but does not translate them until declared within a `printf( translate_nooped_plural(…))`. |
 | `%s` | _gettext_ function for dynamic text translation. to allow one parameter within a string
-| `%1$s` &amp; `%2$s` | _gettext_ function to allow multiple parameters within a string. Requires to be echo within a `printf()` function. | `sprintf( __( '%1$s at %2$s' ) );`
+| `%1$s` &amp; `%2$s` | _gettext_ function to allow multiple parameters within a string. Requires to be echo within a `printf()` function. | `printf( __( 'Contains %1$s and %2$s' ), $var1, $var2 );`
 | [`esc_url`](https://developer.wordpress.org/reference/functions/esc_url/), [`esc_html`](https://developer.wordpress.org/reference/functions/esc_html/) &amp; [`esc_html__`](https://developer.wordpress.org/reference/functions/esc_html__/) | Escaping HTML strings with dynamic attributes.
 | [`esc_attr`](https://developer.wordpress.org/reference/functions/esc_attr/) &amp; [`esc_attr_e`](https://developer.wordpress.org/reference/functions/esc_attr_e/) | Without the `_e` (_echo_) suffix is for escaping simple HTML attributes. With `_e` it display translated text that has been escaped for safe use in an attribute.
 
