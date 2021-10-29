@@ -1,6 +1,6 @@
 > _NOTES:<br>1. Adding the labels `'thisTheme'` makes it compatible with the multi-lingual plugin **WPML**.<br>2. You need to set your **permanlinks** to `/%category%/%postname%/` in other to access the posts generated from those custom types._
 
-## CPTs (_Custom Post Type_)
+## Custom Post Types (_CTPs_)
 
 It is a best practice to **set _Custom Post Types_ within a dedicated Plugin** instead on the theme's `functions.php` file. Since CPTs are related to database contents<br>Refer to this tutorial: « [_WordPress Functionality Plugins_](https://css-tricks.com/wordpress-functionality-plugins/) » from _Css-Tricks_ to learn how.
 
@@ -8,11 +8,30 @@ You can find online _custom Post Type_ generator such as [cpt-generator.properno
 
 ### Render a _CPT_ as a template file
 
-Copy/Paste & rename the `single.php` to your registered post-type value : 
+We have two options here depending on the design requirements:
+1. Either a « _**Template Part**_ »,
+1. Or an entire « _**Template File**_ ».
 
-> `/single-`_**register_post_type()**_`.php`
+#### Template Parts
 
-The _**single post**_ template used when a visitor requests a single post from a custom post type. For example, `single-book.php` would be used for displaying single posts from a custom post type named book. The `index.php` used if a specific query template for the custom post type is not present.
+> `/template-parts/content-`_**`register_post_type()`**_`.php`
+
+Rely on **parts** if only the main content area differs from the default _post_ type. If, like a « default (blog) post type » your CPTs contents are :
+1. Relative to a time line,
+1. Same navigation logic of «_Previous post_» and «_Next post_» navigation.
+1. Same page header (`<h1>`) has your blog post,
+
+This _partial_ logic is embeded in Wordpress template hierchy. A native [`get_template_part()` function](https://developer.wordpress.org/reference/functions/get_template_part/) is available.
+
+#### Template Files
+
+The _**singular post**_ template used when a visitor requests a single post from a custom post type. For example, `/singular-book.php` would be used for displaying single posts from a custom post type named book. The `/index.php` used if a specific query template for the custom post type is not present.
+
+
+Simply duplicate & rename the `singular.php` to your registered post-type value : 
+> `/singular-`_**`register_post_type()`**_`.php`
+
+
 
 ### Render a list of your CPTs
 
