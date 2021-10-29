@@ -1,6 +1,7 @@
 ### References
 
 1. «[_Translating WordPress_](https://translate.wordpress.org/)» project to get `.po` or contribute in translations for popular themes or plugins.
+1. «[_Theme Guide: Internationalization_](https://developer.wordpress.com/themes/i18n/)» by Developer.Wordpress.com
 1. «[_Translating the theme you created_](https://wpml.org/documentation/support/translating-the-theme-you-created/)» by WPML.
 1. «[_Internationalize your wordpress site_](https://www.smashingmagazine.com/2018/01/internationalize-your-wordpress-website/)» by Lizzie Kardon on Smashing Magazine.
 1. «[_How to Localize a WordPress Theme and Make it Translation Ready_](https://wpmudev.com/blog/how-to-localize-a-wordpress-theme-and-make-it-translation-ready/)» by Raelene Morey on _WP MU Dev_.
@@ -44,15 +45,23 @@ This means that if you composed your strings of text in _French_, _Spanish_ or w
 
 ### PHP method
 
-> _If you need to integrate a `<br>` (break line) within a string use the *Regular Expression*_ «`\n`».
+> _If you need to integrate a_ `<br>` _(break line) within a string use the *Regular Expression*_ «`\n`».
+
+> «`/// TRANSLATORS:`» _is 
 
 | call method | description | example
 | :--- | :--- | :---
-| `__()` | Echo the string within an argument of a function OR within an already existing `echo()`. | `<?php function {`<br>&nbsp;&nbsp;&nbsp;&nbsp;`echo( __('String', 'Comment', Context') );`<br>`}; ?>`
-| `_e()` | Shorthand for « `echo( __() )` » | `<?= _e('String', 'Comment', Context'); ?>`
-| `printf()` | [PHP _Print Function_](https://www.php.net/manual/en/function.printf.php) to output a formatted string
-| `_n()` | Same as `ngettext()` in a [Wordpress function](https://developer.wordpress.org/reference/functions/_n/) that translates and retrieves the singular or plural form based on the supplied number.  | `printf( _n( '%s person', '%s people', $count, 'text-domain' ), number_format_i18n( $count ) );`
-| `_nx()` | Same type of [Wordpress function](https://developer.wordpress.org/reference/functions/_nx/) then `_n()` but with with gettext context.  | `printf( _nx( '%s group', '%s groups', $people, 'group of people', 'text-domain' ), number_format_i18n( $people ) );`
+| [`__()`](https://developer.wordpress.org/reference/functions/__/) | Echo the string within an argument of a function OR within an already existing `echo()`. | `<?php function {`<br>&nbsp;&nbsp;&nbsp;&nbsp;`echo( __('String', 'Comment', Context') );`<br>`}; ?>`
+| [`_e()`](https://developer.wordpress.org/reference/functions/_e/) | Shorthand for « `echo( __() )` » | `<?= _e('String', 'Comment', Context'); ?>`
+| `printf()` | [PHP _Print Function_](https://www.php.net/manual/en/function.printf.php) to output (echo) a formatted string to the screen. Where its sibling, the [`sprintf()`](https://www.php.net/manual/en/function.sprintf.php) function returns the value. |
+| `/// TRANSLATORS:` | Comments starting with with this nomenclature are used to give translators hints. | `/// TRANSLATORS: %s contains the user's name as specified in Preferences`<br>`printf(_("My name is %s.\n"), my_name)`;
+| [`_n()`](https://developer.wordpress.org/reference/functions/_n/) | Same as `ngettext()` in a Wordpress function that translates and retrieves the singular or **plural form** based on the supplied count number (_usually 2_).  | `$cont = 2;`<br>`printf( _n( '%s person', '%s people', $count, 'Context' ), number_format_i18n( $count ));`
+| [`_nx()`](https://developer.wordpress.org/reference/functions/_nx/) | Same type of Wordpress function as `_n()` but with with gettext context.  | `printf( _nx( '%s group', '%s groups', $people, 'group of people', 'Context' ), number_format_i18n( $people ) );`
+| [`_n_noop()`](https://developer.wordpress.org/reference/functions/_n_noop/) | Registers plural strings **in POT file**, but does not translate them until declared within a `printf( translate_nooped_plural(…))`. |
+| `%s` | _gettext_ function for dynamic text translation. to allow one parameter within a string
+| `%1$s` &amp; `%2$s` | _gettext_ function to allow multiple parameters within a string. Requires to be echo within a `printf()` function. | `sprintf( __( '%1$s at %2$s' ) );`
+| [`esc_url`](https://developer.wordpress.org/reference/functions/esc_url/), [`esc_html`](https://developer.wordpress.org/reference/functions/esc_html/) &amp; [`esc_html__`](https://developer.wordpress.org/reference/functions/esc_html__/) | Escaping HTML strings with dynamic attributes.
+| [`esc_attr`](https://developer.wordpress.org/reference/functions/esc_attr/) &amp; [`esc_attr_e`](https://developer.wordpress.org/reference/functions/esc_attr_e/) | Without the `_e` (_echo_) suffix is for escaping simple HTML attributes. With `_e` it display translated text that has been escaped for safe use in an attribute.
 
 
 &nbsp;
