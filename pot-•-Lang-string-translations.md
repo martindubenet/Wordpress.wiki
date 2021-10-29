@@ -7,10 +7,13 @@
 1. «[_How to Localize a WordPress Theme and Make it Translation Ready_](https://wpmudev.com/blog/how-to-localize-a-wordpress-theme-and-make-it-translation-ready/)» by Raelene Morey on _WP MU Dev_.
 1. «[gettext](https://en.wikipedia.org/wiki/Gettext)» system and «[i18n](https://en.wikipedia.org/wiki/Internationalization_and_localization)» internationalization and localization protocols.
 
-![String translation format](https://i.imgur.com/NFBztjT.png)
+![String translation format](https://i.imgur.com/Vpn47xC.png)
+
 1. **String** to translate,
-2. **Comment** for the translator,
-3. **Context** where the string is used according to gettext/i18n standards.<br>_In Wordpress that would be your theme’s `Text Domain` slug declared in your `style.css` file._
+1. **Plural** format,
+1. **Counter** to specify starting from how many does the _Single form_ switch to it's _**Plural form**_. _Usually_ «&nbsp;2&nbsp;».
+1. **Context** are comments to help the translators understand what this string is about,
+3. **Text Domain** where the string is used according to gettext/i18n standards.<br>_In Wordpress that would be your theme’s `Text Domain` slug declared in `/style.css`._
 
 &nbsp;
 
