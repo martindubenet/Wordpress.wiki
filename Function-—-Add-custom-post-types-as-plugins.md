@@ -45,9 +45,25 @@ In the code snippet above, you need to set `'show_in_rest' => true` to enable th
 
 ### Custom Fields Metabox
 
-1. **From your theme or plugin :** In the code snippet where you declare the custom post type, set within the `$args` array key `support` the `'custom_fields'` as a value. If more then one values seperate them with comas (ex: `'other_value', 'custom_fields'`).
-2. **From the dashboard :** Follow this tutorial: https://kaspars.net/blog/custom-fields-metabox-gutenberg
+> **NOTES:** _After using it on a project I strongly recommand to rely on the plugin_ [**Advanced Custom Fields** (_ACF_)](/martindubenet/Wordpress/wiki/Plugin-—-Advanced-Custom-Fields-(ACF)).
 
+1. **From your theme or plugin :**<br>In the code snippet where you declare the custom post type, set within the `$args` array key `support` the `'custom_fields'` as a value. If more then one values seperate them with comas (ex: `'other_value', 'custom_fields'`).
+1. **From the dashboard :**<br>Follow this tutorial: https://kaspars.net/blog/custom-fields-metabox-gutenberg
+
+### [Translation for multilangue support](/martindubenet/Wordpress/wiki/pot-•-Lang-string-translations)
+
+#### `slug` translation via _Permalinks_
+
+Translating the `array( 'slug' )` of the `rewrite` parameter does not support the usual [gettext translation]() properly. It just does not translate it at all. Therefor Christopher Davis shared a workaround on his  [github, «_**cpt-permalinks.php**_»](https://gist.github.com/chrisguitarguy/1275867). 
+
+**1st Step:**
+
+I simply copy/paste [his «_Custom-Post-Type Base_» plugin](https://gist.github.com/chrisguitarguy/1275867) within my `/functions.php` file, previous to my own CPT function, then paste this line within my CPT `$args` variable:
+
+**2nd Step**
+```php
+'rewrite' => array( 'slug' => get_option( 'wpse30021_cpt_base' ) ),`
+```
 
 
 &nbsp;
