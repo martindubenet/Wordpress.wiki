@@ -58,7 +58,7 @@ Translating the `array( 'slug' )` of the `rewrite` parameter does not support th
 
 **1st Step:**
 
-I download his [«_Custom-Post-Type Base_» plugin](https://gist.github.com/chrisguitarguy/1275867) file within my `/functions.php` file, previous to my own CPT function:
+I download his [«_Custom-Post-Type Base_» plugin](https://gist.github.com/chrisguitarguy/1275867) file in my theme/plugin, then I include the file within my `/functions.php` file, previous to my own CPT function:
 ```php
 // load `function wpse30021_cpt_base`
 include_once(inc/cpt-permalinks.php);
