@@ -58,9 +58,14 @@ Translating the `array( 'slug' )` of the `rewrite` parameter does not support th
 
 **1st Step:**
 
-I simply copy/paste [his «_Custom-Post-Type Base_» plugin](https://gist.github.com/chrisguitarguy/1275867) within my `/functions.php` file, previous to my own CPT function, then paste this line within my CPT `$args` variable:
-
+I download his [«_Custom-Post-Type Base_» plugin](https://gist.github.com/chrisguitarguy/1275867) file within my `/functions.php` file, previous to my own CPT function:
+```php
+// load `function wpse30021_cpt_base`
+include_once(inc/cpt-permalinks.php);
+```
 **2nd Step**
+
+Within my CPT function, I copy/paste this parameter line within in the `$args` array:
 ```php
 'rewrite' => array( 'slug' => get_option( 'wpse30021_cpt_base' ) ),`
 ```
@@ -77,7 +82,7 @@ I simply copy/paste [his «_Custom-Post-Type Base_» plugin](https://gist.github
 | [`posttype-wine`](https://github.com/1idweb/wp1id-posttype-wine) | `/single-wines.php` | [Winery](https://schema.org/Winery) and [Product](https://developers.google.com/search/docs/data-types/product)
 
 ### Jobpost CPT
-```
+```php
 // Register Custom Post Type for Job Post.
 function customTheme_jobPostType_init() {
 	$labels = array(
@@ -121,8 +126,7 @@ add_action( 'init', 'customTheme_jobPostType_init' );
 ```
 
 ### [💼](https://www.fileformat.info/info/unicode/char/1f4bc/index.htm) [Portfolio](https://www.cloudways.com/blog/gutenberg-wordpress-custom-post-type/) CPT
-
-```
+```php
 /* Register Custom Post Type for Portfolio */
 function cw_post_type() {
 
@@ -145,8 +149,7 @@ add_action( 'init', 'cw_post_type' );
 ```
 
 ### [🍷](https://www.fileformat.info/info/unicode/char/1f377/index.htm) Wines
-
-```
+```php
 // Register Custom Post Type for Wine Bottles
 function custom_wine_post_type() {
     $labels = array(
