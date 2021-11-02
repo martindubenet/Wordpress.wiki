@@ -124,10 +124,10 @@ printf( // WPCS: XSS OK.
 
 ## Debug slug translation
 
-Back in October 10th 2011 Christopher Davis answered the StackExchange question «[_Theme localization of "slugs" (custom post types, taxonomies)_](https://wordpress.stackexchange.com/questions/30021/theme-localization-of-slugs-custom-post-types-taxonomies)». His detailed answer staid as THE work arounds for translating the `'rewrite => array('slug')` parameter. He propose two options
+Back in October 10th 2011 Christopher Davis answered the StackExchange question «[_Theme localization of "slugs" (custom post types, taxonomies)_](https://wordpress.stackexchange.com/questions/30021/theme-localization-of-slugs-custom-post-types-taxonomies)». His detailed answer stayed since as _THE work around_ for translating the `'rewrite => array('slug')` parameter. He propose two options:
 
-1. Christopher Davis's Gist plugin : [Custom-Post-Type Base](https://gist.github.com/chrisguitarguy/1275867)
-1. Using a [function to rewrite the `slug` values based on WPLANG value](https://gist.github.com/martindubenet/e23a58289c9e412e96d3288129c03ea9).
+1. Use his plugin [Custom-Post-Type Base](https://gist.github.com/chrisguitarguy/1275867) to add a fields in the Dashboard menu **_Setting_ ➥ _Permalinks_** so the site editor can define his own slug value,
+1. Using a function to rewrite the `slug` values [based on a predefined set of WPLANG values](https://gist.github.com/martindubenet/e23a58289c9e412e96d3288129c03ea9).
 
 
 &nbsp;
