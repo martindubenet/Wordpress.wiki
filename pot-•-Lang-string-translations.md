@@ -21,7 +21,7 @@
 
 ### `en_US` first!
 
-> _Since 2014 the «[_Language Chooser in 4.0_](https://make.wordpress.org/core/2014/09/05/language-chooser-in-4-0/)» is setting the `WPLANG` parameter that defines the language of the Wordspress solution. This parameter’s value is useful **ONLY for unilingual websites** like this function below to [debug `slug`](#debug-slug-translation)._
+> _Since 2014 the «[_Language Chooser in 4.0_](https://make.wordpress.org/core/2014/09/05/language-chooser-in-4-0/)» is setting the `WPLANG` parameter that defines the language of the Wordspress solution. This parameter’s value is useful **ONLY for unilingual websites** or specific function like the one below to [debug `slug`](#debug-slug-translation)._
 
 When dealign with translations (in WordPress) it is mandatory to compose your strings of text in **_US English_ (`en_US`)**, not in any other (Canadian) English variant. Since Wordpress, like most of the webapps today, is coded by/for Americans. And both our primary tools and the vanilla Wordpress.org applications are set as `en_US` by default.
 
