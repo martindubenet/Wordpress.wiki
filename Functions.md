@@ -53,7 +53,11 @@ endif;
 
 ### Enable SVG image in Wordpress
 
-> _SVG images will require `width` &amp; `height` attributes to be **declared with CSS** other wise the image dimensions are `0x0` making it invisible._
+Requirements:
+
+1. **XML declaration** `<?xml version="1.0" encoding="utf-8"?>` : Your SVG image requires to contains the **XML declaration** on the first line other wize it won't pass Wordpress file validation,
+1. **CSS** `width` &amp; `height` : SVG images will require dimensions attributes to be declared with CSS other wise the image is `0x0` making it invisible to users.
+
 ```php
 /**
  * Enable SVG file upload to Wordpress Medias
