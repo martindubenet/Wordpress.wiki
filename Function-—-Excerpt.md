@@ -8,7 +8,7 @@
 ```php
 // Set the post excerpt length
 function myTheme_excerpt_wordcount( $length ) {
-    return 20; /*  */
+    return 20; // 20 words = ~130 characters
 }
 add_filter( 'excerpt_length', 'myTheme_excerpt_wordcount' );
 ```
