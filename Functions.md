@@ -15,37 +15,53 @@
 ## For theme developers
 
 ### Get Header, Footer and Sidebar within your template `page-example.php`
-
-    <?php
-    /**
-     * Template Name: Example
-     */
-    get_header();
-    ?>
-
-    ...
-
-    <?php
-    get_sidebar();
-    get_footer();
-    ?>
-
+```php
+<?php
+/**
+ * Template Name: Example
+ */
+get_header();
+?>
+…
+<?php
+get_sidebar();
+get_footer();
+?>
+```
 
 ### Echo translation ready strings of text
 
 Very useful for short strings used as, for example, `title` attributes that you want to get translated by [WPML](/martindubenet/Wordpress/wiki/Plugin-—-WPML-translations) later on.
-
-	<?php esc_html_e( 'Skip to content', 'themeUI nav' ); ?>
+```php
+<?php esc_html_e( 'Skip to content', 'themeUI nav' ); ?>
+```
 
 
 ### Detect if this is a child theme
 
 If this theme's URI is not equal to parent theme's URI, then _We are in a child theme_.
+```php
+<?php
+if ( get_stylesheet_directory_uri() === get_stylesheet_directory_uri() ) :
+?>
+	We are in a child theme
+<?php
+endif;
+?>
+```
 
-	<?php
-	if ( get_stylesheet_directory_uri() === get_stylesheet_directory_uri() ) :
-	?>
-		We are in a child theme
-	<?php
-	endif;
-	?>
+
+### Enable SVG image in Wordpress
+
+> _SVG images will require `width` &amp; `height` attributes to be **declared with CSS** other wise the image dimensions are `0x0` making it invisible._
+```php
+/**
+ * Enable SVG file upload to Wordpress Medias
+ * @link https://css-tricks.com/snippets/wordpress/allow-svg-through-wordpress-media-uploader/
+ */
+function cc_mime_types($mimes) {
+	$mimes['svg'] = 'image/svg+xml';
+	return $mimes;
+}
+add_filter('upload_mimes', 'cc_mime_types');
+```
