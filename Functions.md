@@ -43,9 +43,9 @@ If this theme's URI is not equal to parent theme's URI, then _We are in a child 
 ```php
 <?php
 if ( get_stylesheet_directory_uri() === get_stylesheet_directory_uri() ) :
-?>
-	We are in a child theme
-<?php
+
+    echo ( 'We are in a child theme' );
+
 endif;
 ?>
 ```
