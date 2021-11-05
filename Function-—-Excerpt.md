@@ -7,10 +7,10 @@
 > _Sets the desired quantity of **words** (NOT characters) within `the_excerpt()`. This_
 ```php
 // Set the post excerpt length
-function myTheme_excerpt_wordcount($length) {
+function myTheme_excerpt_wordcount( $length ) {
     return 20; /*  */
 }
-add_filter('excerpt_length', 'myTheme_excerpt_wordcount');
+add_filter( 'excerpt_length', 'myTheme_excerpt_wordcount' );
 ```
 
 
