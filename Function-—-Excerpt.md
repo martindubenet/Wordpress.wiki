@@ -2,15 +2,29 @@
 
 ## Setting the post excerpt length in `function.php`
 
-    // Set the post excerpt length
-    function my_wp_excerpt_wordcount($length) {
-        return 36; /* desired quantity of words within the_excerpt */
-    }
-    add_filter('excerpt_length', 'my_wp_excerpt_wordcount');
+> _Sets the desired quantity of **words** (NOT characters) within `the_excerpt()`. This_
+```php
+// Set the post excerpt length
+function myTheme_excerpt_wordcount($length) {
+    return 20; /*  */
+}
+add_filter('excerpt_length', 'myTheme_excerpt_wordcount');
+```
 
-## The _Advance Excerpt_ plugin
 
-<https://srd.wordpress.org/plugins/advanced-excerpt/>
+## Enable _excerpt_ (textarea) for pages
+```php
+function myTheme_theme_setup {
+    add_post_type_support( 'page', 'excerpt' );
+}
+add_action( 'after_setup_theme', 'myTheme_theme_setup' );
+```
+
+## Plugins
+
+### The _Advance Excerpt_ plugin
+
+> https://srd.wordpress.org/plugins/advanced-excerpt/
 
 Features:
 
