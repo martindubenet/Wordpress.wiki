@@ -3,8 +3,8 @@
 ## functions.php
 
 ### Setting the post excerpt length
+> _Sets the desired quantity of **words** (NOT characters) within `the_excerpt()`._
 
-> _Sets the desired quantity of **words** (NOT characters) within `the_excerpt()`. This_
 ```php
 // Set the post excerpt length
 function myTheme_excerpt_wordcount( $length ) {
@@ -15,6 +15,7 @@ add_filter( 'excerpt_length', 'myTheme_excerpt_wordcount' );
 
 
 ### Enable _excerpt_ (textarea) for pages
+
 ```php
 function myTheme_theme_setup {
     add_post_type_support( 'page', 'excerpt' );
