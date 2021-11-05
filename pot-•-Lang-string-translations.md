@@ -6,7 +6,6 @@
 1. «[_Internationalize your wordpress site_](https://www.smashingmagazine.com/2018/01/internationalize-your-wordpress-website/)» by Lizzie Kardon on Smashing Magazine.
 1. «[_How to Localize a WordPress Theme and Make it Translation Ready_](https://wpmudev.com/blog/how-to-localize-a-wordpress-theme-and-make-it-translation-ready/)» by Raelene Morey on _WP MU Dev_.
 1. «[gettext](https://en.wikipedia.org/wiki/Gettext)» system and «[i18n](https://en.wikipedia.org/wiki/Internationalization_and_localization)» internationalization and localization protocols.
-1. Since 2014 the «[_Language Chooser in 4.0_](https://make.wordpress.org/core/2014/09/05/language-chooser-in-4-0/)» is setting the `WPLANG` parameter that defines the language of the Wordspress solution. This is useful ONLY for unilingual websites. If your site is to be display in English and one or many other languages then it is strongly recommand to code your theme/plugin for **en_US** and include the `*.pot` file for translating to the other language.
 
 ![String translation format](https://i.imgur.com/Vpn47xC.png)
 
@@ -21,6 +20,8 @@
 ## Method
 
 ### `en_US` first!
+
+> _Since 2014 the «[_Language Chooser in 4.0_](https://make.wordpress.org/core/2014/09/05/language-chooser-in-4-0/)» is setting the `WPLANG` parameter that defines the language of the Wordspress solution. This parameter’s value is useful **ONLY for unilingual websites** like this function below to [debug `slug`](#debug-slug-translation)._
 
 When dealign with translations (in WordPress) it is mandatory to compose your strings of text in **_US English_ (`en_US`)**, not in any other (Canadian) English variant. Since Wordpress, like most of the webapps today, is coded by/for Americans. And both our primary tools and the vanilla Wordpress.org applications are set as `en_US` by default.
 
