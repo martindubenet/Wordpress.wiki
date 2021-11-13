@@ -19,18 +19,26 @@ On May 27h 2003 [Matt Mullenweg](https://en.wikipedia.org/wiki/Matt_Mullenweg) a
 * `/wp-admin/install`
 * `/wp-login.php`
 
-### 1) Edit Post Categories
+### 1) Edit Post Category id #1
 
-Cause nobody wants to publish within a non sense «**_Uncategorized_**» category, go and either **edit** the default category `name` and `slug` for «**_Blog Post_**» and `blog-post` or create multiple categories if if you plan to publish more than just a blog post.
+* `/wp-admin/term.php?taxonomy=category&tag_ID=1`
+
+Cause nobody wants to publish within a non sense «**~Uncategorized~**» category, go and either **edit** the default category `name` and `slug` for «**_Blog Post_**» and `blog-post` or create multiple categories if if you plan to publish more than just a blog post.
 
 > Note: For better SEO I recommand using a plural wording for the category `name` and singular for `slug`.
 
-### 2) Edite existing pages
+### 2) Delete or edit Post id #1
 
-1. Rename the « Example page » to « Contact »
-1. Create a new page « Home » page.
+* `/wp-admin/edit.php`
 
-### 3) Common Settings for Canadians
+### 3) Edite existing Page (post id #2)
+
+1. `/wp-admin/post.php?post=2&action=edit`
+1. Rename the title « Home »,
+1. Replace the selected ~`Default`~ template by `Front page`,
+1. Rename the slug to `home`.
+
+### 4) Common Settings for Canadians
 
 | nav | option
 | :--- | :---
