@@ -27,8 +27,8 @@ Cause nobody wants to publish within a non sense «**~Uncategorized~**» categor
 
 || Original | English | French |
 | :--- | :--- | :--- | :---
-| Name | ~_Uncategorized_~ | _News_ | _Nouvelles_
-| Slug | ~`uncategorized`~ | `news-post` | `nouvelle`
+| Name | ~_Uncategorized_~ | _News_ | _Actualités_
+| Slug | ~`uncategorized`~ | `news-post` | `actualites`
 
 ### 2) Delete or edit [Post id #1](###/wp-admin/edit.php)
 
