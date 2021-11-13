@@ -23,7 +23,7 @@ On May 27h 2003 [Matt Mullenweg](https://en.wikipedia.org/wiki/Matt_Mullenweg) a
 
 Cause nobody wants to publish within a non sense «**~Uncategorized~**» category, go and either **edit** the default category `name` and `slug` or create multiple categories if if you plan to publish more than just a blog post.
 
-> Note: For better SEO I recommand using a plural wording for the category `name` and singular for `slug`.
+> Note: _The plural form is recommended since a category by nature contains multiple posts._
 
 || Original | English | French |
 | :--- | :--- | :--- | :---
