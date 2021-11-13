@@ -21,9 +21,14 @@ On May 27h 2003 [Matt Mullenweg](https://en.wikipedia.org/wiki/Matt_Mullenweg) a
 
 ### 1) Edit Post [Category id #1](###/wp-admin/term.php?taxonomy=category&tag_ID=1)
 
-Cause nobody wants to publish within a non sense «**~Uncategorized~**» category, go and either **edit** the default category `name` and `slug` for «**_Blog Posts_**» and `blog-post` or create multiple categories if if you plan to publish more than just a blog post.
+Cause nobody wants to publish within a non sense «**~Uncategorized~**» category, go and either **edit** the default category `name` and `slug` or create multiple categories if if you plan to publish more than just a blog post.
 
 > Note: For better SEO I recommand using a plural wording for the category `name` and singular for `slug`.
+
+|| Original | English | French |
+| :--- | :--- | :--- | :---
+| Name | ~_Uncategorized_~ | _News_ | _Nouvelles_
+| Slug | ~`uncategorized`~ | `news-post` | `nouvelle`
 
 ### 2) Delete or edit [Post id #1](###/wp-admin/edit.php)
 
