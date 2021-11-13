@@ -21,7 +21,7 @@ On May 27h 2003 [Matt Mullenweg](https://en.wikipedia.org/wiki/Matt_Mullenweg) a
 
 ### 1) Edit Post Categories
 
-Cause nobody wants to publish within a non sense «**_Uncategorized_**» category, go and either **edit** the default category `name` and `slug` for «**_Post_**» or or create multiple categories if if you plan to publish more than just a blog post.
+Cause nobody wants to publish within a non sense «**_Uncategorized_**» category, go and either **edit** the default category `name` and `slug` for «**_Blog Post_**» and `blog-post` or create multiple categories if if you plan to publish more than just a blog post.
 
 > Note: For better SEO I recommand using a plural wording for the category `name` and singular for `slug`.
 
