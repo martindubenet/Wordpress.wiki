@@ -27,7 +27,7 @@ Cause nobody wants to publish within a non sense «**~Uncategorized~**» categor
 
 ### 2) Delete or edit [Post id #1](###/wp-admin/edit.php)
 
-
+> _Nobody wants the default «Hello World!» post online on their public site._
 
 ### 3) Edite existing [Page (post id #2)](###/wp-admin/post.php?post=2&action=edit)
 
