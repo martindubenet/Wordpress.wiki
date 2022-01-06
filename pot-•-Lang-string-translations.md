@@ -136,6 +136,8 @@ Back in October 10th 2011 Christopher Davis answered the StackExchange question 
 
 ## Tools
 
+* https://wp-cli.org/
+
 ### Force the language
 
 It is possible to over-rule the **language set** that a dashboard user has define in the database by declaring the « language and country » in its [i18n](https://en.wikipedia.org/wiki/Internationalization_and_localization) format.
