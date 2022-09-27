@@ -1,0 +1,1 @@
+With Google Tag manager you can easily add and manage all of these scripts from a single dashboard.
