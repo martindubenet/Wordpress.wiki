@@ -5,7 +5,8 @@
 Free version for personnal usage
 
 1. Download https://www.docker.com/products/personal/
-1. Install it,
+1. Install it, then run this line in Terminal to validate it has been installed.
+    > ```docker compose version```
 1. In Docker app, go to «**_Images_**» and pull (_download_) these required images:
    1. [wordpress](https://hub.docker.com/_/wordpress)
    1. [mysql](https://hub.docker.com/_/mysql)
