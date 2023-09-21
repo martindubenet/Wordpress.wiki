@@ -1,3 +1,5 @@
+> _A link tink to my [Ui common Fr/En strings to translate](https://docs.google.com/spreadsheets/d/1MNYv_yO8KUgvw3YZfq4B7tedrOCrR4WHf2uJqINbDL4/edit?usp=sharing)_
+
 ### References
 
 1. «[_Translating WordPress_](https://translate.wordpress.org/)» project to get `.po` or contribute in translations for popular themes or plugins.
