@@ -1,7 +1,7 @@
 &#91;&nbsp; _Home_ &nbsp;&#93;&#91;&nbsp; [Plugins](/martindubenet/Wordpress/wiki/Plugins) &nbsp;&#93;&#91;&nbsp; [Functions](/martindubenet/Wordpress/wiki/Functions) &nbsp;&#93;&#91;&nbsp; [MySQL setup](/martindubenet/Wordpress/wiki/Setup-MySQL-for-local-Wordpress-development) &nbsp;&#93;
 
 # ![wiki tab](https://i.imgur.com/kZQieDi.png) _WordPress_
-> ![autoportrait](http://martindube.net/autoportrait__95x150.png)<br>
+> ![autoportrait](https://martindube.net/assets/img/MartinDube-autoportrait-sketch2021.svg)<br/>
 > _Welcome to my shared personnal notes. Navigate the **sidebar menu** to find all my precious documents. Search for keywords._
 
 &nbsp;
