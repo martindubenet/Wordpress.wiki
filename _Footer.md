@@ -4,4 +4,4 @@
  ][ **Wordpress**
  ] <kbd>[md](https://gist.github.com/cuonggt/9b7d08a597b167299f0d)</kbd>
 
-[MartinDube.net](http://www.martindube.net)
+[MartinDube.net](https://martindube.net/)
